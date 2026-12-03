@@ -75,11 +75,13 @@ def main():
             print('Webcaster sample keys:', sorted(rows[0].keys()) if isinstance(rows[0], dict) else type(rows[0]).__name__)
             if isinstance(rows[0], dict):
                 print('Webcaster sample:', json.dumps(rows[0], ensure_ascii=False)[:2500])
-        for item in rows:
-            if isinstance(item, dict):
-                match = normalize(item)
-                if match:
-                    all_matches[match["id"]] = match
+        for wrapped in rows:
+            if not isinstance(wrapped, dict):
+                continue
+            item = wrapped.get("event") if isinstance(wrapped.get("event"), dict) else wrapped
+            match = normalize(item)
+            if match:
+                all_matches[match["id"]] = match
         if len(rows) < 16:
             break
     matches = sorted(all_matches.values(), key=lambda x: x["date"])
