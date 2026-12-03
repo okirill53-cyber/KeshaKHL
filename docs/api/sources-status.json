@@ -1,45 +1,45 @@
 {
-  "updated_at": "2026-12-03T14:04:44.795857+05:00",
+  "updated_at": "2026-12-03T14:09:54.151710+05:00",
   "sources": [
     {
       "name": "KHL Webcaster schedule",
       "status": "ok",
-      "record_count": 480,
-      "pages": 30
+      "record_count": 748,
+      "pages": 47
     },
     {
       "name": "tables",
       "status": "ok",
       "record_count": 19,
-      "updated_at": "2026-12-03T14:04:44.795857+05:00",
+      "updated_at": "2026-12-03T14:09:54.151710+05:00",
       "endpoint": "https://khl.api.webcaster.pro/api/khl_mobile/tables_v2.json"
     },
     {
       "name": "teams",
       "status": "ok",
       "record_count": 22,
-      "updated_at": "2026-12-03T14:04:44.795857+05:00",
+      "updated_at": "2026-12-03T14:09:54.151710+05:00",
       "endpoint": "https://khl.api.webcaster.pro/api/khl_mobile/teams_v2.json"
     },
     {
       "name": "players",
       "status": "ok",
       "record_count": 16,
-      "updated_at": "2026-12-03T14:04:44.795857+05:00",
+      "updated_at": "2026-12-03T14:09:54.151710+05:00",
       "endpoint": "https://khl.api.webcaster.pro/api/khl_mobile/players_v2.json"
     },
     {
       "name": "players-current",
       "status": "ok",
       "record_count": 802,
-      "updated_at": "2026-12-03T14:04:44.795857+05:00",
+      "updated_at": "2026-12-03T14:09:54.151710+05:00",
       "endpoint": "https://khl.api.webcaster.pro/api/khl_mobile/players_v2_light.json"
     },
     {
       "name": "leaders",
       "status": "ok",
       "record_count": 14,
-      "updated_at": "2026-12-03T14:04:44.795857+05:00",
+      "updated_at": "2026-12-03T14:09:54.151710+05:00",
       "endpoint": "https://khl.api.webcaster.pro/api/khl_mobile/leaders_v2.json"
     },
     {
@@ -47,7 +47,7 @@
       "status": "ok",
       "record_count": 30,
       "requested": 30,
-      "updated_at": "2026-12-03T14:04:44.795857+05:00",
+      "updated_at": "2026-12-03T14:09:54.151710+05:00",
       "endpoint": "https://khl.api.webcaster.pro/api/khl_mobile/event_v2.json"
     },
     {
