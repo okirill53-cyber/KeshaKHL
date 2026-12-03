@@ -68,3 +68,10 @@ def test_research_rejects_unknown_match():
         "payload":{"status":"out"},"source":"test"
     })
     assert r.status_code==404
+
+
+def test_source_catalog_is_explicit_about_connection_status():
+    data=client.get('/api/sources/catalog').json()
+    names={item['name'] for item in data['sources']}
+    assert {'KHL official','Legalbet','Liveresult','Leon','NetBet','Sports.ru','Sportbox','AllHockey','Championat'} <= names
+    assert all(item['adapter_status']=='catalogued_not_connected' for item in data['sources'])
