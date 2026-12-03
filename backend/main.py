@@ -6,6 +6,7 @@ import httpx
 from fastapi import FastAPI, HTTPException, Header, Depends
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
+from source_registry import list_sources
 
 DB=os.getenv("DATABASE_PATH","/data/keshakhl.db")
 ADMIN_TOKEN=os.getenv("ADMIN_TOKEN","")
@@ -166,6 +167,12 @@ def get_match_research(match_id:str,category:Optional[str]=None):
     q+=" ORDER BY captured_at DESC"
     rows=c.execute(q,args).fetchall(); c.close()
     return {"match_id":match_id,"items":[{**dict(r),"payload":json.loads(r["payload"])} for r in rows]}
+
+@app.get("/api/sources/catalog")
+def sources_catalog():
+    """Configured source inventory; does not imply live connectivity."""
+    return {"sources": list_sources(), "note": "Catalog only. Check /api/sources/status for sources that have actually delivered records."}
+
 
 @app.get("/api/sources/status")
 def sources_status():
