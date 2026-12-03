@@ -20,6 +20,8 @@ def conn():
     CREATE TABLE IF NOT EXISTS matches(id TEXT PRIMARY KEY, game_date TEXT, home TEXT, away TEXT, status TEXT, raw TEXT, updated_at TEXT);
     CREATE TABLE IF NOT EXISTS odds(id INTEGER PRIMARY KEY AUTOINCREMENT, match_id TEXT, bookmaker TEXT, market TEXT, selection TEXT, line REAL, price REAL, captured_at TEXT);
     CREATE TABLE IF NOT EXISTS evidence(id INTEGER PRIMARY KEY AUTOINCREMENT, match_id TEXT, kind TEXT, subject TEXT, value TEXT, source TEXT, captured_at TEXT);
+    CREATE TABLE IF NOT EXISTS research(id INTEGER PRIMARY KEY AUTOINCREMENT, match_id TEXT NOT NULL, category TEXT NOT NULL, subject TEXT NOT NULL, payload TEXT NOT NULL, source TEXT NOT NULL, source_url TEXT, captured_at TEXT NOT NULL, UNIQUE(match_id,category,subject,source,captured_at));
+    CREATE INDEX IF NOT EXISTS idx_research_match ON research(match_id,category,captured_at DESC);
     CREATE TABLE IF NOT EXISTS predictions(id INTEGER PRIMARY KEY AUTOINCREMENT, prediction_date TEXT UNIQUE, match_id TEXT, home TEXT, away TEXT, market TEXT, selection TEXT, odds REAL, probability REAL, ev REAL, rationale TEXT, risks TEXT, status TEXT DEFAULT 'pending', model_version TEXT, created_at TEXT);
     CREATE TABLE IF NOT EXISTS results(match_id TEXT PRIMARY KEY, home_score INTEGER, away_score INTEGER, final_status TEXT, recorded_at TEXT);
     CREATE TABLE IF NOT EXISTS audit(id INTEGER PRIMARY KEY AUTOINCREMENT, action TEXT, payload TEXT, created_at TEXT);
@@ -36,6 +38,14 @@ class OddsIn(BaseModel):
     price:float=Field(gt=1.0,le=1000)
 class EvidenceIn(BaseModel):
     match_id:str; kind:str; subject:str; value:str; source:str
+class ResearchIn(BaseModel):
+    match_id:str
+    category:Literal["standings","form","h2h","roster","lineup","injury","suspension","goalie","team_stats","player_stats","special_teams","shots","coach","travel","fatigue","news","weather","other"]
+    subject:str=Field(min_length=1,max_length=200)
+    payload:dict
+    source:str=Field(min_length=1,max_length=200)
+    source_url:Optional[str]=None
+    captured_at:Optional[str]=None
 class PredictionIn(BaseModel):
     match_id:str; market:str; selection:str; odds:float=Field(gt=1.58,le=5.0)
     probability:float=Field(gt=0,lt=1); rationale:str=Field(min_length=20)
@@ -128,6 +138,43 @@ def put_odds(o:OddsIn):
 def put_evidence(e:EvidenceIn):
     c=conn(); c.execute("INSERT INTO evidence(match_id,kind,subject,value,source,captured_at) VALUES(?,?,?,?,?,?)",(e.match_id,e.kind,e.subject,e.value,e.source,datetime.now(timezone.utc).isoformat())); c.commit(); c.close()
     return {"saved":True}
+
+@app.post("/api/admin/research",dependencies=[Depends(admin)])
+def put_research(item:ResearchIn):
+    c=conn()
+    if not c.execute("SELECT 1 FROM matches WHERE id=?",(item.match_id,)).fetchone():
+        c.close(); raise HTTPException(404,"Unknown match")
+    stamp=item.captured_at or datetime.now(timezone.utc).isoformat()
+    try:
+        parsed=datetime.fromisoformat(stamp.replace("Z","+00:00"))
+        if parsed.tzinfo is None: parsed=parsed.replace(tzinfo=timezone.utc)
+        stamp=parsed.astimezone(timezone.utc).isoformat()
+    except Exception:
+        c.close(); raise HTTPException(422,"captured_at must be ISO-8601")
+    c.execute("INSERT OR IGNORE INTO research(match_id,category,subject,payload,source,source_url,captured_at) VALUES(?,?,?,?,?,?,?)",
+        (item.match_id,item.category,item.subject,json.dumps(item.payload,ensure_ascii=False),item.source,item.source_url,stamp))
+    c.commit(); c.close()
+    return {"saved":True,"match_id":item.match_id,"category":item.category,"source":item.source,"captured_at":stamp}
+
+@app.get("/api/matches/{match_id}/research")
+def get_match_research(match_id:str,category:Optional[str]=None):
+    c=conn()
+    if not c.execute("SELECT 1 FROM matches WHERE id=?",(match_id,)).fetchone():
+        c.close(); raise HTTPException(404,"Unknown match")
+    q="SELECT * FROM research WHERE match_id=?"; args=[match_id]
+    if category: q+=" AND category=?"; args.append(category)
+    q+=" ORDER BY captured_at DESC"
+    rows=c.execute(q,args).fetchall(); c.close()
+    return {"match_id":match_id,"items":[{**dict(r),"payload":json.loads(r["payload"])} for r in rows]}
+
+@app.get("/api/sources/status")
+def sources_status():
+    c=conn()
+    rows=c.execute("SELECT source,category,MAX(captured_at) AS last_seen,COUNT(*) AS records FROM research GROUP BY source,category ORDER BY source,category").fetchall()
+    odds=c.execute("SELECT bookmaker,MAX(captured_at) AS last_seen,COUNT(*) AS quotes FROM odds GROUP BY bookmaker ORDER BY bookmaker").fetchall()
+    c.close()
+    return {"research_sources":[dict(r) for r in rows],"bookmakers":[dict(r) for r in odds],
+            "note":"This reports sources that have actually delivered data; configured or planned providers are not shown as connected."}
 
 @app.post("/api/admin/predictions",dependencies=[Depends(admin)])
 def put_prediction(p:PredictionIn):
