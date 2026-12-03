@@ -85,13 +85,24 @@ def write_json(name, data):
 def fetch_schedule(season):
     all_matches = {}
     pages = 0
-    for page in range(1, 31):
+    seen_page_signatures = set()
+    for page in range(1, 101):
         payload = fetch_json("events_v2.json", {
             "season": season, "stage": "regular", "page": page, "locale": "ru"
         })
         rows = rows_from(payload)
         if not rows:
             break
+        signature = tuple(
+            str(first((row.get("event") or row).get("id"),
+                      (row.get("event") or row).get("khl_id")))
+            for row in rows if isinstance(row, dict)
+        )
+        if signature and signature in seen_page_signatures:
+            print(f"WARNING: schedule pagination repeated page data at page {page}; stopping safely")
+            break
+        if signature:
+            seen_page_signatures.add(signature)
         pages += 1
         for wrapped in rows:
             if not isinstance(wrapped, dict):
@@ -101,6 +112,8 @@ def fetch_schedule(season):
                 all_matches[match["id"]] = match
         if len(rows) < 16:
             break
+    else:
+        raise RuntimeError("Schedule pagination exceeded 100 pages; refusing a possibly incomplete snapshot.")
     matches = sorted(all_matches.values(), key=lambda x: x["date"])
     if not matches:
         raise RuntimeError("Webcaster returned no recognizable schedule; refusing to publish empty matches.")
