@@ -1,4 +1,4 @@
-name: Publish KeshaKHL public data
+name: Refresh KeshaKHL public data
 
 on:
   workflow_dispatch:
@@ -11,33 +11,30 @@ on:
       - ".github/workflows/publish-pages.yml"
 
 permissions:
-  contents: read
-  pages: write
-  id-token: write
+  contents: write
 
 concurrency:
-  group: github-pages
-  cancel-in-progress: true
+  group: khl-data-refresh
+  cancel-in-progress: false
 
 jobs:
-  publish:
+  refresh:
     runs-on: ubuntu-24.04
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          ref: main
       - name: Build public JSON
         run: python3 scripts/publish_public_data.py
-      - name: Configure Pages
-        uses: actions/configure-pages@v5
-        with:
-          enablement: true
-      - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: docs
-      - name: Deploy Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
+      - name: Commit refreshed public data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/api/*.json
+          if git diff --cached --quiet; then
+            echo "Public data has no changes"
+          else
+            git commit -m "Refresh KeshaKHL public data"
+            git push
+          fi
