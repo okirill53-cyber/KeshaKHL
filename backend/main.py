@@ -128,15 +128,53 @@ def stats():
 
 @app.post("/api/refresh",dependencies=[Depends(admin)])
 async def refresh():
-    # The official Webcaster endpoint is a schedule/statistics source. Odds and verified lineup/injury evidence
-    # are not inferred from it; those require configured licensed feeds or reviewed admin submissions.
+    # Official Webcaster schedule feed; fields mapped from the documented response schema.
     season=datetime.now(TZ).year+(1 if datetime.now(TZ).month>=7 else 0)
-    url=f"https://khl.api.webcaster.pro/api/khl_mobile/events_v2.json?season={season}&stage=regular&page=1&locale=ru"
-    try:
-        async with httpx.AsyncClient(timeout=20,headers={"User-Agent":"KeshaKHL/1.0"}) as client:
-            response=await client.get(url); response.raise_for_status(); data=response.json()
-    except Exception as e:
-        raise HTTPException(502,f"KHL schedule source unavailable: {type(e).__name__}")
-    # Keep raw source payload for adapter mapping; never fabricate team or score fields.
-    c=conn(); c.execute("INSERT INTO audit(action,payload,created_at) VALUES(?,?,?)",("schedule_fetch",json.dumps(data,ensure_ascii=False)[:500000],datetime.now(timezone.utc).isoformat())); c.commit(); c.close()
-    return {"fetched":True,"source":"KHL Webcaster","payload_type":type(data).__name__,"message":"Source response archived. Schedule field mapping is intentionally not guessed; configure adapter for the current upstream schema."}
+    saved=0; pages=0; errors=[]
+    async with httpx.AsyncClient(timeout=25,headers={"User-Agent":"KeshaKHL/1.0","Accept":"application/json"}) as client:
+        for page in range(1,31):
+            url="https://khl.api.webcaster.pro/api/khl_mobile/events_v2.json"
+            try:
+                response=await client.get(url,params={"season":season,"stage":"regular","page":page,"locale":"ru"})
+                response.raise_for_status()
+                payload=response.json()
+            except Exception as e:
+                errors.append("page "+str(page)+": "+type(e).__name__)
+                break
+            if isinstance(payload,list):
+                rows=payload
+            elif isinstance(payload,dict):
+                rows=payload.get("data",payload.get("events",payload.get("items",[])))
+                if isinstance(rows,dict): rows=rows.get("items",[])
+            else:
+                rows=[]
+            if not rows: break
+            pages+=1
+            c=conn()
+            for item in rows:
+                if not isinstance(item,dict): continue
+                gid=item.get("id") or item.get("khl_id") or item.get("match_id")
+                ta=item.get("team_a") if isinstance(item.get("team_a"),dict) else {}
+                tb=item.get("team_b") if isinstance(item.get("team_b"),dict) else {}
+                home=item.get("team_a_name") or ta.get("name")
+                away=item.get("team_b_name") or tb.get("name")
+                start=item.get("event_start_at") or item.get("start_at")
+                if not gid or not home or not away or not start: continue
+                try:
+                    game_date=datetime.fromtimestamp(float(start)/1000,tz=timezone.utc).astimezone(TZ).isoformat()
+                except Exception:
+                    continue
+                state=str(item.get("game_state_key") or item.get("status") or "scheduled")
+                c.execute("INSERT OR REPLACE INTO matches(id,game_date,home,away,status,raw,updated_at) VALUES(?,?,?,?,?,?,?)",
+                    (str(gid),game_date,str(home),str(away),state,json.dumps(item,ensure_ascii=False),datetime.now(timezone.utc).isoformat()))
+                saved+=1
+            c.commit()
+            c.close()
+            if len(rows)<16: break
+    c=conn()
+    c.execute("INSERT INTO audit(action,payload,created_at) VALUES(?,?,?)",("schedule_refresh",json.dumps({"season":season,"pages":pages,"saved":saved,"errors":errors},ensure_ascii=False),datetime.now(timezone.utc).isoformat()))
+    c.commit()
+    c.close()
+    if pages==0: raise HTTPException(502,"KHL Webcaster returned no usable schedule pages: "+"; ".join(errors))
+    return {"fetched":True,"source":"KHL Webcaster","season":season,"pages":pages,"matches_saved":saved,"warnings":errors,
+            "note":"Odds, injuries and confirmed starting goalies are not guessed; configure licensed feeds or submit verified source data."}
