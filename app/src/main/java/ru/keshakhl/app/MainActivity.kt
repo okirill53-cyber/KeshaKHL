@@ -53,9 +53,10 @@ class RefreshWorker(ctx: Context, params: WorkerParameters) : CoroutineWorker(ct
     override suspend fun doWork(): Result {
         val prefs = applicationContext.getSharedPreferences("khl", Context.MODE_PRIVATE)
         val url = prefs.getString("server_url", "") ?: ""
-        if (url.isBlank()) return Result.success()
+        val token = prefs.getString("admin_token", "") ?: ""
+        if (url.isBlank() || token.isBlank()) return Result.success()
         return try {
-            Api.refresh(url)
+            Api.refresh(url, token)
             Result.success()
         } catch (_: Exception) { Result.retry() }
     }
@@ -75,8 +76,8 @@ object Api {
             response.body?.string() ?: "{}"
         }
     }
-    private suspend fun post(url: String): String = withContext(Dispatchers.IO) {
-        val req = Request.Builder().url(url.trimEnd('/') + "/api/refresh").post(
+    private suspend fun post(url: String, token: String): String = withContext(Dispatchers.IO) {
+        val req = Request.Builder().url(url.trimEnd('/') + "/api/refresh").header("X-Admin-Token", token).post(
             okhttp3.RequestBody.create(null, ByteArray(0))
         ).build()
         client.newCall(req).execute().use { response ->
@@ -84,7 +85,7 @@ object Api {
             response.body?.string() ?: "{}"
         }
     }
-    suspend fun refresh(base: String) = post(base)
+    suspend fun refresh(base: String, token: String) = post(base, token)
     suspend fun latest(base: String): Prediction? {
         val raw = get(base.trimEnd('/') + "/api/prediction/latest")
         val o = JSONObject(raw)
@@ -107,6 +108,7 @@ object Api {
 fun KeshaKHLApp(context: Context) {
     val prefs = remember { context.getSharedPreferences("khl", Context.MODE_PRIVATE) }
     var server by remember { mutableStateOf(prefs.getString("server_url", "") ?: "") }
+    var adminToken by remember { mutableStateOf(prefs.getString("admin_token", "") ?: "") }
     var tab by remember { mutableStateOf(0) }
     var loading by remember { mutableStateOf(false) }
     var error by remember { mutableStateOf("") }
@@ -211,10 +213,12 @@ fun KeshaKHLApp(context: Context) {
                         Text("ПОДКЛЮЧЕНИЕ", color = Blue, fontWeight = FontWeight.Bold)
                         Spacer(Modifier.height(12.dp))
                         Text("Адрес backend-сервера", color = Muted, fontSize = 12.sp)
-                        OutlinedTextField(value = server, onValueChange = { server = it }, modifier = Modifier.fillMaxWidth(), placeholder = { Text("https://your-server.ru") }, singleLine = true)
+                        OutlinedTextField(value = server, onValueChange = { server = it }, modifier = Modifier.fillMaxWidth(), placeholder = { Text("https://your-server.ru") }, singleLine = true, label = { Text("URL сервера") })
+                        Spacer(Modifier.height(8.dp))
+                        OutlinedTextField(value = adminToken, onValueChange = { adminToken = it }, modifier = Modifier.fillMaxWidth(), placeholder = { Text("Секретный токен backend") }, singleLine = true, label = { Text("Токен администратора") })
                         Spacer(Modifier.height(8.dp))
                         Button(onClick = {
-                            prefs.edit().putString("server_url", server.trim()).apply()
+                            prefs.edit().putString("server_url", server.trim()).putString("admin_token", adminToken.trim()).apply()
                             scheduleDailyRefresh(context)
                             kotlinx.coroutines.MainScope().launch { load() }
                         }, modifier = Modifier.fillMaxWidth()) { Text("Сохранить и подключить") }
