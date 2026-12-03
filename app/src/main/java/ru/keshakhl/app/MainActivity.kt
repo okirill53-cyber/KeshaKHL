@@ -97,6 +97,9 @@ object Api {
             o.optString("risk", ""), o.optString("status", "Ожидает результата")
         )
     }
+    suspend fun stats(base: String): JSONObject {
+        return JSONObject(get(base.trimEnd('/') + "/api/stats"))
+    }
     suspend fun today(base: String): List<String> {
         val raw = get(base.trimEnd('/') + "/api/today")
         val arr = JSONObject(raw).optJSONArray("matches") ?: return emptyList()
@@ -114,6 +117,7 @@ fun KeshaKHLApp(context: Context) {
     var error by remember { mutableStateOf("") }
     var prediction by remember { mutableStateOf<Prediction?>(null) }
     var matches by remember { mutableStateOf<List<String>>(emptyList()) }
+    var stats by remember { mutableStateOf<JSONObject?>(null) }
     var info by remember { mutableStateOf("Укажи адрес backend-сервера в настройках") }
 
     suspend fun load() {
@@ -122,6 +126,7 @@ fun KeshaKHLApp(context: Context) {
         try {
             prediction = Api.latest(server)
             matches = Api.today(server)
+            stats = Api.stats(server)
             info = if (prediction == null) "На сегодня подтверждённого прогноза пока нет" else "Данные обновлены"
         } catch (e: Exception) { error = e.message ?: "Не удалось подключиться"; info = "Нет соединения с сервером" }
         loading = false
@@ -135,7 +140,8 @@ fun KeshaKHLApp(context: Context) {
             NavigationBar(containerColor = Panel) {
                 NavigationBarItem(selected = tab == 0, onClick = { tab = 0 }, icon = { Icon(Icons.Default.SportsHockey, null) }, label = { Text("Прогноз") })
                 NavigationBarItem(selected = tab == 1, onClick = { tab = 1 }, icon = { Icon(Icons.Default.CalendarMonth, null) }, label = { Text("Матчи") })
-                NavigationBarItem(selected = tab == 2, onClick = { tab = 2 }, icon = { Icon(Icons.Default.Settings, null) }, label = { Text("Настройки") })
+                NavigationBarItem(selected = tab == 2, onClick = { tab = 2 }, icon = { Icon(Icons.Default.BarChart, null) }, label = { Text("Статистика") })
+                NavigationBarItem(selected = tab == 3, onClick = { tab = 3 }, icon = { Icon(Icons.Default.Settings, null) }, label = { Text("Настройки") })
             }
         }) { padding ->
             Column(Modifier.fillMaxSize().padding(padding).padding(18.dp)) {
@@ -208,6 +214,36 @@ fun KeshaKHLApp(context: Context) {
                                 }
                             }
                         }
+                    }
+                    2 -> {
+                        Text("СТАТИСТИКА ПРОГНОЗОВ", color = Blue, fontWeight = FontWeight.Bold)
+                        Spacer(Modifier.height(12.dp))
+                        val s = stats
+                        if (s == null) {
+                            Text("Подключи backend и обнови данные.", color = Muted)
+                        } else {
+                            val roi = if (s.isNull("roi")) "—" else String.format("%.1f%%", s.optDouble("roi") * 100)
+                            val rate = if (s.isNull("win_rate")) "—" else String.format("%.1f%%", s.optDouble("win_rate") * 100)
+                            Card(colors = CardDefaults.cardColors(containerColor = Panel), shape = RoundedCornerShape(18.dp)) {
+                                Column(Modifier.fillMaxWidth().padding(18.dp), verticalArrangement = Arrangement.spacedBy(14.dp)) {
+                                    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
+                                        Metric("ВСЕГО ПРОГНОЗОВ", s.optString("predictions", "0"))
+                                        Metric("РАССЧИТАНО", s.optString("settled", "0"))
+                                    }
+                                    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
+                                        Metric("ПОБЕДЫ", s.optString("wins", "0"))
+                                        Metric("ПОРАЖЕНИЯ", s.optString("losses", "0"))
+                                    }
+                                    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
+                                        Metric("ПРОХОДИМОСТЬ", rate)
+                                        Metric("ROI", roi)
+                                    }
+                                    Text("Статистика строится только по результатам, вручную подтверждённым как выигрыш, проигрыш или возврат.", color = Muted, fontSize = 11.sp)
+                                }
+                            }
+                        }
+                        Spacer(Modifier.height(12.dp))
+                        Button(onClick = { kotlinx.coroutines.MainScope().launch { load() } }, modifier = Modifier.fillMaxWidth()) { Text("Обновить статистику") }
                     }
                     else -> {
                         Text("ПОДКЛЮЧЕНИЕ", color = Blue, fontWeight = FontWeight.Bold)
