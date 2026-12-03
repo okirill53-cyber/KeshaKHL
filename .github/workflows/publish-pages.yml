@@ -42,5 +42,17 @@ jobs:
             echo "Public data has no changes"
           else
             git commit -m "Refresh KeshaKHL public data"
-            git push
+            for attempt in 1 2 3; do
+              git fetch origin main
+              git rebase origin/main
+              if git push origin HEAD:main; then
+                echo "Public data pushed successfully"
+                exit 0
+              fi
+              echo "Push attempt $attempt failed; retrying after fetching latest main"
+              git rebase --abort || true
+              sleep $((attempt * 3))
+            done
+            echo "Could not push refreshed data after 3 attempts"
+            exit 1
           fi
