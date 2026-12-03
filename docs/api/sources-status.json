@@ -1,0 +1,75 @@
+{
+  "updated_at": "2026-12-03T13:40:48.886494+05:00",
+  "sources": [
+    {
+      "name": "KHL Webcaster schedule",
+      "status": "ok",
+      "record_count": 480,
+      "pages": 30
+    },
+    {
+      "name": "tables",
+      "status": "ok",
+      "record_count": 19,
+      "updated_at": "2026-12-03T13:40:48.886494+05:00",
+      "endpoint": "https://khl.api.webcaster.pro/api/khl_mobile/tables_v2.json"
+    },
+    {
+      "name": "teams",
+      "status": "ok",
+      "record_count": 22,
+      "updated_at": "2026-12-03T13:40:48.886494+05:00",
+      "endpoint": "https://khl.api.webcaster.pro/api/khl_mobile/teams_v2.json"
+    },
+    {
+      "name": "players",
+      "status": "ok",
+      "record_count": 16,
+      "updated_at": "2026-12-03T13:40:48.886494+05:00",
+      "endpoint": "https://khl.api.webcaster.pro/api/khl_mobile/players_v2.json"
+    },
+    {
+      "name": "leaders",
+      "status": "ok",
+      "record_count": 14,
+      "updated_at": "2026-12-03T13:40:48.886494+05:00",
+      "endpoint": "https://khl.api.webcaster.pro/api/khl_mobile/leaders_v2.json"
+    },
+    {
+      "name": "Legalbet",
+      "status": "catalogued_not_connected"
+    },
+    {
+      "name": "Liveresult",
+      "status": "catalogued_not_connected"
+    },
+    {
+      "name": "Leon",
+      "status": "catalogued_not_connected"
+    },
+    {
+      "name": "NetBet",
+      "status": "catalogued_not_connected"
+    },
+    {
+      "name": "Championat",
+      "status": "catalogued_not_connected"
+    },
+    {
+      "name": "Sportbox",
+      "status": "catalogued_not_connected"
+    },
+    {
+      "name": "AllHockey",
+      "status": "catalogued_not_connected"
+    },
+    {
+      "name": "Sports.ru",
+      "status": "catalogued_not_connected"
+    },
+    {
+      "name": "Official club publications",
+      "status": "catalogued_not_connected"
+    }
+  ]
+}
