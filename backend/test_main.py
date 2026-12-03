@@ -46,3 +46,25 @@ def test_best_odds_does_not_mix_markets():
         client.post("/api/admin/odds",headers={"X-Admin-Token":"test-secret"},json={"match_id":"odds-g2","bookmaker":"Book","market":market,"selection":selection,"price":price})
     data=client.get("/api/odds/best?match_id=odds-g2").json()["quotes"]
     assert len(data)==2
+
+def test_match_research_records_are_saved_and_returned():
+    headers={"X-Admin-Token":"test-secret"}
+    client.post("/api/admin/matches",headers=headers,json={"id":"research-1","game_date":"2026-12-03","home":"Home","away":"Away"})
+    saved=client.post("/api/admin/research",headers=headers,json={
+        "match_id":"research-1","category":"goalie","subject":"Home starting goalie",
+        "payload":{"name":"Example Goalie","status":"confirmed"},
+        "source":"official club announcement","source_url":"https://example.com/news"
+    })
+    assert saved.status_code==200
+    data=client.get("/api/matches/research-1/research?category=goalie").json()
+    assert len(data["items"])==1
+    assert data["items"][0]["payload"]["status"]=="confirmed"
+    assert data["items"][0]["source"]=="official club announcement"
+
+
+def test_research_rejects_unknown_match():
+    r=client.post("/api/admin/research",headers={"X-Admin-Token":"test-secret"},json={
+        "match_id":"missing","category":"injury","subject":"Player",
+        "payload":{"status":"out"},"source":"test"
+    })
+    assert r.status_code==404
