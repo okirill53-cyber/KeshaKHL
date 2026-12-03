@@ -5,6 +5,7 @@ The API is keyless. This job stores source snapshots and timestamps; it does
 not infer injuries or betting odds from missing fields.
 """
 import json
+import time
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlencode
@@ -128,6 +129,7 @@ def main():
         "tables": ("tables_v2.json", {"locale": "ru"}),
         "teams": ("teams_v2.json", {"season": season, "stage": "regular", "locale": "ru"}),
         "players": ("players_v2.json", {"season": season, "stage": "regular", "locale": "ru"}),
+        "players-current": ("players_v2_light.json", {"locale": "ru"}),
         "leaders": ("leaders_v2.json", {"season": season, "stage": "regular", "locale": "ru"}),
     }
     feed_status = []
@@ -152,6 +154,67 @@ def main():
                 "endpoint": f"{BASE}/{path}", "error": str(exc)[:500],
             })
             print(f"WARNING: {name} feed failed: {exc}")
+
+
+    # Detailed game cards contain rosters, starting fives and box-score data.
+    # Fetch a bounded window to avoid excessive calls to the public endpoint.
+    try:
+        now_epoch = now.timestamp()
+        completed = []
+        upcoming = []
+        for match in matches:
+            raw = match.get("raw") or {}
+            start = raw.get("event_start_at") or raw.get("start_at")
+            try:
+                start_epoch = float(start)
+                if start_epoch > 10_000_000_000:
+                    start_epoch /= 1000
+            except (TypeError, ValueError):
+                continue
+            if start_epoch < now_epoch:
+                completed.append((start_epoch, raw))
+            else:
+                upcoming.append((start_epoch, raw))
+        selected = [x[1] for x in sorted(completed, key=lambda x: x[0], reverse=True)[:10]]
+        selected += [x[1] for x in sorted(upcoming, key=lambda x: x[0])[:20]]
+        details = []
+        detail_errors = []
+        for index, event in enumerate(selected):
+            event_id = first(event.get("id"), event.get("khl_id"))
+            if not event_id:
+                continue
+            try:
+                payload = fetch_json("event_v2.json", {"id": event_id, "locale": "ru"})
+                details.append({"event_id": str(event_id), "data": payload})
+            except Exception as exc:
+                detail_errors.append({"event_id": str(event_id), "error": str(exc)[:300]})
+            if index < len(selected) - 1:
+                time.sleep(1)
+        write_json("event-details.json", {
+            "updated_at": stamp,
+            "source": "KHL Webcaster event_v2",
+            "requested": len(selected),
+            "record_count": len(details),
+            "errors": detail_errors,
+            "events": details,
+        })
+        feed_status.append({
+            "name": "event details / rosters / box scores",
+            "status": "ok" if details else "error",
+            "record_count": len(details),
+            "requested": len(selected),
+            "updated_at": stamp,
+            "endpoint": f"{BASE}/event_v2.json",
+            **({"errors": detail_errors[:5]} if detail_errors else {}),
+        })
+        print(f"event details: fetched {len(details)}/{len(selected)}")
+    except Exception as exc:
+        feed_status.append({
+            "name": "event details / rosters / box scores",
+            "status": "error", "updated_at": stamp,
+            "error": str(exc)[:500],
+        })
+        print(f"WARNING: event details failed: {exc}")
 
     write_json("sources-status.json", {
         "updated_at": stamp,
