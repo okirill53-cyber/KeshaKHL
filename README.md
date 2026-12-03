@@ -1,14 +1,19 @@
-# KeshaKHL — Android app
+# KeshaKHL
 
-Native Android client for the KHL forecast backend.
+Android-приложение для расписания КХЛ и последующего публикационного прогноза по стратегии KHLPRO v5.
 
-## Build
-GitHub Actions builds a debug APK on every push to main and on manual workflow dispatch. Download it from the workflow run's Artifacts section.
+## Что работает сейчас
+- Автоматическая загрузка данных при запуске и ручное обновление.
+- Расписание матчей на текущий день из публичного фида Webcaster.
+- Экран прогноза показывает только опубликованный проверенный прогноз; при его отсутствии честно показывает пустое состояние.
+- Экран статистики читает только фактически записанные результаты.
+- GitHub Actions обновляет JSON-данные каждые 3 часа.
+- GitHub Actions собирает Android APK и запускает тесты backend.
 
-## Backend requirement
-This APK is a client shell. It does not independently collect KHL data or generate predictions. A backend must provide:
-- GET /api/today
-- GET /api/prediction/latest
-- POST /api/refresh
+## Скачать APK
+Откройте [GitHub Actions](https://github.com/okirill53-cyber/KeshaKHL/actions), выберите последний успешный запуск **Build KeshaKHL APK** и скачайте артефакт **KeshaKHL-debug-apk**.
 
-Do not put AI provider keys in the APK.
+## Ограничения текущей версии
+Это рабочая сборка клиента и расписания, но не завершённая автоматическая букмекерская аналитика. Сейчас не подключён проверенный агрегатор коэффициентов, нет автоматической верификации составов/травм/вратарей и нет валидированного прогностического движка. Поэтому приложение не публикует выдуманные ставки и не показывает фиктивную статистику.
+
+Для полного KHLPRO v5 потребуется подключить разрешённый источник prematch-линии с доступом к КХЛ и подтверждённые источники составов/травм. Секретные ключи нельзя вшивать в APK или публиковать в репозитории.
