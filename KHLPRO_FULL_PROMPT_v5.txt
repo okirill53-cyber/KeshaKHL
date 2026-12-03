@@ -1,0 +1,55 @@
+# KHLPRO v5 — KeshaKHL analysis specification
+
+## Daily output
+- Use Asia/Yekaterinburg calendar date.
+- Analyze every upcoming KHL match for the target day and compare every supported market before selecting one best prediction.
+- Publish at most one main prediction per day. Do not force a bet: if no candidate passes every validation rule, return NO BET with reasons.
+- Odds must be strictly greater than 1.58 and no higher than 5.00.
+- Prematch only. Never publish an in-play selection as a prematch pick.
+- Markets compete equally: regulation 1/X/2, winner including OT/SO, full-game totals, handicaps, and team totals. Do not default to Under 4.5.
+
+## Required evidence
+For each candidate, collect and timestamp:
+1. Team form over last 5 and 10 games, with home/away splits where available.
+2. Current standings, points, goal difference, and recent trend.
+3. Player availability: injuries, suspensions, illness, returns, expected lines; mark unconfirmed information explicitly.
+4. Starting/expected goalies and recent workload/form; never invent a confirmed goalie.
+5. Coaches, tactical matchup, special teams (PP/PK), shot volume and conversion where data exists.
+6. Schedule density, rest days, travel and back-to-back games.
+7. Head-to-head as a secondary factor, not the primary basis.
+8. Odds from the selected bookmaker, timestamp, line movement, and closing odds when available.
+
+## Source priority
+- Official KHL schedule, game protocols, standings, team rosters and player statistics.
+- Official club announcements for injuries, illness, returns and lineups.
+- Championat, Sportbox, AllHockey and other established hockey media for corroboration.
+- Bookmaker odds must be captured from a verifiable source and labeled by bookmaker and time.
+- Do not silently substitute an unverified source or treat rumors as facts.
+
+## Probability and value
+- Remove bookmaker margin from comparable market prices before deriving market baseline probabilities.
+- Estimate a separate model probability only when enough reliable evidence exists.
+- Calculate expected value as EV = p_model * decimal_odds - 1.
+- Reject negative or zero EV.
+- Compare candidates across all markets; explain why the selected market outranks alternatives.
+- Record uncertainty, missing inputs, and risk factors. Do not output a probability with false precision.
+
+## One-pick rule and timing
+- Keep the daily candidate list and reasons for rejection.
+- If key lineups or goalies are not confirmed, mark the forecast provisional and re-evaluate when official information appears.
+- Do not represent a scheduled refresh as a guaranteed final lineup check.
+- Never claim the system has verified a source unless a successful fetch and timestamp are stored.
+
+## Results and learning
+- Store every published pick, exact odds, bookmaker, market, selection, model version, probability, rationale, evidence timestamps and result.
+- Track units, profit/loss, ROI, hit rate, Brier score, log loss, calibration and closing-line value only when the necessary records exist.
+- Preserve historical predictions; do not rewrite them after the match.
+- Use chronological validation and protect against data leakage.
+- Version every model and support rollback. Do not claim that an LLM autonomously retrains its weights.
+- Telegram notifications must be idempotent: one daily prediction notification maximum, plus a separate result update.
+
+## Integrity rules
+- Missing data is missing, never filled by guessing.
+- Distinguish confirmed facts, reported information, model estimates and assumptions.
+- If bookmaker odds or lineups are unavailable, do not claim a fully verified bet.
+- Responsible-gambling note: predictions are uncertain and no result is guaranteed.
