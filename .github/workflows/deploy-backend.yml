@@ -1,0 +1,51 @@
+name: Deploy KeshaKHL backend
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+    paths:
+      - "backend/**"
+      - ".github/workflows/deploy-backend.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Deploy over SSH
+        env:
+          VPS_HOST: ${{ secrets.VPS_HOST }}
+          VPS_USER: ${{ secrets.VPS_USER }}
+          VPS_SSH_KEY: ${{ secrets.VPS_SSH_KEY }}
+          ADMIN_TOKEN: ${{ secrets.KESHAKHL_ADMIN_TOKEN }}
+        run: |
+          set -euo pipefail
+          for name in VPS_HOST VPS_USER VPS_SSH_KEY ADMIN_TOKEN; do
+            if [ -z "${!name:-}" ]; then
+              echo "Missing required GitHub Actions secret: $name"
+              exit 1
+            fi
+          done
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$VPS_SSH_KEY" > ~/.ssh/id_ed25519
+          chmod 600 ~/.ssh/id_ed25519
+          ssh-keyscan -H "$VPS_HOST" >> ~/.ssh/known_hosts
+          ssh "$VPS_USER@$VPS_HOST" 'set -e
+            if [ ! -d /opt/KeshaKHL/.git ]; then
+              git clone https://github.com/okirill53-cyber/KeshaKHL.git /opt/KeshaKHL
+            else
+              git -C /opt/KeshaKHL fetch origin main
+              git -C /opt/KeshaKHL reset --hard origin/main
+            fi
+            cd /opt/KeshaKHL/backend
+            if ! command -v docker >/dev/null 2>&1; then
+              echo "Docker is required on the VPS"
+              exit 1
+            fi
+            docker compose version
+          '
+          printf 'DATABASE_PATH=/data/keshakhl.db\nADMIN_TOKEN=%s\nCORS_ORIGINS=*\n' "$ADMIN_TOKEN" | ssh "$VPS_USER@$VPS_HOST" 'cat > /opt/KeshaKHL/backend/.env && chmod 600 /opt/KeshaKHL/backend/.env'
+          ssh "$VPS_USER@$VPS_HOST" 'cd /opt/KeshaKHL/backend && docker compose up -d --build && sleep 3 && curl --fail http://127.0.0.1:8000/health'
