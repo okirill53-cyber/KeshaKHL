@@ -28,7 +28,6 @@ jobs:
       - name: Build public JSON
         run: python3 scripts/publish_public_data.py
       - name: Collect verified prematch KHL odds (optional provider token)
-        if: ${{ env.ODDS_DATA_API_TOKEN != '' }}
         env:
           ODDS_DATA_API_TOKEN: ${{ secrets.ODDS_DATA_API_TOKEN }}
         run: python3 scripts/collect_odds.py
