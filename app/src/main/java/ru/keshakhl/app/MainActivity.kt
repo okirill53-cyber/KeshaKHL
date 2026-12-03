@@ -77,17 +77,17 @@ object Api {
 @Composable
 fun KeshaKHLApp(context: Context) {
     val prefs = remember { context.getSharedPreferences("khl", Context.MODE_PRIVATE) }
-    var server by remember { mutableStateOf(prefs.getString("server_url", "https://okirill53-cyber.github.io/KeshaKHL") ?: "https://okirill53-cyber.github.io/KeshaKHL") }
+    var server by remember { mutableStateOf(prefs.getString("server_url", "https://raw.githubusercontent.com/okirill53-cyber/KeshaKHL/main/docs") ?: "https://raw.githubusercontent.com/okirill53-cyber/KeshaKHL/main/docs") }
     var tab by remember { mutableStateOf(0) }
     var loading by remember { mutableStateOf(false) }
     var error by remember { mutableStateOf("") }
     var prediction by remember { mutableStateOf<Prediction?>(null) }
     var matches by remember { mutableStateOf<List<String>>(emptyList()) }
     var stats by remember { mutableStateOf<JSONObject?>(null) }
-    var info by remember { mutableStateOf("Укажи адрес backend-сервера в настройках") }
+    var info by remember { mutableStateOf("Нажми «Обновить», чтобы загрузить данные GitHub") }
 
     suspend fun load() {
-        if (server.isBlank()) { info = "Сначала укажи адрес backend-сервера"; return }
+        if (server.isBlank()) { info = "Не задан адрес публичных данных"; return }
         loading = true; error = ""
         try {
             prediction = Api.latest(server)
@@ -214,7 +214,7 @@ fun KeshaKHLApp(context: Context) {
                     else -> {
                         Text("ПОДКЛЮЧЕНИЕ", color = Blue, fontWeight = FontWeight.Bold)
                         Spacer(Modifier.height(12.dp))
-                        Text("Адрес публичного API GitHub Pages", color = Muted, fontSize = 12.sp)
+                        Text("Адрес публичных данных GitHub", color = Muted, fontSize = 12.sp)
                         OutlinedTextField(value = server, onValueChange = { server = it }, modifier = Modifier.fillMaxWidth(), placeholder = { Text("https://your-server.ru") }, singleLine = true, label = { Text("URL сервера") })
                         Spacer(Modifier.height(8.dp))
                         Button(onClick = {
@@ -223,7 +223,7 @@ fun KeshaKHLApp(context: Context) {
                         }, modifier = Modifier.fillMaxWidth()) { Text("Сохранить и подключить") }
                         Spacer(Modifier.height(18.dp))
                         Text("Автообновление", fontWeight = FontWeight.Bold)
-                        Text("Расписание обновляется GitHub Actions каждые три часа. Приложение читает публичные JSON-данные GitHub Pages. Токен и твой VPS не нужны.", color = Muted, fontSize = 12.sp)
+                        Text("GitHub Actions обновляет расписание каждые три часа. Приложение читает открытые JSON-файлы репозитория. Токен и VPS не нужны.", color = Muted, fontSize = 12.sp)
                         Spacer(Modifier.height(18.dp))
                         Text("Стратегия", fontWeight = FontWeight.Bold)
                         Text("В проект включён полный KHLPRO v5: коэффициент строго выше 1.58 и не выше 5.00; сравнение всех разрешённых рынков; один обоснованный прогноз в день; без автоматического выбора ТМ 4.5.", color = Muted, fontSize = 12.sp)
