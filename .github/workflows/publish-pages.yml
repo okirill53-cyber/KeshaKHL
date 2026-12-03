@@ -1,0 +1,41 @@
+name: Publish KeshaKHL public data
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "15 */3 * * *"
+  push:
+    branches: [ main ]
+    paths:
+      - "scripts/publish_public_data.py"
+      - ".github/workflows/publish-pages.yml"
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: true
+
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Build public JSON
+        run: python3 scripts/publish_public_data.py
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+      - name: Deploy Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
