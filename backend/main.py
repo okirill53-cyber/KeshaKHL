@@ -75,6 +75,43 @@ def predictions(limit:int=30):
     c=conn(); rows=c.execute("SELECT * FROM predictions ORDER BY prediction_date DESC LIMIT ?",(min(max(limit,1),100),)).fetchall(); c.close()
     return {"predictions":[dict(r) for r in rows]}
 
+@app.get("/api/odds/best")
+def best_odds(match_id:Optional[str]=None,max_age_seconds:int=300):
+    """Best fresh quote per exact market/selection/line; stale prices are excluded."""
+    max_age_seconds=min(max(max_age_seconds,1),3600)
+    c=conn()
+    if match_id:
+        rows=c.execute("SELECT * FROM odds WHERE match_id=? ORDER BY captured_at DESC",(match_id,)).fetchall()
+    else:
+        rows=c.execute("SELECT * FROM odds ORDER BY captured_at DESC LIMIT 5000").fetchall()
+    c.close()
+    now=datetime.now(timezone.utc)
+    best={}
+    for row in rows:
+        item=dict(row)
+        try:
+            captured=datetime.fromisoformat(item["captured_at"].replace("Z","+00:00"))
+            if captured.tzinfo is None: captured=captured.replace(tzinfo=timezone.utc)
+            age=(now-captured.astimezone(timezone.utc)).total_seconds()
+        except Exception:
+            continue
+        if age< -30 or age>max_age_seconds: continue
+        key=(item["match_id"],item["market"],item["selection"],item["line"])
+        old=best.get(key)
+        if old is None or item["price"]>old["price"]:
+            item["age_seconds"]=max(0,int(age))
+            best[key]=item
+    return {"quotes":list(best.values()),"max_age_seconds":max_age_seconds,
+            "note":"Only exact market, selection and line matches are compared. Old quotes are omitted."}
+
+@app.get("/api/odds/history/{match_id}")
+def odds_history(match_id:str,limit:int=200):
+    c=conn()
+    rows=c.execute("SELECT * FROM odds WHERE match_id=? ORDER BY captured_at DESC LIMIT ?",
+                   (match_id,min(max(limit,1),1000))).fetchall()
+    c.close()
+    return {"match_id":match_id,"quotes":[dict(r) for r in rows]}
+
 @app.post("/api/admin/matches",dependencies=[Depends(admin)])
 def put_match(m:MatchIn):
     c=conn(); c.execute("INSERT OR REPLACE INTO matches VALUES(?,?,?,?,?,?,?)",(m.id,m.game_date,m.home,m.away,m.status,json.dumps(m.raw,ensure_ascii=False),datetime.now(timezone.utc).isoformat())); c.commit(); c.close()
