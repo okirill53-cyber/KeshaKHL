@@ -100,11 +100,9 @@ def main():
 
     now = datetime.now(timezone.utc)
     fetched_at = now.isoformat()
-    day = now.strftime("%Y%m%d")
     upcoming = api_get("/v1/bet365/upcoming", {
         "sport_id": SPORT_ID,
         "league_id": KHL_LEAGUE_ID,
-        "day": day,
         "page": 1,
     }, token)
 
@@ -114,7 +112,7 @@ def main():
     for page in range(2, total_pages + 1):
         next_page = api_get("/v1/bet365/upcoming", {
             "sport_id": SPORT_ID, "league_id": KHL_LEAGUE_ID,
-            "day": day, "page": page,
+            "page": page,
         }, token)
         events.extend(next_page.get("results") or [])
 
