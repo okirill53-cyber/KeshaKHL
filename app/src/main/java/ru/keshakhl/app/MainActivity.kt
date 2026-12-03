@@ -44,6 +44,10 @@ data class Prediction(
     val probability: String, val reason: String, val risk: String, val status: String
 )
 
+data class SourceStatus(
+    val name: String, val status: String, val records: String
+)
+
 object Api {
     private val client = OkHttpClient()
     private suspend fun get(url: String): String = withContext(Dispatchers.IO) {
@@ -67,6 +71,19 @@ object Api {
     suspend fun stats(base: String): JSONObject {
         return JSONObject(get(base.trimEnd('/') + "/api/stats.json"))
     }
+    suspend fun sources(base: String): Pair<String, List<SourceStatus>> {
+        val root = JSONObject(get(base.trimEnd('/') + "/api/sources-status.json"))
+        val arr = root.optJSONArray("sources")
+        val list = if (arr == null) emptyList() else (0 until arr.length()).mapNotNull { i ->
+            val item = arr.optJSONObject(i) ?: return@mapNotNull null
+            SourceStatus(
+                item.optString("name", "Источник"),
+                item.optString("status", "unknown"),
+                item.optString("record_count", "—")
+            )
+        }
+        return Pair(root.optString("updated_at", ""), list)
+    }
     suspend fun today(base: String): List<String> {
         val raw = get(base.trimEnd('/') + "/api/today.json")
         val arr = JSONObject(raw).optJSONArray("matches") ?: return emptyList()
@@ -84,6 +101,8 @@ fun KeshaKHLApp(context: Context) {
     var prediction by remember { mutableStateOf<Prediction?>(null) }
     var matches by remember { mutableStateOf<List<String>>(emptyList()) }
     var stats by remember { mutableStateOf<JSONObject?>(null) }
+    var sourceStatuses by remember { mutableStateOf<List<SourceStatus>>(emptyList()) }
+    var dataUpdatedAt by remember { mutableStateOf("") }
     var info by remember { mutableStateOf("Загружаю расписание КХЛ…") }
     val scope = rememberCoroutineScope()
 
@@ -94,6 +113,9 @@ fun KeshaKHLApp(context: Context) {
             prediction = Api.latest(server)
             matches = Api.today(server)
             stats = Api.stats(server)
+            val sourceData = Api.sources(server)
+            dataUpdatedAt = sourceData.first
+            sourceStatuses = sourceData.second
             info = if (prediction == null) "На сегодня подтверждённого прогноза пока нет" else "Данные обновлены"
         } catch (e: Exception) { error = e.message ?: "Не удалось подключиться"; info = "Нет соединения с сервером" }
         loading = false
@@ -172,7 +194,7 @@ fun KeshaKHLApp(context: Context) {
                     1 -> {
                         Text("МАТЧИ ИГРОВОГО ДНЯ", color = Blue, fontWeight = FontWeight.Bold)
                         Spacer(Modifier.height(10.dp))
-                        if (matches.isEmpty()) Text("Список появится после подключения backend.", color = Muted)
+                        if (matches.isEmpty()) Text("На эту дату в расписании нет матчей.", color = Muted)
                         LazyColumn(verticalArrangement = Arrangement.spacedBy(8.dp)) {
                             items(matches) { m ->
                                 Card(colors = CardDefaults.cardColors(containerColor = Panel)) {
@@ -226,7 +248,50 @@ fun KeshaKHLApp(context: Context) {
                         }, modifier = Modifier.fillMaxWidth()) { Text("Сохранить и подключить") }
                         Spacer(Modifier.height(18.dp))
                         Text("Автообновление", fontWeight = FontWeight.Bold)
-                        Text("GitHub Actions обновляет расписание каждые три часа. Приложение читает открытые JSON-файлы репозитория. Токен и VPS не нужны.", color = Muted, fontSize = 12.sp)
+                        Text("GitHub Actions обновляет открытые данные каждые три часа. Приложение читает JSON-файлы напрямую из GitHub Pages; VPS не используется.", color = Muted, fontSize = 12.sp)
+                        if (dataUpdatedAt.isNotBlank()) {
+                            Spacer(Modifier.height(8.dp))
+                            Text("Последнее обновление: $dataUpdatedAt", color = Muted, fontSize = 11.sp)
+                        }
+                        Spacer(Modifier.height(12.dp))
+                        Text("Состояние источников", fontWeight = FontWeight.Bold)
+                        if (sourceStatuses.isEmpty()) {
+                            Text("Статусы источников пока не загружены.", color = Muted, fontSize = 12.sp)
+                        } else {
+                            sourceStatuses.forEach { source ->
+                                Card(
+                                    modifier = Modifier.fillMaxWidth().padding(vertical = 3.dp),
+                                    colors = CardDefaults.cardColors(containerColor = Panel)
+                                ) {
+                                    Row(
+                                        Modifier.fillMaxWidth().padding(10.dp),
+                                        verticalAlignment = Alignment.CenterVertically
+                                    ) {
+                                        Column(Modifier.weight(1f)) {
+                                            Text(source.name, fontSize = 12.sp, fontWeight = FontWeight.SemiBold)
+                                            if (source.records.isNotBlank() && source.records != "—") {
+                                                Text("Записей: " + source.records, color = Muted, fontSize = 10.sp)
+                                            }
+                                        }
+                                        val statusLabel = when (source.status) {
+                                            "ok" -> "Работает"
+                                            "error" -> "Ошибка"
+                                            "catalogued_not_connected" -> "Не подключён"
+                                            else -> source.status
+                                        }
+                                        Text(
+                                            statusLabel,
+                                            color = when (source.status) {
+                                                "ok" -> Color(0xFF72D6A0)
+                                                "error" -> Color(0xFFFF7777)
+                                                else -> Muted
+                                            },
+                                            fontSize = 10.sp
+                                        )
+                                    }
+                                }
+                            }
+                        }
                         Spacer(Modifier.height(18.dp))
                         Text("Стратегия", fontWeight = FontWeight.Bold)
                         Text("В проект включён полный KHLPRO v5: коэффициент строго выше 1.58 и не выше 5.00; сравнение всех разрешённых рынков; один обоснованный прогноз в день; без автоматического выбора ТМ 4.5.", color = Muted, fontSize = 12.sp)
