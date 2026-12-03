@@ -1,7 +1,7 @@
 import os, json, sqlite3, math, secrets
 from datetime import datetime, date, timezone
 from zoneinfo import ZoneInfo
-from typing import Optional
+from typing import Optional, Literal
 import httpx
 from fastapi import FastAPI, HTTPException, Header, Depends
 from fastapi.middleware.cors import CORSMiddleware
@@ -109,22 +109,27 @@ def put_prediction(p:PredictionIn):
     c.close(); return {"saved":True,"expected_value":round(ev,4),"date":day}
 
 @app.post("/api/admin/results/{match_id}",dependencies=[Depends(admin)])
-def put_result(match_id:str,home_score:int,away_score:int,final_status:str="finished"):
+def put_result(match_id:str,home_score:int,away_score:int,final_status:Literal["won","lost","void"]):
+    # Settlement is explicit: a match finishing does not automatically mean a prediction won.
     c=conn()
+    if not c.execute("SELECT 1 FROM matches WHERE id=?",(match_id,)).fetchone():
+        c.close(); raise HTTPException(404,"Unknown match")
     c.execute("INSERT OR REPLACE INTO results VALUES(?,?,?,?,?)",(match_id,home_score,away_score,final_status,datetime.now(timezone.utc).isoformat()))
-    c.execute("UPDATE predictions SET status=? WHERE match_id=?",("won" if final_status=="finished" else final_status,match_id))
-    c.commit(); c.close(); return {"saved":True}
+    c.execute("UPDATE predictions SET status=? WHERE match_id=?",(final_status,match_id))
+    c.commit(); c.close(); return {"saved":True,"settlement":final_status}
 
 @app.get("/api/stats")
 def stats():
     c=conn()
     rows=c.execute("SELECT p.*,r.home_score,r.away_score,r.final_status FROM predictions p LEFT JOIN results r ON p.match_id=r.match_id").fetchall()
     c.close()
-    settled=[r for r in rows if r["final_status"]=="finished"]
-    won=sum(1 for r in settled if r["status"]=="won")
-    pnl=sum((r["odds"]-1 if r["status"]=="won" else -1) for r in settled)
-    brier=sum((r["probability"]-(1 if r["status"]=="won" else 0))**2 for r in settled)/len(settled) if settled else None
-    return {"predictions":len(rows),"settled":len(settled),"wins":won,"losses":len(settled)-won,"win_rate":won/len(settled) if settled else None,"roi":pnl/len(settled) if settled else None,"brier_score":brier,"note":"CLV and log-loss require closing odds and calibrated probability records; not reported until available."}
+    settled=[r for r in rows if r["final_status"] in ("won","lost","void")]
+    decisive=[r for r in settled if r["final_status"] in ("won","lost")]
+    won=sum(1 for r in settled if r["final_status"]=="won")
+    lost=sum(1 for r in settled if r["final_status"]=="lost")
+    pnl=sum((r["odds"]-1 if r["final_status"]=="won" else -1 if r["final_status"]=="lost" else 0) for r in settled)
+    brier=sum((r["probability"]-(1 if r["final_status"]=="won" else 0))**2 for r in decisive)/len(decisive) if decisive else None
+    return {"predictions":len(rows),"settled":len(settled),"wins":won,"losses":lost,"void":len(settled)-len(decisive),"win_rate":won/len(decisive) if decisive else None,"roi":pnl/len(settled) if settled else None,"brier_score":brier,"note":"Settlements must be entered explicitly as won/lost/void. CLV and log-loss require closing odds and calibrated probability records."}
 
 @app.post("/api/refresh",dependencies=[Depends(admin)])
 async def refresh():
