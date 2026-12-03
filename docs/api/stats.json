@@ -1,0 +1,10 @@
+{
+  "predictions": 0,
+  "settled": 0,
+  "wins": 0,
+  "losses": 0,
+  "void": 0,
+  "win_rate": null,
+  "roi": null,
+  "brier_score": null
+}
