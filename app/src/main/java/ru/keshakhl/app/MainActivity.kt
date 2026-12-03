@@ -84,7 +84,8 @@ fun KeshaKHLApp(context: Context) {
     var prediction by remember { mutableStateOf<Prediction?>(null) }
     var matches by remember { mutableStateOf<List<String>>(emptyList()) }
     var stats by remember { mutableStateOf<JSONObject?>(null) }
-    var info by remember { mutableStateOf("Нажми «Обновить», чтобы загрузить данные GitHub") }
+    var info by remember { mutableStateOf("Загружаю расписание КХЛ…") }
+    val scope = rememberCoroutineScope()
 
     suspend fun load() {
         if (server.isBlank()) { info = "Не задан адрес публичных данных"; return }
@@ -97,6 +98,8 @@ fun KeshaKHLApp(context: Context) {
         } catch (e: Exception) { error = e.message ?: "Не удалось подключиться"; info = "Нет соединения с сервером" }
         loading = false
     }
+
+    LaunchedEffect(Unit) { load() }
 
     MaterialTheme(colorScheme = darkColorScheme(
         primary = Blue, background = Navy, surface = Panel, onBackground = Color.White,
@@ -119,7 +122,7 @@ fun KeshaKHLApp(context: Context) {
                         Text("АНАЛИТИКА КХЛ • ЕЖЕДНЕВНЫЙ ПРОГНОЗ", fontSize = 9.sp, color = Muted, letterSpacing = 1.sp)
                     }
                     Spacer(Modifier.weight(1f))
-                    IconButton(onClick = { kotlinx.coroutines.MainScope().launch { load() } }) {
+                    IconButton(onClick = { scope.launch { load() } }) {
                         Icon(Icons.Default.Refresh, "Обновить", tint = Blue)
                     }
                 }
@@ -136,7 +139,7 @@ fun KeshaKHLApp(context: Context) {
                                     Spacer(Modifier.height(8.dp))
                                     Text(error.ifBlank { info }, color = Muted)
                                     Spacer(Modifier.height(14.dp))
-                                    Button(onClick = { kotlinx.coroutines.MainScope().launch { load() } }) { Text("Проверить") }
+                                    Button(onClick = { scope.launch { load() } }) { Text("Проверить") }
                                 }
                             }
                         } else {
@@ -209,7 +212,7 @@ fun KeshaKHLApp(context: Context) {
                             }
                         }
                         Spacer(Modifier.height(12.dp))
-                        Button(onClick = { kotlinx.coroutines.MainScope().launch { load() } }, modifier = Modifier.fillMaxWidth()) { Text("Обновить статистику") }
+                        Button(onClick = { scope.launch { load() } }, modifier = Modifier.fillMaxWidth()) { Text("Обновить статистику") }
                     }
                     else -> {
                         Text("ПОДКЛЮЧЕНИЕ", color = Blue, fontWeight = FontWeight.Bold)
@@ -219,7 +222,7 @@ fun KeshaKHLApp(context: Context) {
                         Spacer(Modifier.height(8.dp))
                         Button(onClick = {
                             prefs.edit().putString("server_url", server.trim()).apply()
-                            kotlinx.coroutines.MainScope().launch { load() }
+                            scope.launch { load() }
                         }, modifier = Modifier.fillMaxWidth()) { Text("Сохранить и подключить") }
                         Spacer(Modifier.height(18.dp))
                         Text("Автообновление", fontWeight = FontWeight.Bold)
