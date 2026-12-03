@@ -28,3 +28,21 @@ def test_settlement_is_not_assumed_from_final_score():
     assert r.status_code==200
     assert r.json()["settlement"]=="lost"
     assert client.get("/api/stats").json()["losses"]==1
+
+def test_best_odds_compares_books_for_same_outcome():
+    client.post("/api/admin/matches",headers={"X-Admin-Token":"test-secret"},json={"id":"odds-g1","game_date":"2026-12-03","home":"A","away":"B"})
+    for book,price in [("Book A",1.91),("Book B",2.05)]:
+        r=client.post("/api/admin/odds",headers={"X-Admin-Token":"test-secret"},json={"match_id":"odds-g1","bookmaker":book,"market":"moneyline","selection":"home","price":price})
+        assert r.status_code==200
+    data=client.get("/api/odds/best?match_id=odds-g1").json()["quotes"]
+    assert len(data)==1
+    assert data[0]["bookmaker"]=="Book B"
+    assert data[0]["price"]==2.05
+
+
+def test_best_odds_does_not_mix_markets():
+    client.post("/api/admin/matches",headers={"X-Admin-Token":"test-secret"},json={"id":"odds-g2","game_date":"2026-12-03","home":"A","away":"B"})
+    for market,selection,price in [("moneyline","home",2.0),("total","under",2.1)]:
+        client.post("/api/admin/odds",headers={"X-Admin-Token":"test-secret"},json={"match_id":"odds-g2","bookmaker":"Book","market":market,"selection":selection,"price":price})
+    data=client.get("/api/odds/best?match_id=odds-g2").json()["quotes"]
+    assert len(data)==2
