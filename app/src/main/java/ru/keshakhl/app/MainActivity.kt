@@ -18,14 +18,14 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import androidx.work.*
+
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import okhttp3.OkHttpClient
 import okhttp3.Request
 import org.json.JSONObject
-import java.util.concurrent.TimeUnit
+
 
 private val Navy = Color(0xFF071321)
 private val Panel = Color(0xFF112338)
@@ -35,30 +35,7 @@ private val Muted = Color(0xFF9FB2C8)
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        scheduleDailyRefresh(this)
-        setContent { KeshaKHLApp(this) }
-    }
-}
-
-fun scheduleDailyRefresh(context: Context) {
-    val request = PeriodicWorkRequestBuilder<RefreshWorker>(24, TimeUnit.HOURS)
-        .setConstraints(Constraints.Builder().setRequiredNetworkType(NetworkType.CONNECTED).build())
-        .build()
-    WorkManager.getInstance(context).enqueueUniquePeriodicWork(
-        "keshakhl_daily_refresh", ExistingPeriodicWorkPolicy.KEEP, request
-    )
-}
-
-class RefreshWorker(ctx: Context, params: WorkerParameters) : CoroutineWorker(ctx, params) {
-    override suspend fun doWork(): Result {
-        val prefs = applicationContext.getSharedPreferences("khl", Context.MODE_PRIVATE)
-        val url = prefs.getString("server_url", "") ?: ""
-        val token = prefs.getString("admin_token", "") ?: ""
-        if (url.isBlank() || token.isBlank()) return Result.success()
-        return try {
-            Api.refresh(url, token)
-            Result.success()
-        } catch (_: Exception) { Result.retry() }
+                setContent { KeshaKHLApp(this) }
     }
 }
 
@@ -76,18 +53,8 @@ object Api {
             response.body?.string() ?: "{}"
         }
     }
-    private suspend fun post(url: String, token: String): String = withContext(Dispatchers.IO) {
-        val req = Request.Builder().url(url.trimEnd('/') + "/api/refresh").header("X-Admin-Token", token).post(
-            okhttp3.RequestBody.create(null, ByteArray(0))
-        ).build()
-        client.newCall(req).execute().use { response ->
-            if (!response.isSuccessful) error("Сервер ответил ${response.code}")
-            response.body?.string() ?: "{}"
-        }
-    }
-    suspend fun refresh(base: String, token: String) = post(base, token)
     suspend fun latest(base: String): Prediction? {
-        val raw = get(base.trimEnd('/') + "/api/prediction/latest")
+        val raw = get(base.trimEnd('/') + "/api/prediction-latest.json")
         val o = JSONObject(raw)
         if (o.optBoolean("empty", false)) return null
         return Prediction(
@@ -98,10 +65,10 @@ object Api {
         )
     }
     suspend fun stats(base: String): JSONObject {
-        return JSONObject(get(base.trimEnd('/') + "/api/stats"))
+        return JSONObject(get(base.trimEnd('/') + "/api/stats.json"))
     }
     suspend fun today(base: String): List<String> {
-        val raw = get(base.trimEnd('/') + "/api/today")
+        val raw = get(base.trimEnd('/') + "/api/today.json")
         val arr = JSONObject(raw).optJSONArray("matches") ?: return emptyList()
         return (0 until arr.length()).map { arr.optJSONObject(it)?.optString("name") ?: "" }.filter { it.isNotBlank() }
     }
@@ -110,8 +77,7 @@ object Api {
 @Composable
 fun KeshaKHLApp(context: Context) {
     val prefs = remember { context.getSharedPreferences("khl", Context.MODE_PRIVATE) }
-    var server by remember { mutableStateOf(prefs.getString("server_url", "") ?: "") }
-    var adminToken by remember { mutableStateOf(prefs.getString("admin_token", "") ?: "") }
+    var server by remember { mutableStateOf(prefs.getString("server_url", "https://okirill53-cyber.github.io/KeshaKHL") ?: "https://okirill53-cyber.github.io/KeshaKHL") }
     var tab by remember { mutableStateOf(0) }
     var loading by remember { mutableStateOf(false) }
     var error by remember { mutableStateOf("") }
@@ -248,19 +214,16 @@ fun KeshaKHLApp(context: Context) {
                     else -> {
                         Text("ПОДКЛЮЧЕНИЕ", color = Blue, fontWeight = FontWeight.Bold)
                         Spacer(Modifier.height(12.dp))
-                        Text("Адрес backend-сервера", color = Muted, fontSize = 12.sp)
+                        Text("Адрес публичного API GitHub Pages", color = Muted, fontSize = 12.sp)
                         OutlinedTextField(value = server, onValueChange = { server = it }, modifier = Modifier.fillMaxWidth(), placeholder = { Text("https://your-server.ru") }, singleLine = true, label = { Text("URL сервера") })
                         Spacer(Modifier.height(8.dp))
-                        OutlinedTextField(value = adminToken, onValueChange = { adminToken = it }, modifier = Modifier.fillMaxWidth(), placeholder = { Text("Секретный токен backend") }, singleLine = true, label = { Text("Токен администратора") })
-                        Spacer(Modifier.height(8.dp))
                         Button(onClick = {
-                            prefs.edit().putString("server_url", server.trim()).putString("admin_token", adminToken.trim()).apply()
-                            scheduleDailyRefresh(context)
+                            prefs.edit().putString("server_url", server.trim()).apply()
                             kotlinx.coroutines.MainScope().launch { load() }
                         }, modifier = Modifier.fillMaxWidth()) { Text("Сохранить и подключить") }
                         Spacer(Modifier.height(18.dp))
                         Text("Автообновление", fontWeight = FontWeight.Bold)
-                        Text("Приложение запрашивает обновление у сервера раз в сутки при наличии интернета. Сам ежедневный прогноз и сбор статистики выполняются на backend.", color = Muted, fontSize = 12.sp)
+                        Text("Расписание обновляется GitHub Actions каждые три часа. Приложение читает публичные JSON-данные GitHub Pages. Токен и твой VPS не нужны.", color = Muted, fontSize = 12.sp)
                         Spacer(Modifier.height(18.dp))
                         Text("Стратегия", fontWeight = FontWeight.Bold)
                         Text("В проект включён полный KHLPRO v5: коэффициент строго выше 1.58 и не выше 5.00; сравнение всех разрешённых рынков; один обоснованный прогноз в день; без автоматического выбора ТМ 4.5.", color = Muted, fontSize = 12.sp)
