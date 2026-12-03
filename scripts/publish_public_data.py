@@ -12,7 +12,7 @@ OUT = Path("docs/api")
 BASE = "https://khl.api.webcaster.pro/api/khl_mobile/events_v2.json"
 
 def fetch_page(season: int, page: int):
-    url = f"{BASE}?season={season}&stage=regular&page={page}&locale=ru"
+    url = f"{BASE}?season={season}&stage=regular&page={page}&locale=en"
     req = urllib.request.Request(url, headers={
         "User-Agent": "KeshaKHL-GitHubActions/1.0",
         "Accept": "application/json",
@@ -71,6 +71,10 @@ def main():
         if not rows:
             break
         pages += 1
+        if page == 1 and rows:
+            print('Webcaster sample keys:', sorted(rows[0].keys()) if isinstance(rows[0], dict) else type(rows[0]).__name__)
+            if isinstance(rows[0], dict):
+                print('Webcaster sample:', json.dumps(rows[0], ensure_ascii=False)[:2500])
         for item in rows:
             if isinstance(item, dict):
                 match = normalize(item)
@@ -79,6 +83,8 @@ def main():
         if len(rows) < 16:
             break
     matches = sorted(all_matches.values(), key=lambda x: x["date"])
+    if not matches:
+        raise RuntimeError("No recognizable schedule matches; inspect the Webcaster sample fields above. Refusing to publish an empty schedule.")
     today = now.date().isoformat()
     today_matches = [m for m in matches if m["date"][:10] == today]
     stamp = now.isoformat()
