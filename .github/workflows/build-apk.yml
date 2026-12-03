@@ -35,3 +35,21 @@ jobs:
           name: KeshaKHL-debug-apk
           path: app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
+
+  backend-test:
+    runs-on: ubuntu-24.04
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install backend dependencies
+        run: pip install -r requirements-dev.txt
+      - name: Run backend tests
+        env:
+          DATABASE_PATH: /tmp/keshakhl-test.db
+          ADMIN_TOKEN: test-secret
+        run: pytest -q
