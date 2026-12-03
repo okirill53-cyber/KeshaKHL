@@ -1,6 +1,3847 @@
 {
-  "updated_at": "",
-  "season": null,
-  "count": 0,
-  "matches": []
+  "updated_at": "2026-12-03T13:30:48.313195+05:00",
+  "season": 2027,
+  "count": 480,
+  "matches": [
+    {
+      "id": "3001143",
+      "date": "2026-11-11T21:20:00+05:00",
+      "home": "SKA",
+      "away": "Dynamo Msk",
+      "name": "SKA — Dynamo Msk",
+      "status": "finished"
+    },
+    {
+      "id": "3001139",
+      "date": "2026-11-11T21:20:00+05:00",
+      "home": "CSKA",
+      "away": "Torpedo",
+      "name": "CSKA — Torpedo",
+      "status": "finished"
+    },
+    {
+      "id": "3001135",
+      "date": "2026-11-11T21:20:00+05:00",
+      "home": "HC Sochi",
+      "away": "Lada",
+      "name": "HC Sochi — Lada",
+      "status": "finished"
+    },
+    {
+      "id": "3001163",
+      "date": "2026-11-12T18:50:00+05:00",
+      "home": "Salavat Yulaev",
+      "away": "Ak Bars",
+      "name": "Salavat Yulaev — Ak Bars",
+      "status": "finished"
+    },
+    {
+      "id": "3001159",
+      "date": "2026-11-12T18:50:00+05:00",
+      "home": "Avtomobilist",
+      "away": "Dragons",
+      "name": "Avtomobilist — Dragons",
+      "status": "finished"
+    },
+    {
+      "id": "3001155",
+      "date": "2026-11-12T18:50:00+05:00",
+      "home": "Metallurg Mg",
+      "away": "Avangard",
+      "name": "Metallurg Mg — Avangard",
+      "status": "finished"
+    },
+    {
+      "id": "3001147",
+      "date": "2026-11-12T19:20:00+05:00",
+      "home": "Barys",
+      "away": "Admiral",
+      "name": "Barys — Admiral",
+      "status": "finished"
+    },
+    {
+      "id": "3001167",
+      "date": "2026-11-12T21:20:00+05:00",
+      "home": "Spartak",
+      "away": "Amur",
+      "name": "Spartak — Amur",
+      "status": "finished"
+    },
+    {
+      "id": "3001179",
+      "date": "2026-11-13T20:50:00+05:00",
+      "home": "Torpedo",
+      "away": "Lada",
+      "name": "Torpedo — Lada",
+      "status": "finished"
+    },
+    {
+      "id": "3001175",
+      "date": "2026-11-13T20:50:00+05:00",
+      "home": "Severstal",
+      "away": "Traktor",
+      "name": "Severstal — Traktor",
+      "status": "finished"
+    },
+    {
+      "id": "3001171",
+      "date": "2026-11-13T21:20:00+05:00",
+      "home": "SKA",
+      "away": "Dinamo Mn",
+      "name": "SKA — Dinamo Mn",
+      "status": "finished"
+    },
+    {
+      "id": "3001195",
+      "date": "2026-11-14T15:50:00+05:00",
+      "home": "Neftekhimik",
+      "away": "Avangard",
+      "name": "Neftekhimik — Avangard",
+      "status": "finished"
+    },
+    {
+      "id": "3001191",
+      "date": "2026-11-14T16:20:00+05:00",
+      "home": "Avtomobilist",
+      "away": "Ak Bars",
+      "name": "Avtomobilist — Ak Bars",
+      "status": "finished"
+    },
+    {
+      "id": "3001187",
+      "date": "2026-11-14T18:20:00+05:00",
+      "home": "Spartak",
+      "away": "Admiral",
+      "name": "Spartak — Admiral",
+      "status": "finished"
+    },
+    {
+      "id": "3001199",
+      "date": "2026-11-14T18:50:00+05:00",
+      "home": "Lokomotiv",
+      "away": "Dragons",
+      "name": "Lokomotiv — Dragons",
+      "status": "finished"
+    },
+    {
+      "id": "3001183",
+      "date": "2026-11-14T18:50:00+05:00",
+      "home": "HC Sochi",
+      "away": "Amur",
+      "name": "HC Sochi — Amur",
+      "status": "finished"
+    },
+    {
+      "id": "3001211",
+      "date": "2026-11-15T15:20:00+05:00",
+      "home": "Sibir",
+      "away": "Dynamo Msk",
+      "name": "Sibir — Dynamo Msk",
+      "status": "finished"
+    },
+    {
+      "id": "3001203",
+      "date": "2026-11-15T16:50:00+05:00",
+      "home": "Barys",
+      "away": "Metallurg Mg",
+      "name": "Barys — Metallurg Mg",
+      "status": "finished"
+    },
+    {
+      "id": "3001215",
+      "date": "2026-11-15T18:50:00+05:00",
+      "home": "SKA",
+      "away": "Traktor",
+      "name": "SKA — Traktor",
+      "status": "finished"
+    },
+    {
+      "id": "3001207",
+      "date": "2026-11-15T18:50:00+05:00",
+      "home": "Torpedo",
+      "away": "Dinamo Mn",
+      "name": "Torpedo — Dinamo Mn",
+      "status": "finished"
+    },
+    {
+      "id": "3001219",
+      "date": "2026-11-16T18:50:00+05:00",
+      "home": "Salavat Yulaev",
+      "away": "Admiral",
+      "name": "Salavat Yulaev — Admiral",
+      "status": "finished"
+    },
+    {
+      "id": "3001227",
+      "date": "2026-11-16T21:20:00+05:00",
+      "home": "Lokomotiv",
+      "away": "HC Sochi",
+      "name": "Lokomotiv — HC Sochi",
+      "status": "finished"
+    },
+    {
+      "id": "3001223",
+      "date": "2026-11-16T21:20:00+05:00",
+      "home": "CSKA",
+      "away": "Amur",
+      "name": "CSKA — Amur",
+      "status": "finished"
+    },
+    {
+      "id": "3001231",
+      "date": "2026-11-17T17:20:00+05:00",
+      "home": "Sibir",
+      "away": "Traktor",
+      "name": "Sibir — Traktor",
+      "status": "finished"
+    },
+    {
+      "id": "3001239",
+      "date": "2026-11-17T18:50:00+05:00",
+      "home": "Avtomobilist",
+      "away": "Spartak",
+      "name": "Avtomobilist — Spartak",
+      "status": "finished"
+    },
+    {
+      "id": "3001247",
+      "date": "2026-11-17T19:50:00+05:00",
+      "home": "Lada",
+      "away": "Metallurg Mg",
+      "name": "Lada — Metallurg Mg",
+      "status": "finished"
+    },
+    {
+      "id": "3001243",
+      "date": "2026-11-17T20:50:00+05:00",
+      "home": "Neftekhimik",
+      "away": "Dinamo Mn",
+      "name": "Neftekhimik — Dinamo Mn",
+      "status": "finished"
+    },
+    {
+      "id": "3001235",
+      "date": "2026-11-17T21:20:00+05:00",
+      "home": "Ak Bars",
+      "away": "Dynamo Msk",
+      "name": "Ak Bars — Dynamo Msk",
+      "status": "finished"
+    },
+    {
+      "id": "3001255",
+      "date": "2026-11-18T18:20:00+05:00",
+      "home": "Avangard",
+      "away": "Admiral",
+      "name": "Avangard — Admiral",
+      "status": "finished"
+    },
+    {
+      "id": "3001271",
+      "date": "2026-11-18T18:50:00+05:00",
+      "home": "Salavat Yulaev",
+      "away": "Barys",
+      "name": "Salavat Yulaev — Barys",
+      "status": "finished"
+    },
+    {
+      "id": "3001251",
+      "date": "2026-11-18T20:50:00+05:00",
+      "home": "Severstal",
+      "away": "HC Sochi",
+      "name": "Severstal — HC Sochi",
+      "status": "finished"
+    },
+    {
+      "id": "3001263",
+      "date": "2026-11-18T21:20:00+05:00",
+      "home": "CSKA",
+      "away": "Lokomotiv",
+      "name": "CSKA — Lokomotiv",
+      "status": "finished"
+    },
+    {
+      "id": "3001259",
+      "date": "2026-11-18T21:20:00+05:00",
+      "home": "Dragons",
+      "away": "Amur",
+      "name": "Dragons — Amur",
+      "status": "finished"
+    },
+    {
+      "id": "3001275",
+      "date": "2026-11-19T18:50:00+05:00",
+      "home": "Metallurg Mg",
+      "away": "Traktor",
+      "name": "Metallurg Mg — Traktor",
+      "status": "finished"
+    },
+    {
+      "id": "3001283",
+      "date": "2026-11-19T21:20:00+05:00",
+      "home": "Neftekhimik",
+      "away": "SKA",
+      "name": "Neftekhimik — SKA",
+      "status": "finished"
+    },
+    {
+      "id": "3001279",
+      "date": "2026-11-19T21:20:00+05:00",
+      "home": "Ak Bars",
+      "away": "Spartak",
+      "name": "Ak Bars — Spartak",
+      "status": "finished"
+    },
+    {
+      "id": "3001287",
+      "date": "2026-11-20T17:20:00+05:00",
+      "home": "Sibir",
+      "away": "Avtomobilist",
+      "name": "Sibir — Avtomobilist",
+      "status": "finished"
+    },
+    {
+      "id": "3001303",
+      "date": "2026-11-20T18:20:00+05:00",
+      "home": "Avangard",
+      "away": "Barys",
+      "name": "Avangard — Barys",
+      "status": "finished"
+    },
+    {
+      "id": "3001299",
+      "date": "2026-11-20T20:50:00+05:00",
+      "home": "Severstal",
+      "away": "Amur",
+      "name": "Severstal — Amur",
+      "status": "finished"
+    },
+    {
+      "id": "3001291",
+      "date": "2026-11-20T20:50:00+05:00",
+      "home": "Torpedo",
+      "away": "Lokomotiv",
+      "name": "Torpedo — Lokomotiv",
+      "status": "finished"
+    },
+    {
+      "id": "3001295",
+      "date": "2026-11-20T21:20:00+05:00",
+      "home": "Dragons",
+      "away": "CSKA",
+      "name": "Dragons — CSKA",
+      "status": "finished"
+    },
+    {
+      "id": "3001307",
+      "date": "2026-11-21T15:50:00+05:00",
+      "home": "Neftekhimik",
+      "away": "Spartak",
+      "name": "Neftekhimik — Spartak",
+      "status": "finished"
+    },
+    {
+      "id": "3001311",
+      "date": "2026-11-21T18:50:00+05:00",
+      "home": "HC Sochi",
+      "away": "SKA",
+      "name": "HC Sochi — SKA",
+      "status": "finished"
+    },
+    {
+      "id": "3001323",
+      "date": "2026-11-22T15:50:00+05:00",
+      "home": "Avangard",
+      "away": "Ak Bars",
+      "name": "Avangard — Ak Bars",
+      "status": "finished"
+    },
+    {
+      "id": "3001331",
+      "date": "2026-11-22T16:20:00+05:00",
+      "home": "Barys",
+      "away": "Dinamo Mn",
+      "name": "Barys — Dinamo Mn",
+      "status": "finished"
+    },
+    {
+      "id": "3001327",
+      "date": "2026-11-22T18:50:00+05:00",
+      "home": "Dragons",
+      "away": "Lada",
+      "name": "Dragons — Lada",
+      "status": "finished"
+    },
+    {
+      "id": "3001315",
+      "date": "2026-11-22T18:50:00+05:00",
+      "home": "Torpedo",
+      "away": "Avtomobilist",
+      "name": "Torpedo — Avtomobilist",
+      "status": "finished"
+    },
+    {
+      "id": "3001319",
+      "date": "2026-11-22T21:36:00+05:00",
+      "home": "Dynamo Msk",
+      "away": "CSKA",
+      "name": "Dynamo Msk — CSKA",
+      "status": "finished"
+    },
+    {
+      "id": "3001335",
+      "date": "2026-11-23T17:20:00+05:00",
+      "home": "Sibir",
+      "away": "Severstal",
+      "name": "Sibir — Severstal",
+      "status": "finished"
+    },
+    {
+      "id": "3001351",
+      "date": "2026-11-24T14:20:00+05:00",
+      "home": "Admiral",
+      "away": "Ak Bars",
+      "name": "Admiral — Ak Bars",
+      "status": "finished"
+    },
+    {
+      "id": "3001347",
+      "date": "2026-11-24T18:50:00+05:00",
+      "home": "Metallurg Mg",
+      "away": "Dinamo Mn",
+      "name": "Metallurg Mg — Dinamo Mn",
+      "status": "finished"
+    },
+    {
+      "id": "3001343",
+      "date": "2026-11-24T18:50:00+05:00",
+      "home": "Salavat Yulaev",
+      "away": "Neftekhimik",
+      "name": "Salavat Yulaev — Neftekhimik",
+      "status": "finished"
+    },
+    {
+      "id": "3001339",
+      "date": "2026-11-24T18:50:00+05:00",
+      "home": "Traktor",
+      "away": "Lada",
+      "name": "Traktor — Lada",
+      "status": "finished"
+    },
+    {
+      "id": "3001355",
+      "date": "2026-11-24T21:20:00+05:00",
+      "home": "Dynamo Msk",
+      "away": "Avtomobilist",
+      "name": "Dynamo Msk — Avtomobilist",
+      "status": "finished"
+    },
+    {
+      "id": "3001367",
+      "date": "2026-11-25T18:50:00+05:00",
+      "home": "Barys",
+      "away": "Severstal",
+      "name": "Barys — Severstal",
+      "status": "finished"
+    },
+    {
+      "id": "3001363",
+      "date": "2026-11-25T20:50:00+05:00",
+      "home": "Torpedo",
+      "away": "Sibir",
+      "name": "Torpedo — Sibir",
+      "status": "finished"
+    },
+    {
+      "id": "3001359",
+      "date": "2026-11-25T21:20:00+05:00",
+      "home": "SKA",
+      "away": "Lokomotiv",
+      "name": "SKA — Lokomotiv",
+      "status": "finished"
+    },
+    {
+      "id": "3001383",
+      "date": "2026-11-26T13:50:00+05:00",
+      "home": "Amur",
+      "away": "Ak Bars",
+      "name": "Amur — Ak Bars",
+      "status": "finished"
+    },
+    {
+      "id": "3001371",
+      "date": "2026-11-26T14:20:00+05:00",
+      "home": "Admiral",
+      "away": "Avangard",
+      "name": "Admiral — Avangard",
+      "status": "finished"
+    },
+    {
+      "id": "3001391",
+      "date": "2026-11-26T18:50:00+05:00",
+      "home": "Salavat Yulaev",
+      "away": "Dinamo Mn",
+      "name": "Salavat Yulaev — Dinamo Mn",
+      "status": "finished"
+    },
+    {
+      "id": "3001375",
+      "date": "2026-11-26T18:50:00+05:00",
+      "home": "Traktor",
+      "away": "Avtomobilist",
+      "name": "Traktor — Avtomobilist",
+      "status": "finished"
+    },
+    {
+      "id": "3001387",
+      "date": "2026-11-26T21:20:00+05:00",
+      "home": "Spartak",
+      "away": "CSKA",
+      "name": "Spartak — CSKA",
+      "status": "finished"
+    },
+    {
+      "id": "3001379",
+      "date": "2026-11-26T21:20:00+05:00",
+      "home": "HC Sochi",
+      "away": "Neftekhimik",
+      "name": "HC Sochi — Neftekhimik",
+      "status": "finished"
+    },
+    {
+      "id": "3001395",
+      "date": "2026-11-27T19:50:00+05:00",
+      "home": "Lada",
+      "away": "Lokomotiv",
+      "name": "Lada — Lokomotiv",
+      "status": "finished"
+    },
+    {
+      "id": "3001403",
+      "date": "2026-11-27T20:50:00+05:00",
+      "home": "Severstal",
+      "away": "Sibir",
+      "name": "Severstal — Sibir",
+      "status": "finished"
+    },
+    {
+      "id": "3001399",
+      "date": "2026-11-27T21:20:00+05:00",
+      "home": "SKA",
+      "away": "Barys",
+      "name": "SKA — Barys",
+      "status": "finished"
+    },
+    {
+      "id": "3001419",
+      "date": "2026-11-28T11:50:00+05:00",
+      "home": "Amur",
+      "away": "Avangard",
+      "name": "Amur — Avangard",
+      "status": "finished"
+    },
+    {
+      "id": "3001415",
+      "date": "2026-11-28T15:50:00+05:00",
+      "home": "Traktor",
+      "away": "Metallurg Mg",
+      "name": "Traktor — Metallurg Mg",
+      "status": "finished"
+    },
+    {
+      "id": "3001411",
+      "date": "2026-11-28T18:50:00+05:00",
+      "home": "HC Sochi",
+      "away": "Dragons",
+      "name": "HC Sochi — Dragons",
+      "status": "finished"
+    },
+    {
+      "id": "3001407",
+      "date": "2026-11-28T18:50:00+05:00",
+      "home": "Spartak",
+      "away": "Torpedo",
+      "name": "Spartak — Torpedo",
+      "status": "finished"
+    },
+    {
+      "id": "3001427",
+      "date": "2026-11-29T15:50:00+05:00",
+      "home": "Neftekhimik",
+      "away": "Barys",
+      "name": "Neftekhimik — Barys",
+      "status": "finished"
+    },
+    {
+      "id": "3001423",
+      "date": "2026-11-29T15:50:00+05:00",
+      "home": "SKA",
+      "away": "Salavat Yulaev",
+      "name": "SKA — Salavat Yulaev",
+      "status": "finished"
+    },
+    {
+      "id": "3001431",
+      "date": "2026-11-29T18:50:00+05:00",
+      "home": "Severstal",
+      "away": "Lokomotiv",
+      "name": "Severstal — Lokomotiv",
+      "status": "finished"
+    },
+    {
+      "id": "3001443",
+      "date": "2026-11-30T17:20:00+05:00",
+      "home": "Sibir",
+      "away": "Metallurg Mg",
+      "name": "Sibir — Metallurg Mg",
+      "status": "finished"
+    },
+    {
+      "id": "3001447",
+      "date": "2026-11-30T21:20:00+05:00",
+      "home": "CSKA",
+      "away": "Dragons",
+      "name": "CSKA — Dragons",
+      "status": "finished"
+    },
+    {
+      "id": "3001439",
+      "date": "2026-11-30T21:20:00+05:00",
+      "home": "HC Sochi",
+      "away": "Admiral",
+      "name": "HC Sochi — Admiral",
+      "status": "finished"
+    },
+    {
+      "id": "3001435",
+      "date": "2026-11-30T21:20:00+05:00",
+      "home": "Dynamo Msk",
+      "away": "Torpedo",
+      "name": "Dynamo Msk — Torpedo",
+      "status": "finished"
+    },
+    {
+      "id": "3001455",
+      "date": "2026-12-01T18:50:00+05:00",
+      "home": "Avtomobilist",
+      "away": "Barys",
+      "name": "Avtomobilist — Barys",
+      "status": "finished"
+    },
+    {
+      "id": "3001459",
+      "date": "2026-12-01T19:50:00+05:00",
+      "home": "Lada",
+      "away": "Traktor",
+      "name": "Lada — Traktor",
+      "status": "finished"
+    },
+    {
+      "id": "3001451",
+      "date": "2026-12-01T20:50:00+05:00",
+      "home": "Ak Bars",
+      "away": "Salavat Yulaev",
+      "name": "Ak Bars — Salavat Yulaev",
+      "status": "finished"
+    },
+    {
+      "id": "3001471",
+      "date": "2026-12-02T18:20:00+05:00",
+      "home": "Avangard",
+      "away": "Spartak",
+      "name": "Avangard — Spartak",
+      "status": "finished"
+    },
+    {
+      "id": "3001467",
+      "date": "2026-12-02T20:50:00+05:00",
+      "home": "Neftekhimik",
+      "away": "Amur",
+      "name": "Neftekhimik — Amur",
+      "status": "finished"
+    },
+    {
+      "id": "3001463",
+      "date": "2026-12-02T20:50:00+05:00",
+      "home": "Lokomotiv",
+      "away": "Dynamo Msk",
+      "name": "Lokomotiv — Dynamo Msk",
+      "status": "finished"
+    },
+    {
+      "id": "3001479",
+      "date": "2026-12-02T21:00:00+05:00",
+      "home": "Dinamo Mn",
+      "away": "Admiral",
+      "name": "Dinamo Mn — Admiral",
+      "status": "finished"
+    },
+    {
+      "id": "3001475",
+      "date": "2026-12-02T21:20:00+05:00",
+      "home": "CSKA",
+      "away": "Severstal",
+      "name": "CSKA — Severstal",
+      "status": "finished"
+    },
+    {
+      "id": "3000687",
+      "date": "2026-12-02T21:20:00+05:00",
+      "home": "Torpedo",
+      "away": "HC Sochi",
+      "name": "Torpedo — HC Sochi",
+      "status": "finished"
+    },
+    {
+      "id": "3001487",
+      "date": "2026-12-03T18:50:00+05:00",
+      "home": "Metallurg Mg",
+      "away": "SKA",
+      "name": "Metallurg Mg — SKA",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001483",
+      "date": "2026-12-03T18:50:00+05:00",
+      "home": "Avtomobilist",
+      "away": "Traktor",
+      "name": "Avtomobilist — Traktor",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001495",
+      "date": "2026-12-04T17:20:00+05:00",
+      "home": "Sibir",
+      "away": "Spartak",
+      "name": "Sibir — Spartak",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001515",
+      "date": "2026-12-04T18:50:00+05:00",
+      "home": "Salavat Yulaev",
+      "away": "Amur",
+      "name": "Salavat Yulaev — Amur",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001511",
+      "date": "2026-12-04T19:50:00+05:00",
+      "home": "Lada",
+      "away": "HC Sochi",
+      "name": "Lada — HC Sochi",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001507",
+      "date": "2026-12-04T20:50:00+05:00",
+      "home": "Lokomotiv",
+      "away": "Severstal",
+      "name": "Lokomotiv — Severstal",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001503",
+      "date": "2026-12-04T20:50:00+05:00",
+      "home": "Neftekhimik",
+      "away": "CSKA",
+      "name": "Neftekhimik — CSKA",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001499",
+      "date": "2026-12-04T21:20:00+05:00",
+      "home": "Dinamo Mn",
+      "away": "Dynamo Msk",
+      "name": "Dinamo Mn — Dynamo Msk",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001491",
+      "date": "2026-12-04T21:20:00+05:00",
+      "home": "Torpedo",
+      "away": "Admiral",
+      "name": "Torpedo — Admiral",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001523",
+      "date": "2026-12-05T16:20:00+05:00",
+      "home": "Metallurg Mg",
+      "away": "Traktor",
+      "name": "Metallurg Mg — Traktor",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001519",
+      "date": "2026-12-05T16:50:00+05:00",
+      "home": "Avtomobilist",
+      "away": "SKA",
+      "name": "Avtomobilist — SKA",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001531",
+      "date": "2026-12-06T15:50:00+05:00",
+      "home": "Avangard",
+      "away": "Amur",
+      "name": "Avangard — Amur",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001551",
+      "date": "2026-12-06T16:20:00+05:00",
+      "home": "Salavat Yulaev",
+      "away": "Severstal",
+      "name": "Salavat Yulaev — Severstal",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001535",
+      "date": "2026-12-06T16:20:00+05:00",
+      "home": "Barys",
+      "away": "Spartak",
+      "name": "Barys — Spartak",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001527",
+      "date": "2026-12-06T17:50:00+05:00",
+      "home": "Lada",
+      "away": "CSKA",
+      "name": "Lada — CSKA",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001547",
+      "date": "2026-12-06T18:50:00+05:00",
+      "home": "Dragons",
+      "away": "Admiral",
+      "name": "Dragons — Admiral",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001539",
+      "date": "2026-12-06T18:50:00+05:00",
+      "home": "Ak Bars",
+      "away": "Dynamo Msk",
+      "name": "Ak Bars — Dynamo Msk",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001543",
+      "date": "2026-12-06T19:00:00+05:00",
+      "home": "Dinamo Mn",
+      "away": "HC Sochi",
+      "name": "Dinamo Mn — HC Sochi",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001555",
+      "date": "2026-12-15T14:20:00+05:00",
+      "home": "Admiral",
+      "away": "Amur",
+      "name": "Admiral — Amur",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001563",
+      "date": "2026-12-15T17:20:00+05:00",
+      "home": "Sibir",
+      "away": "SKA",
+      "name": "Sibir — SKA",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001567",
+      "date": "2026-12-15T18:20:00+05:00",
+      "home": "Avangard",
+      "away": "Barys",
+      "name": "Avangard — Barys",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001579",
+      "date": "2026-12-15T21:20:00+05:00",
+      "home": "HC Sochi",
+      "away": "Metallurg Mg",
+      "name": "HC Sochi — Metallurg Mg",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001575",
+      "date": "2026-12-15T21:20:00+05:00",
+      "home": "Dynamo Msk",
+      "away": "Spartak",
+      "name": "Dynamo Msk — Spartak",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001571",
+      "date": "2026-12-15T21:20:00+05:00",
+      "home": "Dragons",
+      "away": "Lokomotiv",
+      "name": "Dragons — Lokomotiv",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001559",
+      "date": "2026-12-15T21:20:00+05:00",
+      "home": "Torpedo",
+      "away": "Lada",
+      "name": "Torpedo — Lada",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001591",
+      "date": "2026-12-16T18:50:00+05:00",
+      "home": "Avtomobilist",
+      "away": "Neftekhimik",
+      "name": "Avtomobilist — Neftekhimik",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001583",
+      "date": "2026-12-16T21:00:00+05:00",
+      "home": "Dinamo Mn",
+      "away": "Severstal",
+      "name": "Dinamo Mn — Severstal",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001587",
+      "date": "2026-12-16T21:20:00+05:00",
+      "home": "Ak Bars",
+      "away": "Salavat Yulaev",
+      "name": "Ak Bars — Salavat Yulaev",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001599",
+      "date": "2026-12-17T17:20:00+05:00",
+      "home": "Sibir",
+      "away": "Amur",
+      "name": "Sibir — Amur",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001603",
+      "date": "2026-12-17T18:20:00+05:00",
+      "home": "Avangard",
+      "away": "SKA",
+      "name": "Avangard — SKA",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001615",
+      "date": "2026-12-17T19:20:00+05:00",
+      "home": "Barys",
+      "away": "Traktor",
+      "name": "Barys — Traktor",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001619",
+      "date": "2026-12-17T21:20:00+05:00",
+      "home": "HC Sochi",
+      "away": "Lokomotiv",
+      "name": "HC Sochi — Lokomotiv",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001611",
+      "date": "2026-12-17T21:20:00+05:00",
+      "home": "Dragons",
+      "away": "Spartak",
+      "name": "Dragons — Spartak",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001607",
+      "date": "2026-12-17T21:20:00+05:00",
+      "home": "Dynamo Msk",
+      "away": "Metallurg Mg",
+      "name": "Dynamo Msk — Metallurg Mg",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001595",
+      "date": "2026-12-17T21:20:00+05:00",
+      "home": "Torpedo",
+      "away": "CSKA",
+      "name": "Torpedo — CSKA",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001623",
+      "date": "2026-12-18T19:50:00+05:00",
+      "home": "Lada",
+      "away": "Severstal",
+      "name": "Lada — Severstal",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001627",
+      "date": "2026-12-18T20:50:00+05:00",
+      "home": "Ak Bars",
+      "away": "Neftekhimik",
+      "name": "Ak Bars — Neftekhimik",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001635",
+      "date": "2026-12-19T15:50:00+05:00",
+      "home": "Avangard",
+      "away": "Traktor",
+      "name": "Avangard — Traktor",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001647",
+      "date": "2026-12-19T16:20:00+05:00",
+      "home": "Salavat Yulaev",
+      "away": "Admiral",
+      "name": "Salavat Yulaev — Admiral",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001631",
+      "date": "2026-12-19T16:50:00+05:00",
+      "home": "Barys",
+      "away": "Amur",
+      "name": "Barys — Amur",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001643",
+      "date": "2026-12-19T18:50:00+05:00",
+      "home": "Dragons",
+      "away": "Spartak",
+      "name": "Dragons — Spartak",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001639",
+      "date": "2026-12-19T18:50:00+05:00",
+      "home": "Torpedo",
+      "away": "Lokomotiv",
+      "name": "Torpedo — Lokomotiv",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001651",
+      "date": "2026-12-19T19:00:00+05:00",
+      "home": "Dinamo Mn",
+      "away": "CSKA",
+      "name": "Dinamo Mn — CSKA",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001663",
+      "date": "2026-12-20T15:50:00+05:00",
+      "home": "Lada",
+      "away": "Neftekhimik",
+      "name": "Lada — Neftekhimik",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001659",
+      "date": "2026-12-20T16:20:00+05:00",
+      "home": "Metallurg Mg",
+      "away": "Avtomobilist",
+      "name": "Metallurg Mg — Avtomobilist",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001655",
+      "date": "2026-12-20T18:50:00+05:00",
+      "home": "Severstal",
+      "away": "SKA",
+      "name": "Severstal — SKA",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001671",
+      "date": "2026-12-21T17:20:00+05:00",
+      "home": "Sibir",
+      "away": "Admiral",
+      "name": "Sibir — Admiral",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001675",
+      "date": "2026-12-21T21:00:00+05:00",
+      "home": "Dinamo Mn",
+      "away": "Salavat Yulaev",
+      "name": "Dinamo Mn — Salavat Yulaev",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001667",
+      "date": "2026-12-21T21:20:00+05:00",
+      "home": "Dragons",
+      "away": "HC Sochi",
+      "name": "Dragons — HC Sochi",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001687",
+      "date": "2026-12-22T21:20:00+05:00",
+      "home": "CSKA",
+      "away": "Avtomobilist",
+      "name": "CSKA — Avtomobilist",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001683",
+      "date": "2026-12-22T21:20:00+05:00",
+      "home": "Torpedo",
+      "away": "SKA",
+      "name": "Torpedo — SKA",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001679",
+      "date": "2026-12-22T21:36:00+05:00",
+      "home": "Spartak",
+      "away": "Dynamo Msk",
+      "name": "Spartak — Dynamo Msk",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001691",
+      "date": "2026-12-23T17:20:00+05:00",
+      "home": "Sibir",
+      "away": "Admiral",
+      "name": "Sibir — Admiral",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001707",
+      "date": "2026-12-23T18:50:00+05:00",
+      "home": "Barys",
+      "away": "Ak Bars",
+      "name": "Barys — Ak Bars",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001699",
+      "date": "2026-12-23T18:50:00+05:00",
+      "home": "Metallurg Mg",
+      "away": "Traktor",
+      "name": "Metallurg Mg — Traktor",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001711",
+      "date": "2026-12-23T20:50:00+05:00",
+      "home": "Severstal",
+      "away": "Avangard",
+      "name": "Severstal — Avangard",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001703",
+      "date": "2026-12-23T21:00:00+05:00",
+      "home": "Dinamo Mn",
+      "away": "HC Sochi",
+      "name": "Dinamo Mn — HC Sochi",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001695",
+      "date": "2026-12-23T21:20:00+05:00",
+      "home": "Neftekhimik",
+      "away": "Salavat Yulaev",
+      "name": "Neftekhimik — Salavat Yulaev",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001715",
+      "date": "2026-12-24T19:50:00+05:00",
+      "home": "Lada",
+      "away": "Avtomobilist",
+      "name": "Lada — Avtomobilist",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001723",
+      "date": "2026-12-24T21:20:00+05:00",
+      "home": "Dragons",
+      "away": "Dynamo Msk",
+      "name": "Dragons — Dynamo Msk",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001719",
+      "date": "2026-12-24T21:20:00+05:00",
+      "home": "Lokomotiv",
+      "away": "CSKA",
+      "name": "Lokomotiv — CSKA",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001727",
+      "date": "2026-12-25T13:50:00+05:00",
+      "home": "Amur",
+      "away": "Admiral",
+      "name": "Amur — Admiral",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001735",
+      "date": "2026-12-25T18:50:00+05:00",
+      "home": "Metallurg Mg",
+      "away": "Avangard",
+      "name": "Metallurg Mg — Avangard",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001739",
+      "date": "2026-12-25T19:20:00+05:00",
+      "home": "Barys",
+      "away": "Traktor",
+      "name": "Barys — Traktor",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001731",
+      "date": "2026-12-25T20:50:00+05:00",
+      "home": "Neftekhimik",
+      "away": "Ak Bars",
+      "name": "Neftekhimik — Ak Bars",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001747",
+      "date": "2026-12-26T16:20:00+05:00",
+      "home": "Salavat Yulaev",
+      "away": "Avtomobilist",
+      "name": "Salavat Yulaev — Avtomobilist",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001743",
+      "date": "2026-12-26T17:50:00+05:00",
+      "home": "Lada",
+      "away": "Torpedo",
+      "name": "Lada — Torpedo",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001755",
+      "date": "2026-12-26T18:50:00+05:00",
+      "home": "Lokomotiv",
+      "away": "Spartak",
+      "name": "Lokomotiv — Spartak",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001751",
+      "date": "2026-12-26T18:50:00+05:00",
+      "home": "Severstal",
+      "away": "CSKA",
+      "name": "Severstal — CSKA",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001767",
+      "date": "2026-12-27T15:50:00+05:00",
+      "home": "Avangard",
+      "away": "Dynamo Msk",
+      "name": "Avangard — Dynamo Msk",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001759",
+      "date": "2026-12-27T15:50:00+05:00",
+      "home": "Traktor",
+      "away": "Neftekhimik",
+      "name": "Traktor — Neftekhimik",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001763",
+      "date": "2026-12-27T18:50:00+05:00",
+      "home": "SKA",
+      "away": "Dragons",
+      "name": "SKA — Dragons",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001787",
+      "date": "2026-12-28T13:50:00+05:00",
+      "home": "Amur",
+      "away": "Sibir",
+      "name": "Amur — Sibir",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001779",
+      "date": "2026-12-28T14:20:00+05:00",
+      "home": "Admiral",
+      "away": "HC Sochi",
+      "name": "Admiral — HC Sochi",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001783",
+      "date": "2026-12-28T18:50:00+05:00",
+      "home": "Salavat Yulaev",
+      "away": "Metallurg Mg",
+      "name": "Salavat Yulaev — Metallurg Mg",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001775",
+      "date": "2026-12-28T20:50:00+05:00",
+      "home": "Lokomotiv",
+      "away": "Lada",
+      "name": "Lokomotiv — Lada",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001791",
+      "date": "2026-12-28T21:20:00+05:00",
+      "home": "Dinamo Mn",
+      "away": "Severstal",
+      "name": "Dinamo Mn — Severstal",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001771",
+      "date": "2026-12-28T21:20:00+05:00",
+      "home": "Torpedo",
+      "away": "Ak Bars",
+      "name": "Torpedo — Ak Bars",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001795",
+      "date": "2026-12-29T18:20:00+05:00",
+      "home": "Avangard",
+      "away": "Neftekhimik",
+      "name": "Avangard — Neftekhimik",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001803",
+      "date": "2026-12-29T18:50:00+05:00",
+      "home": "Barys",
+      "away": "Dynamo Msk",
+      "name": "Barys — Dynamo Msk",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001807",
+      "date": "2026-12-29T21:20:00+05:00",
+      "home": "CSKA",
+      "away": "Spartak",
+      "name": "CSKA — Spartak",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001799",
+      "date": "2026-12-29T21:20:00+05:00",
+      "home": "SKA",
+      "away": "Dragons",
+      "name": "SKA — Dragons",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001819",
+      "date": "2026-12-30T13:50:00+05:00",
+      "home": "Amur",
+      "away": "HC Sochi",
+      "name": "Amur — HC Sochi",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001823",
+      "date": "2026-12-30T14:20:00+05:00",
+      "home": "Admiral",
+      "away": "Sibir",
+      "name": "Admiral — Sibir",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001815",
+      "date": "2026-12-30T18:50:00+05:00",
+      "home": "Avtomobilist",
+      "away": "Metallurg Mg",
+      "name": "Avtomobilist — Metallurg Mg",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001831",
+      "date": "2026-12-30T21:20:00+05:00",
+      "home": "Dinamo Mn",
+      "away": "Lada",
+      "name": "Dinamo Mn — Lada",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001827",
+      "date": "2026-12-30T21:20:00+05:00",
+      "home": "Lokomotiv",
+      "away": "Ak Bars",
+      "name": "Lokomotiv — Ak Bars",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001811",
+      "date": "2026-12-30T21:20:00+05:00",
+      "home": "Torpedo",
+      "away": "Severstal",
+      "name": "Torpedo — Severstal",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001851",
+      "date": "2027-01-03T15:20:00+05:00",
+      "home": "Sibir",
+      "away": "Amur",
+      "name": "Sibir — Amur",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001839",
+      "date": "2027-01-03T15:50:00+05:00",
+      "home": "CSKA",
+      "away": "Dragons",
+      "name": "CSKA — Dragons",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001843",
+      "date": "2027-01-03T16:20:00+05:00",
+      "home": "Metallurg Mg",
+      "away": "Dynamo Msk",
+      "name": "Metallurg Mg — Dynamo Msk",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001847",
+      "date": "2027-01-03T18:50:00+05:00",
+      "home": "Torpedo",
+      "away": "Lada",
+      "name": "Torpedo — Lada",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001835",
+      "date": "2027-01-03T18:50:00+05:00",
+      "home": "Ak Bars",
+      "away": "Avtomobilist",
+      "name": "Ak Bars — Avtomobilist",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001867",
+      "date": "2027-01-04T15:50:00+05:00",
+      "home": "Neftekhimik",
+      "away": "Salavat Yulaev",
+      "name": "Neftekhimik — Salavat Yulaev",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001863",
+      "date": "2027-01-04T15:50:00+05:00",
+      "home": "Traktor",
+      "away": "Dinamo Mn",
+      "name": "Traktor — Dinamo Mn",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001859",
+      "date": "2027-01-04T18:50:00+05:00",
+      "home": "Lokomotiv",
+      "away": "Admiral",
+      "name": "Lokomotiv — Admiral",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001855",
+      "date": "2027-01-04T18:50:00+05:00",
+      "home": "SKA",
+      "away": "Spartak",
+      "name": "SKA — Spartak",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001887",
+      "date": "2027-01-05T15:20:00+05:00",
+      "home": "Sibir",
+      "away": "Torpedo",
+      "name": "Sibir — Torpedo",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001879",
+      "date": "2027-01-05T15:50:00+05:00",
+      "home": "CSKA",
+      "away": "Lada",
+      "name": "CSKA — Lada",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001871",
+      "date": "2027-01-05T16:50:00+05:00",
+      "home": "Barys",
+      "away": "Amur",
+      "name": "Barys — Amur",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001883",
+      "date": "2027-01-05T18:50:00+05:00",
+      "home": "HC Sochi",
+      "away": "Avtomobilist",
+      "name": "HC Sochi — Avtomobilist",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001875",
+      "date": "2027-01-05T18:50:00+05:00",
+      "home": "Severstal",
+      "away": "Dynamo Msk",
+      "name": "Severstal — Dynamo Msk",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001903",
+      "date": "2027-01-06T15:50:00+05:00",
+      "home": "Traktor",
+      "away": "Salavat Yulaev",
+      "name": "Traktor — Salavat Yulaev",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001899",
+      "date": "2027-01-06T15:50:00+05:00",
+      "home": "Avangard",
+      "away": "Dinamo Mn",
+      "name": "Avangard — Dinamo Mn",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001907",
+      "date": "2027-01-06T18:50:00+05:00",
+      "home": "Lokomotiv",
+      "away": "Metallurg Mg",
+      "name": "Lokomotiv — Metallurg Mg",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001895",
+      "date": "2027-01-06T18:50:00+05:00",
+      "home": "SKA",
+      "away": "Spartak",
+      "name": "SKA — Spartak",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001891",
+      "date": "2027-01-06T18:50:00+05:00",
+      "home": "Ak Bars",
+      "away": "Admiral",
+      "name": "Ak Bars — Admiral",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001919",
+      "date": "2027-01-07T15:20:00+05:00",
+      "home": "Sibir",
+      "away": "Dragons",
+      "name": "Sibir — Dragons",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001923",
+      "date": "2027-01-07T15:50:00+05:00",
+      "home": "Neftekhimik",
+      "away": "Amur",
+      "name": "Neftekhimik — Amur",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001915",
+      "date": "2027-01-07T16:50:00+05:00",
+      "home": "Barys",
+      "away": "Torpedo",
+      "name": "Barys — Torpedo",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001911",
+      "date": "2027-01-07T18:50:00+05:00",
+      "home": "HC Sochi",
+      "away": "Lada",
+      "name": "HC Sochi — Lada",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001939",
+      "date": "2027-01-08T15:50:00+05:00",
+      "home": "Avangard",
+      "away": "Salavat Yulaev",
+      "name": "Avangard — Salavat Yulaev",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001943",
+      "date": "2027-01-08T16:50:00+05:00",
+      "home": "Avtomobilist",
+      "away": "Admiral",
+      "name": "Avtomobilist — Admiral",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001935",
+      "date": "2027-01-08T18:50:00+05:00",
+      "home": "Ak Bars",
+      "away": "CSKA",
+      "name": "Ak Bars — CSKA",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001931",
+      "date": "2027-01-08T18:50:00+05:00",
+      "home": "Dynamo Msk",
+      "away": "Dinamo Mn",
+      "name": "Dynamo Msk — Dinamo Mn",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001927",
+      "date": "2027-01-08T18:50:00+05:00",
+      "home": "Severstal",
+      "away": "Metallurg Mg",
+      "name": "Severstal — Metallurg Mg",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001951",
+      "date": "2027-01-09T16:50:00+05:00",
+      "home": "Barys",
+      "away": "Dragons",
+      "name": "Barys — Dragons",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001947",
+      "date": "2027-01-09T18:50:00+05:00",
+      "home": "Lokomotiv",
+      "away": "SKA",
+      "name": "Lokomotiv — SKA",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001959",
+      "date": "2027-01-10T15:50:00+05:00",
+      "home": "Traktor",
+      "away": "Neftekhimik",
+      "name": "Traktor — Neftekhimik",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001971",
+      "date": "2027-01-10T16:50:00+05:00",
+      "home": "Avtomobilist",
+      "away": "Admiral",
+      "name": "Avtomobilist — Admiral",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001967",
+      "date": "2027-01-10T18:50:00+05:00",
+      "home": "Dynamo Msk",
+      "away": "CSKA",
+      "name": "Dynamo Msk — CSKA",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001963",
+      "date": "2027-01-10T18:50:00+05:00",
+      "home": "Torpedo",
+      "away": "Spartak",
+      "name": "Torpedo — Spartak",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001955",
+      "date": "2027-01-10T18:50:00+05:00",
+      "home": "Ak Bars",
+      "away": "Sibir",
+      "name": "Ak Bars — Sibir",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001975",
+      "date": "2027-01-11T13:50:00+05:00",
+      "home": "Amur",
+      "away": "Dragons",
+      "name": "Amur — Dragons",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001987",
+      "date": "2027-01-11T18:50:00+05:00",
+      "home": "Metallurg Mg",
+      "away": "Severstal",
+      "name": "Metallurg Mg — Severstal",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001979",
+      "date": "2027-01-11T18:50:00+05:00",
+      "home": "Salavat Yulaev",
+      "away": "Avangard",
+      "name": "Salavat Yulaev — Avangard",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001983",
+      "date": "2027-01-11T19:50:00+05:00",
+      "home": "Lada",
+      "away": "HC Sochi",
+      "name": "Lada — HC Sochi",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001999",
+      "date": "2027-01-12T19:20:00+05:00",
+      "home": "Barys",
+      "away": "Sibir",
+      "name": "Barys — Sibir",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001995",
+      "date": "2027-01-12T21:00:00+05:00",
+      "home": "Dinamo Mn",
+      "away": "Spartak",
+      "name": "Dinamo Mn — Spartak",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3001991",
+      "date": "2027-01-12T21:20:00+05:00",
+      "home": "Torpedo",
+      "away": "Neftekhimik",
+      "name": "Torpedo — Neftekhimik",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002011",
+      "date": "2027-01-13T14:20:00+05:00",
+      "home": "Admiral",
+      "away": "Dragons",
+      "name": "Admiral — Dragons",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002023",
+      "date": "2027-01-13T18:50:00+05:00",
+      "home": "Salavat Yulaev",
+      "away": "Lokomotiv",
+      "name": "Salavat Yulaev — Lokomotiv",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002015",
+      "date": "2027-01-13T18:50:00+05:00",
+      "home": "Avtomobilist",
+      "away": "Traktor",
+      "name": "Avtomobilist — Traktor",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002019",
+      "date": "2027-01-13T21:20:00+05:00",
+      "home": "SKA",
+      "away": "Avangard",
+      "name": "SKA — Avangard",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002007",
+      "date": "2027-01-13T21:20:00+05:00",
+      "home": "CSKA",
+      "away": "HC Sochi",
+      "name": "CSKA — HC Sochi",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002003",
+      "date": "2027-01-13T21:20:00+05:00",
+      "home": "Dynamo Msk",
+      "away": "Severstal",
+      "name": "Dynamo Msk — Severstal",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002027",
+      "date": "2027-01-14T13:50:00+05:00",
+      "home": "Amur",
+      "away": "Metallurg Mg",
+      "name": "Amur — Metallurg Mg",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002031",
+      "date": "2027-01-14T21:00:00+05:00",
+      "home": "Dinamo Mn",
+      "away": "Neftekhimik",
+      "name": "Dinamo Mn — Neftekhimik",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002039",
+      "date": "2027-01-15T17:20:00+05:00",
+      "home": "Sibir",
+      "away": "HC Sochi",
+      "name": "Sibir — HC Sochi",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002051",
+      "date": "2027-01-15T18:50:00+05:00",
+      "home": "Avtomobilist",
+      "away": "Lokomotiv",
+      "name": "Avtomobilist — Lokomotiv",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002047",
+      "date": "2027-01-15T18:50:00+05:00",
+      "home": "Salavat Yulaev",
+      "away": "Traktor",
+      "name": "Salavat Yulaev — Traktor",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002055",
+      "date": "2027-01-15T21:20:00+05:00",
+      "home": "Dynamo Msk",
+      "away": "Lada",
+      "name": "Dynamo Msk — Lada",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002043",
+      "date": "2027-01-15T21:20:00+05:00",
+      "home": "Spartak",
+      "away": "SKA",
+      "name": "Spartak — SKA",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002035",
+      "date": "2027-01-15T21:20:00+05:00",
+      "home": "CSKA",
+      "away": "Avangard",
+      "name": "CSKA — Avangard",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002063",
+      "date": "2027-01-16T11:50:00+05:00",
+      "home": "Admiral",
+      "away": "Ak Bars",
+      "name": "Admiral — Ak Bars",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002059",
+      "date": "2027-01-16T11:50:00+05:00",
+      "home": "Amur",
+      "away": "Metallurg Mg",
+      "name": "Amur — Metallurg Mg",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002067",
+      "date": "2027-01-16T18:50:00+05:00",
+      "home": "Severstal",
+      "away": "Barys",
+      "name": "Severstal — Barys",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002083",
+      "date": "2027-01-17T15:20:00+05:00",
+      "home": "Sibir",
+      "away": "Traktor",
+      "name": "Sibir — Traktor",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002071",
+      "date": "2027-01-17T15:50:00+05:00",
+      "home": "Neftekhimik",
+      "away": "HC Sochi",
+      "name": "Neftekhimik — HC Sochi",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002079",
+      "date": "2027-01-17T16:50:00+05:00",
+      "home": "Avtomobilist",
+      "away": "Avangard",
+      "name": "Avtomobilist — Avangard",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002091",
+      "date": "2027-01-17T18:50:00+05:00",
+      "home": "Spartak",
+      "away": "Lada",
+      "name": "Spartak — Lada",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002087",
+      "date": "2027-01-17T18:50:00+05:00",
+      "home": "Dynamo Msk",
+      "away": "SKA",
+      "name": "Dynamo Msk — SKA",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002075",
+      "date": "2027-01-17T18:50:00+05:00",
+      "home": "Dragons",
+      "away": "Lokomotiv",
+      "name": "Dragons — Lokomotiv",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002099",
+      "date": "2027-01-18T13:50:00+05:00",
+      "home": "Amur",
+      "away": "Ak Bars",
+      "name": "Amur — Ak Bars",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002107",
+      "date": "2027-01-18T14:20:00+05:00",
+      "home": "Admiral",
+      "away": "Metallurg Mg",
+      "name": "Admiral — Metallurg Mg",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002095",
+      "date": "2027-01-18T20:50:00+05:00",
+      "home": "Severstal",
+      "away": "Torpedo",
+      "name": "Severstal — Torpedo",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002103",
+      "date": "2027-01-18T21:20:00+05:00",
+      "home": "CSKA",
+      "away": "Barys",
+      "name": "CSKA — Barys",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002115",
+      "date": "2027-01-19T18:50:00+05:00",
+      "home": "Traktor",
+      "away": "Salavat Yulaev",
+      "name": "Traktor — Salavat Yulaev",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002111",
+      "date": "2027-01-19T20:50:00+05:00",
+      "home": "Lokomotiv",
+      "away": "Dinamo Mn",
+      "name": "Lokomotiv — Dinamo Mn",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002119",
+      "date": "2027-01-20T14:20:00+05:00",
+      "home": "Admiral",
+      "away": "Metallurg Mg",
+      "name": "Admiral — Metallurg Mg",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002123",
+      "date": "2027-01-20T18:50:00+05:00",
+      "home": "Avtomobilist",
+      "away": "Ak Bars",
+      "name": "Avtomobilist — Ak Bars",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002131",
+      "date": "2027-01-20T21:20:00+05:00",
+      "home": "HC Sochi",
+      "away": "Dynamo Msk",
+      "name": "HC Sochi — Dynamo Msk",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002127",
+      "date": "2027-01-20T21:20:00+05:00",
+      "home": "Dragons",
+      "away": "Torpedo",
+      "name": "Dragons — Torpedo",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002143",
+      "date": "2027-01-21T18:20:00+05:00",
+      "home": "Avangard",
+      "away": "Sibir",
+      "name": "Avangard — Sibir",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002135",
+      "date": "2027-01-21T19:50:00+05:00",
+      "home": "Lada",
+      "away": "Amur",
+      "name": "Lada — Amur",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002139",
+      "date": "2027-01-21T20:50:00+05:00",
+      "home": "Severstal",
+      "away": "Dinamo Mn",
+      "name": "Severstal — Dinamo Mn",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002147",
+      "date": "2027-01-21T21:20:00+05:00",
+      "home": "Spartak",
+      "away": "Salavat Yulaev",
+      "name": "Spartak — Salavat Yulaev",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002155",
+      "date": "2027-01-22T18:50:00+05:00",
+      "home": "Traktor",
+      "away": "Dynamo Msk",
+      "name": "Traktor — Dynamo Msk",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002151",
+      "date": "2027-01-22T19:20:00+05:00",
+      "home": "Barys",
+      "away": "CSKA",
+      "name": "Barys — CSKA",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002163",
+      "date": "2027-01-22T21:20:00+05:00",
+      "home": "HC Sochi",
+      "away": "Torpedo",
+      "name": "HC Sochi — Torpedo",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002159",
+      "date": "2027-01-22T21:20:00+05:00",
+      "home": "Dragons",
+      "away": "SKA",
+      "name": "Dragons — SKA",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002175",
+      "date": "2027-01-23T15:50:00+05:00",
+      "home": "Avangard",
+      "away": "Avtomobilist",
+      "name": "Avangard — Avtomobilist",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002183",
+      "date": "2027-01-23T17:50:00+05:00",
+      "home": "Lada",
+      "away": "Dinamo Mn",
+      "name": "Lada — Dinamo Mn",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002179",
+      "date": "2027-01-23T18:50:00+05:00",
+      "home": "Lokomotiv",
+      "away": "Salavat Yulaev",
+      "name": "Lokomotiv — Salavat Yulaev",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002171",
+      "date": "2027-01-23T18:50:00+05:00",
+      "home": "Spartak",
+      "away": "Neftekhimik",
+      "name": "Spartak — Neftekhimik",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002167",
+      "date": "2027-01-23T18:50:00+05:00",
+      "home": "Ak Bars",
+      "away": "Amur",
+      "name": "Ak Bars — Amur",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002191",
+      "date": "2027-01-24T15:20:00+05:00",
+      "home": "Sibir",
+      "away": "CSKA",
+      "name": "Sibir — CSKA",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002195",
+      "date": "2027-01-24T15:50:00+05:00",
+      "home": "Traktor",
+      "away": "Barys",
+      "name": "Traktor — Barys",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002187",
+      "date": "2027-01-24T16:20:00+05:00",
+      "home": "Metallurg Mg",
+      "away": "Torpedo",
+      "name": "Metallurg Mg — Torpedo",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002199",
+      "date": "2027-01-25T18:20:00+05:00",
+      "home": "Avangard",
+      "away": "Amur",
+      "name": "Avangard — Amur",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002207",
+      "date": "2027-01-25T20:50:00+05:00",
+      "home": "Ak Bars",
+      "away": "Avtomobilist",
+      "name": "Ak Bars — Avtomobilist",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002211",
+      "date": "2027-01-25T21:20:00+05:00",
+      "home": "Dynamo Msk",
+      "away": "Neftekhimik",
+      "name": "Dynamo Msk — Neftekhimik",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002203",
+      "date": "2027-01-25T21:20:00+05:00",
+      "home": "SKA",
+      "away": "HC Sochi",
+      "name": "SKA — HC Sochi",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002223",
+      "date": "2027-01-26T17:20:00+05:00",
+      "home": "Sibir",
+      "away": "Barys",
+      "name": "Sibir — Barys",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002227",
+      "date": "2027-01-26T18:50:00+05:00",
+      "home": "Metallurg Mg",
+      "away": "Lada",
+      "name": "Metallurg Mg — Lada",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002219",
+      "date": "2027-01-26T18:50:00+05:00",
+      "home": "Salavat Yulaev",
+      "away": "Dragons",
+      "name": "Salavat Yulaev — Dragons",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002231",
+      "date": "2027-01-26T20:50:00+05:00",
+      "home": "Severstal",
+      "away": "CSKA",
+      "name": "Severstal — CSKA",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002215",
+      "date": "2027-01-26T21:00:00+05:00",
+      "home": "Dinamo Mn",
+      "away": "Lokomotiv",
+      "name": "Dinamo Mn — Lokomotiv",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002239",
+      "date": "2027-01-27T21:20:00+05:00",
+      "home": "SKA",
+      "away": "Neftekhimik",
+      "name": "SKA — Neftekhimik",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002235",
+      "date": "2027-01-27T21:20:00+05:00",
+      "home": "Dynamo Msk",
+      "away": "HC Sochi",
+      "name": "Dynamo Msk — HC Sochi",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002255",
+      "date": "2027-01-28T18:50:00+05:00",
+      "home": "Traktor",
+      "away": "Metallurg Mg",
+      "name": "Traktor — Metallurg Mg",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002243",
+      "date": "2027-01-28T18:50:00+05:00",
+      "home": "Avtomobilist",
+      "away": "Sibir",
+      "name": "Avtomobilist — Sibir",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002251",
+      "date": "2027-01-28T21:20:00+05:00",
+      "home": "Torpedo",
+      "away": "Dragons",
+      "name": "Torpedo — Dragons",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002247",
+      "date": "2027-01-28T21:20:00+05:00",
+      "home": "Spartak",
+      "away": "Lokomotiv",
+      "name": "Spartak — Lokomotiv",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002267",
+      "date": "2027-01-29T13:50:00+05:00",
+      "home": "Amur",
+      "away": "Dinamo Mn",
+      "name": "Amur — Dinamo Mn",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002271",
+      "date": "2027-01-29T14:20:00+05:00",
+      "home": "Admiral",
+      "away": "Avangard",
+      "name": "Admiral — Avangard",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002259",
+      "date": "2027-01-29T19:50:00+05:00",
+      "home": "Lada",
+      "away": "Salavat Yulaev",
+      "name": "Lada — Salavat Yulaev",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002263",
+      "date": "2027-01-29T21:20:00+05:00",
+      "home": "Dynamo Msk",
+      "away": "HC Sochi",
+      "name": "Dynamo Msk — HC Sochi",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002287",
+      "date": "2027-01-30T15:50:00+05:00",
+      "home": "Neftekhimik",
+      "away": "Sibir",
+      "name": "Neftekhimik — Sibir",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002279",
+      "date": "2027-01-30T15:50:00+05:00",
+      "home": "CSKA",
+      "away": "Metallurg Mg",
+      "name": "CSKA — Metallurg Mg",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002275",
+      "date": "2027-01-30T16:50:00+05:00",
+      "home": "Barys",
+      "away": "Ak Bars",
+      "name": "Barys — Ak Bars",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002295",
+      "date": "2027-01-30T18:50:00+05:00",
+      "home": "Torpedo",
+      "away": "Traktor",
+      "name": "Torpedo — Traktor",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002291",
+      "date": "2027-01-30T18:50:00+05:00",
+      "home": "Spartak",
+      "away": "Dragons",
+      "name": "Spartak — Dragons",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002283",
+      "date": "2027-01-30T18:50:00+05:00",
+      "home": "SKA",
+      "away": "Lokomotiv",
+      "name": "SKA — Lokomotiv",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002307",
+      "date": "2027-01-31T11:50:00+05:00",
+      "home": "Admiral",
+      "away": "Dinamo Mn",
+      "name": "Admiral — Dinamo Mn",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002303",
+      "date": "2027-01-31T11:50:00+05:00",
+      "home": "Amur",
+      "away": "Avangard",
+      "name": "Amur — Avangard",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002299",
+      "date": "2027-01-31T16:50:00+05:00",
+      "home": "Avtomobilist",
+      "away": "Salavat Yulaev",
+      "name": "Avtomobilist — Salavat Yulaev",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002311",
+      "date": "2027-01-31T18:50:00+05:00",
+      "home": "Dynamo Msk",
+      "away": "Severstal",
+      "name": "Dynamo Msk — Severstal",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002323",
+      "date": "2027-02-01T20:50:00+05:00",
+      "home": "Neftekhimik",
+      "away": "Ak Bars",
+      "name": "Neftekhimik — Ak Bars",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002315",
+      "date": "2027-02-01T20:50:00+05:00",
+      "home": "Lokomotiv",
+      "away": "SKA",
+      "name": "Lokomotiv — SKA",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002319",
+      "date": "2027-02-01T21:20:00+05:00",
+      "home": "HC Sochi",
+      "away": "Traktor",
+      "name": "HC Sochi — Traktor",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002351",
+      "date": "2027-02-02T13:50:00+05:00",
+      "home": "Amur",
+      "away": "Barys",
+      "name": "Amur — Barys",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002347",
+      "date": "2027-02-02T14:20:00+05:00",
+      "home": "Admiral",
+      "away": "Torpedo",
+      "name": "Admiral — Torpedo",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002339",
+      "date": "2027-02-02T17:20:00+05:00",
+      "home": "Sibir",
+      "away": "Avangard",
+      "name": "Sibir — Avangard",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002327",
+      "date": "2027-02-02T18:50:00+05:00",
+      "home": "Avtomobilist",
+      "away": "Dinamo Mn",
+      "name": "Avtomobilist — Dinamo Mn",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002343",
+      "date": "2027-02-02T21:20:00+05:00",
+      "home": "Dynamo Msk",
+      "away": "Lada",
+      "name": "Dynamo Msk — Lada",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002335",
+      "date": "2027-02-02T21:20:00+05:00",
+      "home": "CSKA",
+      "away": "Spartak",
+      "name": "CSKA — Spartak",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002331",
+      "date": "2027-02-02T21:20:00+05:00",
+      "home": "Dragons",
+      "away": "Severstal",
+      "name": "Dragons — Severstal",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002359",
+      "date": "2027-02-03T18:50:00+05:00",
+      "home": "Salavat Yulaev",
+      "away": "SKA",
+      "name": "Salavat Yulaev — SKA",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002355",
+      "date": "2027-02-03T18:50:00+05:00",
+      "home": "Metallurg Mg",
+      "away": "Ak Bars",
+      "name": "Metallurg Mg — Ak Bars",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002363",
+      "date": "2027-02-03T20:50:00+05:00",
+      "home": "Neftekhimik",
+      "away": "Traktor",
+      "name": "Neftekhimik — Traktor",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002371",
+      "date": "2027-02-04T13:50:00+05:00",
+      "home": "Amur",
+      "away": "Torpedo",
+      "name": "Amur — Torpedo",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002367",
+      "date": "2027-02-04T14:20:00+05:00",
+      "home": "Admiral",
+      "away": "Barys",
+      "name": "Admiral — Barys",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002379",
+      "date": "2027-02-04T20:50:00+05:00",
+      "home": "Lokomotiv",
+      "away": "Spartak",
+      "name": "Lokomotiv — Spartak",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002383",
+      "date": "2027-02-04T21:20:00+05:00",
+      "home": "Dragons",
+      "away": "Lada",
+      "name": "Dragons — Lada",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002375",
+      "date": "2027-02-04T21:20:00+05:00",
+      "home": "CSKA",
+      "away": "Severstal",
+      "name": "CSKA — Severstal",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002407",
+      "date": "2027-02-09T17:20:00+05:00",
+      "home": "Sibir",
+      "away": "Avangard",
+      "name": "Sibir — Avangard",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002403",
+      "date": "2027-02-09T18:50:00+05:00",
+      "home": "Metallurg Mg",
+      "away": "Avtomobilist",
+      "name": "Metallurg Mg — Avtomobilist",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002411",
+      "date": "2027-02-09T19:20:00+05:00",
+      "home": "Barys",
+      "away": "Admiral",
+      "name": "Barys — Admiral",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002387",
+      "date": "2027-02-09T20:50:00+05:00",
+      "home": "Ak Bars",
+      "away": "Salavat Yulaev",
+      "name": "Ak Bars — Salavat Yulaev",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002399",
+      "date": "2027-02-09T21:20:00+05:00",
+      "home": "Spartak",
+      "away": "Dinamo Mn",
+      "name": "Spartak — Dinamo Mn",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002395",
+      "date": "2027-02-09T21:20:00+05:00",
+      "home": "HC Sochi",
+      "away": "Lada",
+      "name": "HC Sochi — Lada",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002391",
+      "date": "2027-02-09T21:20:00+05:00",
+      "home": "CSKA",
+      "away": "Dynamo Msk",
+      "name": "CSKA — Dynamo Msk",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002419",
+      "date": "2027-02-10T21:20:00+05:00",
+      "home": "Torpedo",
+      "away": "Neftekhimik",
+      "name": "Torpedo — Neftekhimik",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002415",
+      "date": "2027-02-10T21:20:00+05:00",
+      "home": "Dragons",
+      "away": "SKA",
+      "name": "Dragons — SKA",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002447",
+      "date": "2027-02-11T18:50:00+05:00",
+      "home": "Avtomobilist",
+      "away": "Salavat Yulaev",
+      "name": "Avtomobilist — Salavat Yulaev",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002443",
+      "date": "2027-02-11T18:50:00+05:00",
+      "home": "Metallurg Mg",
+      "away": "Avangard",
+      "name": "Metallurg Mg — Avangard",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002423",
+      "date": "2027-02-11T18:50:00+05:00",
+      "home": "Traktor",
+      "away": "Admiral",
+      "name": "Traktor — Admiral",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002451",
+      "date": "2027-02-11T20:50:00+05:00",
+      "home": "Ak Bars",
+      "away": "Barys",
+      "name": "Ak Bars — Barys",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002435",
+      "date": "2027-02-11T20:50:00+05:00",
+      "home": "Lokomotiv",
+      "away": "Amur",
+      "name": "Lokomotiv — Amur",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002427",
+      "date": "2027-02-11T20:50:00+05:00",
+      "home": "Severstal",
+      "away": "Dinamo Mn",
+      "name": "Severstal — Dinamo Mn",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002439",
+      "date": "2027-02-11T21:20:00+05:00",
+      "home": "HC Sochi",
+      "away": "Dynamo Msk",
+      "name": "HC Sochi — Dynamo Msk",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002431",
+      "date": "2027-02-11T21:20:00+05:00",
+      "home": "CSKA",
+      "away": "Lada",
+      "name": "CSKA — Lada",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002459",
+      "date": "2027-02-12T21:20:00+05:00",
+      "home": "Dragons",
+      "away": "Neftekhimik",
+      "name": "Dragons — Neftekhimik",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002455",
+      "date": "2027-02-12T21:20:00+05:00",
+      "home": "Spartak",
+      "away": "SKA",
+      "name": "Spartak — SKA",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002479",
+      "date": "2027-02-13T15:20:00+05:00",
+      "home": "Sibir",
+      "away": "Barys",
+      "name": "Sibir — Barys",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002471",
+      "date": "2027-02-13T15:50:00+05:00",
+      "home": "Traktor",
+      "away": "Admiral",
+      "name": "Traktor — Admiral",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002463",
+      "date": "2027-02-13T15:50:00+05:00",
+      "home": "Avangard",
+      "away": "Severstal",
+      "name": "Avangard — Severstal",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002487",
+      "date": "2027-02-13T16:20:00+05:00",
+      "home": "Salavat Yulaev",
+      "away": "CSKA",
+      "name": "Salavat Yulaev — CSKA",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002475",
+      "date": "2027-02-13T17:50:00+05:00",
+      "home": "Lada",
+      "away": "Dynamo Msk",
+      "name": "Lada — Dynamo Msk",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002483",
+      "date": "2027-02-13T18:50:00+05:00",
+      "home": "Lokomotiv",
+      "away": "Dinamo Mn",
+      "name": "Lokomotiv — Dinamo Mn",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002467",
+      "date": "2027-02-13T18:50:00+05:00",
+      "home": "Torpedo",
+      "away": "Amur",
+      "name": "Torpedo — Amur",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002495",
+      "date": "2027-02-14T16:20:00+05:00",
+      "home": "Metallurg Mg",
+      "away": "Dragons",
+      "name": "Metallurg Mg — Dragons",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002499",
+      "date": "2027-02-14T18:50:00+05:00",
+      "home": "Spartak",
+      "away": "HC Sochi",
+      "name": "Spartak — HC Sochi",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002491",
+      "date": "2027-02-14T18:50:00+05:00",
+      "home": "Ak Bars",
+      "away": "Neftekhimik",
+      "name": "Ak Bars — Neftekhimik",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002515",
+      "date": "2027-02-15T18:20:00+05:00",
+      "home": "Avangard",
+      "away": "Admiral",
+      "name": "Avangard — Admiral",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002507",
+      "date": "2027-02-15T18:50:00+05:00",
+      "home": "Salavat Yulaev",
+      "away": "Amur",
+      "name": "Salavat Yulaev — Amur",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002511",
+      "date": "2027-02-15T19:50:00+05:00",
+      "home": "Lada",
+      "away": "Severstal",
+      "name": "Lada — Severstal",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002503",
+      "date": "2027-02-15T21:20:00+05:00",
+      "home": "SKA",
+      "away": "CSKA",
+      "name": "SKA — CSKA",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002531",
+      "date": "2027-02-16T18:50:00+05:00",
+      "home": "Traktor",
+      "away": "HC Sochi",
+      "name": "Traktor — HC Sochi",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002519",
+      "date": "2027-02-16T19:20:00+05:00",
+      "home": "Barys",
+      "away": "Lokomotiv",
+      "name": "Barys — Lokomotiv",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002523",
+      "date": "2027-02-16T21:00:00+05:00",
+      "home": "Dinamo Mn",
+      "away": "Dragons",
+      "name": "Dinamo Mn — Dragons",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002527",
+      "date": "2027-02-16T21:20:00+05:00",
+      "home": "Dynamo Msk",
+      "away": "Ak Bars",
+      "name": "Dynamo Msk — Ak Bars",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002535",
+      "date": "2027-02-17T21:20:00+05:00",
+      "home": "SKA",
+      "away": "Severstal",
+      "name": "SKA — Severstal",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002543",
+      "date": "2027-02-18T18:20:00+05:00",
+      "home": "Avangard",
+      "away": "Lokomotiv",
+      "name": "Avangard — Lokomotiv",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002547",
+      "date": "2027-02-18T18:50:00+05:00",
+      "home": "Salavat Yulaev",
+      "away": "HC Sochi",
+      "name": "Salavat Yulaev — HC Sochi",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002539",
+      "date": "2027-02-18T19:50:00+05:00",
+      "home": "Lada",
+      "away": "Sibir",
+      "name": "Lada — Sibir",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002551",
+      "date": "2027-02-18T20:50:00+05:00",
+      "home": "Neftekhimik",
+      "away": "Torpedo",
+      "name": "Neftekhimik — Torpedo",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002555",
+      "date": "2027-02-18T21:00:00+05:00",
+      "home": "Dinamo Mn",
+      "away": "Spartak",
+      "name": "Dinamo Mn — Spartak",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002559",
+      "date": "2027-02-18T21:20:00+05:00",
+      "home": "CSKA",
+      "away": "Ak Bars",
+      "name": "CSKA — Ak Bars",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002567",
+      "date": "2027-02-19T13:50:00+05:00",
+      "home": "Amur",
+      "away": "Traktor",
+      "name": "Amur — Traktor",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002563",
+      "date": "2027-02-19T14:20:00+05:00",
+      "home": "Admiral",
+      "away": "Avtomobilist",
+      "name": "Admiral — Avtomobilist",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002595",
+      "date": "2027-02-20T18:20:00+05:00",
+      "home": "Avangard",
+      "away": "Torpedo",
+      "name": "Avangard — Torpedo",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002591",
+      "date": "2027-02-20T18:50:00+05:00",
+      "home": "Salavat Yulaev",
+      "away": "Dynamo Msk",
+      "name": "Salavat Yulaev — Dynamo Msk",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002587",
+      "date": "2027-02-20T18:50:00+05:00",
+      "home": "Metallurg Mg",
+      "away": "Sibir",
+      "name": "Metallurg Mg — Sibir",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002575",
+      "date": "2027-02-20T19:20:00+05:00",
+      "home": "Barys",
+      "away": "HC Sochi",
+      "name": "Barys — HC Sochi",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002583",
+      "date": "2027-02-20T19:50:00+05:00",
+      "home": "Lada",
+      "away": "SKA",
+      "name": "Lada — SKA",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002571",
+      "date": "2027-02-20T20:50:00+05:00",
+      "home": "Severstal",
+      "away": "Lokomotiv",
+      "name": "Severstal — Lokomotiv",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002579",
+      "date": "2027-02-20T21:20:00+05:00",
+      "home": "Dragons",
+      "away": "Spartak",
+      "name": "Dragons — Spartak",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002603",
+      "date": "2027-02-21T11:50:00+05:00",
+      "home": "Amur",
+      "away": "Traktor",
+      "name": "Amur — Traktor",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002599",
+      "date": "2027-02-21T11:50:00+05:00",
+      "home": "Admiral",
+      "away": "Avtomobilist",
+      "name": "Admiral — Avtomobilist",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002627",
+      "date": "2027-02-22T18:50:00+05:00",
+      "home": "CSKA",
+      "away": "Severstal",
+      "name": "CSKA — Severstal",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002623",
+      "date": "2027-02-22T18:50:00+05:00",
+      "home": "Dragons",
+      "away": "Sibir",
+      "name": "Dragons — Sibir",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002615",
+      "date": "2027-02-22T18:50:00+05:00",
+      "home": "Torpedo",
+      "away": "SKA",
+      "name": "Torpedo — SKA",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002611",
+      "date": "2027-02-22T18:50:00+05:00",
+      "home": "Ak Bars",
+      "away": "Metallurg Mg",
+      "name": "Ak Bars — Metallurg Mg",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002607",
+      "date": "2027-02-22T18:50:00+05:00",
+      "home": "Neftekhimik",
+      "away": "Dynamo Msk",
+      "name": "Neftekhimik — Dynamo Msk",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002619",
+      "date": "2027-02-22T21:00:00+05:00",
+      "home": "Dinamo Mn",
+      "away": "Lokomotiv",
+      "name": "Dinamo Mn — Lokomotiv",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002643",
+      "date": "2027-02-23T11:50:00+05:00",
+      "home": "Admiral",
+      "away": "Traktor",
+      "name": "Admiral — Traktor",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002631",
+      "date": "2027-02-23T11:50:00+05:00",
+      "home": "Amur",
+      "away": "Avtomobilist",
+      "name": "Amur — Avtomobilist",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002639",
+      "date": "2027-02-23T16:50:00+05:00",
+      "home": "Barys",
+      "away": "Lada",
+      "name": "Barys — Lada",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002635",
+      "date": "2027-02-23T18:50:00+05:00",
+      "home": "HC Sochi",
+      "away": "Salavat Yulaev",
+      "name": "HC Sochi — Salavat Yulaev",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002655",
+      "date": "2027-02-24T20:50:00+05:00",
+      "home": "Neftekhimik",
+      "away": "Metallurg Mg",
+      "name": "Neftekhimik — Metallurg Mg",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002647",
+      "date": "2027-02-24T21:00:00+05:00",
+      "home": "Dinamo Mn",
+      "away": "Severstal",
+      "name": "Dinamo Mn — Severstal",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002659",
+      "date": "2027-02-24T21:20:00+05:00",
+      "home": "CSKA",
+      "away": "SKA",
+      "name": "CSKA — SKA",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002651",
+      "date": "2027-02-24T21:20:00+05:00",
+      "home": "Dragons",
+      "away": "Avangard",
+      "name": "Dragons — Avangard",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002667",
+      "date": "2027-02-25T13:50:00+05:00",
+      "home": "Amur",
+      "away": "Avtomobilist",
+      "name": "Amur — Avtomobilist",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002675",
+      "date": "2027-02-25T14:20:00+05:00",
+      "home": "Admiral",
+      "away": "Traktor",
+      "name": "Admiral — Traktor",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002671",
+      "date": "2027-02-25T17:20:00+05:00",
+      "home": "Sibir",
+      "away": "Lada",
+      "name": "Sibir — Lada",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002679",
+      "date": "2027-02-25T19:20:00+05:00",
+      "home": "Barys",
+      "away": "Salavat Yulaev",
+      "name": "Barys — Salavat Yulaev",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002683",
+      "date": "2027-02-25T20:50:00+05:00",
+      "home": "Lokomotiv",
+      "away": "Torpedo",
+      "name": "Lokomotiv — Torpedo",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002663",
+      "date": "2027-02-25T21:20:00+05:00",
+      "home": "Spartak",
+      "away": "Dynamo Msk",
+      "name": "Spartak — Dynamo Msk",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002691",
+      "date": "2027-02-26T20:50:00+05:00",
+      "home": "Ak Bars",
+      "away": "Avangard",
+      "name": "Ak Bars — Avangard",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002687",
+      "date": "2027-02-26T21:20:00+05:00",
+      "home": "CSKA",
+      "away": "HC Sochi",
+      "name": "CSKA — HC Sochi",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002699",
+      "date": "2027-02-27T16:20:00+05:00",
+      "home": "Metallurg Mg",
+      "away": "Lokomotiv",
+      "name": "Metallurg Mg — Lokomotiv",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002707",
+      "date": "2027-02-27T18:50:00+05:00",
+      "home": "SKA",
+      "away": "Torpedo",
+      "name": "SKA — Torpedo",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002703",
+      "date": "2027-02-27T18:50:00+05:00",
+      "home": "Spartak",
+      "away": "Dragons",
+      "name": "Spartak — Dragons",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002695",
+      "date": "2027-02-27T18:50:00+05:00",
+      "home": "Severstal",
+      "away": "Dinamo Mn",
+      "name": "Severstal — Dinamo Mn",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002719",
+      "date": "2027-02-28T11:50:00+05:00",
+      "home": "Admiral",
+      "away": "Sibir",
+      "name": "Admiral — Sibir",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002723",
+      "date": "2027-02-28T15:50:00+05:00",
+      "home": "Traktor",
+      "away": "Avangard",
+      "name": "Traktor — Avangard",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002715",
+      "date": "2027-02-28T16:50:00+05:00",
+      "home": "Avtomobilist",
+      "away": "HC Sochi",
+      "name": "Avtomobilist — HC Sochi",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002711",
+      "date": "2027-02-28T16:50:00+05:00",
+      "home": "Barys",
+      "away": "Neftekhimik",
+      "name": "Barys — Neftekhimik",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002735",
+      "date": "2027-03-01T18:50:00+05:00",
+      "home": "Salavat Yulaev",
+      "away": "Torpedo",
+      "name": "Salavat Yulaev — Torpedo",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002743",
+      "date": "2027-03-01T19:50:00+05:00",
+      "home": "Lada",
+      "away": "Ak Bars",
+      "name": "Lada — Ak Bars",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002739",
+      "date": "2027-03-01T21:20:00+05:00",
+      "home": "SKA",
+      "away": "Lokomotiv",
+      "name": "SKA — Lokomotiv",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002731",
+      "date": "2027-03-01T21:20:00+05:00",
+      "home": "Dynamo Msk",
+      "away": "Dragons",
+      "name": "Dynamo Msk — Dragons",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002727",
+      "date": "2027-03-01T21:20:00+05:00",
+      "home": "CSKA",
+      "away": "Dinamo Mn",
+      "name": "CSKA — Dinamo Mn",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002747",
+      "date": "2027-03-02T13:50:00+05:00",
+      "home": "Amur",
+      "away": "Neftekhimik",
+      "name": "Amur — Neftekhimik",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002755",
+      "date": "2027-03-02T14:20:00+05:00",
+      "home": "Admiral",
+      "away": "Sibir",
+      "name": "Admiral — Sibir",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002763",
+      "date": "2027-03-02T18:50:00+05:00",
+      "home": "Traktor",
+      "away": "Severstal",
+      "name": "Traktor — Severstal",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002759",
+      "date": "2027-03-02T18:50:00+05:00",
+      "home": "Avtomobilist",
+      "away": "Avangard",
+      "name": "Avtomobilist — Avangard",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002751",
+      "date": "2027-03-02T18:50:00+05:00",
+      "home": "Metallurg Mg",
+      "away": "Barys",
+      "name": "Metallurg Mg — Barys",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002775",
+      "date": "2027-03-03T19:50:00+05:00",
+      "home": "Lada",
+      "away": "Spartak",
+      "name": "Lada — Spartak",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002767",
+      "date": "2027-03-03T20:50:00+05:00",
+      "home": "Ak Bars",
+      "away": "Dinamo Mn",
+      "name": "Ak Bars — Dinamo Mn",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002799",
+      "date": "2027-03-03T21:20:00+05:00",
+      "home": "Dragons",
+      "away": "SKA",
+      "name": "Dragons — SKA",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002771",
+      "date": "2027-03-03T21:20:00+05:00",
+      "home": "Dynamo Msk",
+      "away": "Lokomotiv",
+      "name": "Dynamo Msk — Lokomotiv",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002783",
+      "date": "2027-03-04T13:50:00+05:00",
+      "home": "Amur",
+      "away": "Sibir",
+      "name": "Amur — Sibir",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002791",
+      "date": "2027-03-04T14:20:00+05:00",
+      "home": "Admiral",
+      "away": "Neftekhimik",
+      "name": "Admiral — Neftekhimik",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002787",
+      "date": "2027-03-04T18:50:00+05:00",
+      "home": "Avtomobilist",
+      "away": "Severstal",
+      "name": "Avtomobilist — Severstal",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002779",
+      "date": "2027-03-04T19:50:00+05:00",
+      "home": "Lada",
+      "away": "Spartak",
+      "name": "Lada — Spartak",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002795",
+      "date": "2027-03-04T21:20:00+05:00",
+      "home": "Torpedo",
+      "away": "Barys",
+      "name": "Torpedo — Barys",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002803",
+      "date": "2027-03-05T18:20:00+05:00",
+      "home": "Avangard",
+      "away": "Metallurg Mg",
+      "name": "Avangard — Metallurg Mg",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3000603",
+      "date": "2027-03-05T21:20:00+05:00",
+      "home": "SKA",
+      "away": "Dinamo Mn",
+      "name": "SKA — Dinamo Mn",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002815",
+      "date": "2027-03-06T11:50:00+05:00",
+      "home": "Amur",
+      "away": "Sibir",
+      "name": "Amur — Sibir",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002807",
+      "date": "2027-03-06T11:50:00+05:00",
+      "home": "Admiral",
+      "away": "Salavat Yulaev",
+      "name": "Admiral — Salavat Yulaev",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002811",
+      "date": "2027-03-06T18:50:00+05:00",
+      "home": "HC Sochi",
+      "away": "Severstal",
+      "name": "HC Sochi — Severstal",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002827",
+      "date": "2027-03-07T14:50:00+05:00",
+      "home": "Dragons",
+      "away": "CSKA",
+      "name": "Dragons — CSKA",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002835",
+      "date": "2027-03-07T15:50:00+05:00",
+      "home": "Traktor",
+      "away": "Avtomobilist",
+      "name": "Traktor — Avtomobilist",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002823",
+      "date": "2027-03-07T16:50:00+05:00",
+      "home": "Barys",
+      "away": "Metallurg Mg",
+      "name": "Barys — Metallurg Mg",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002831",
+      "date": "2027-03-07T18:50:00+05:00",
+      "home": "Lokomotiv",
+      "away": "Torpedo",
+      "name": "Lokomotiv — Torpedo",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002843",
+      "date": "2027-03-08T11:50:00+05:00",
+      "home": "Amur",
+      "away": "Salavat Yulaev",
+      "name": "Amur — Salavat Yulaev",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002839",
+      "date": "2027-03-08T15:50:00+05:00",
+      "home": "Avangard",
+      "away": "Ak Bars",
+      "name": "Avangard — Ak Bars",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002851",
+      "date": "2027-03-08T18:50:00+05:00",
+      "home": "Neftekhimik",
+      "away": "Severstal",
+      "name": "Neftekhimik — Severstal",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002847",
+      "date": "2027-03-08T18:50:00+05:00",
+      "home": "Dynamo Msk",
+      "away": "Spartak",
+      "name": "Dynamo Msk — Spartak",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002875",
+      "date": "2027-03-09T18:50:00+05:00",
+      "home": "Traktor",
+      "away": "Metallurg Mg",
+      "name": "Traktor — Metallurg Mg",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002867",
+      "date": "2027-03-09T19:20:00+05:00",
+      "home": "Barys",
+      "away": "Avtomobilist",
+      "name": "Barys — Avtomobilist",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002863",
+      "date": "2027-03-09T21:00:00+05:00",
+      "home": "Dinamo Mn",
+      "away": "SKA",
+      "name": "Dinamo Mn — SKA",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002871",
+      "date": "2027-03-09T21:20:00+05:00",
+      "home": "Dragons",
+      "away": "Torpedo",
+      "name": "Dragons — Torpedo",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002855",
+      "date": "2027-03-09T21:20:00+05:00",
+      "home": "HC Sochi",
+      "away": "CSKA",
+      "name": "HC Sochi — CSKA",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002879",
+      "date": "2027-03-10T17:20:00+05:00",
+      "home": "Sibir",
+      "away": "Salavat Yulaev",
+      "name": "Sibir — Salavat Yulaev",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002883",
+      "date": "2027-03-10T21:20:00+05:00",
+      "home": "Dynamo Msk",
+      "away": "Ak Bars",
+      "name": "Dynamo Msk — Ak Bars",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002891",
+      "date": "2027-03-11T13:50:00+05:00",
+      "home": "Amur",
+      "away": "Admiral",
+      "name": "Amur — Admiral",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002899",
+      "date": "2027-03-11T18:50:00+05:00",
+      "home": "Traktor",
+      "away": "Torpedo",
+      "name": "Traktor — Torpedo",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002903",
+      "date": "2027-03-11T19:20:00+05:00",
+      "home": "Barys",
+      "away": "Avangard",
+      "name": "Barys — Avangard",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002907",
+      "date": "2027-03-11T20:50:00+05:00",
+      "home": "Neftekhimik",
+      "away": "Avtomobilist",
+      "name": "Neftekhimik — Avtomobilist",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002895",
+      "date": "2027-03-11T20:50:00+05:00",
+      "home": "Lokomotiv",
+      "away": "SKA",
+      "name": "Lokomotiv — SKA",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002911",
+      "date": "2027-03-11T21:20:00+05:00",
+      "home": "Spartak",
+      "away": "CSKA",
+      "name": "Spartak — CSKA",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002887",
+      "date": "2027-03-11T21:20:00+05:00",
+      "home": "Dragons",
+      "away": "Lada",
+      "name": "Dragons — Lada",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002915",
+      "date": "2027-03-12T18:50:00+05:00",
+      "home": "Metallurg Mg",
+      "away": "HC Sochi",
+      "name": "Metallurg Mg — HC Sochi",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002919",
+      "date": "2027-03-12T20:50:00+05:00",
+      "home": "Severstal",
+      "away": "Ak Bars",
+      "name": "Severstal — Ak Bars",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002939",
+      "date": "2027-03-13T15:20:00+05:00",
+      "home": "Sibir",
+      "away": "Dinamo Mn",
+      "name": "Sibir — Dinamo Mn",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002935",
+      "date": "2027-03-13T15:50:00+05:00",
+      "home": "Traktor",
+      "away": "Avangard",
+      "name": "Traktor — Avangard",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002923",
+      "date": "2027-03-13T16:50:00+05:00",
+      "home": "Barys",
+      "away": "Admiral",
+      "name": "Barys — Admiral",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002931",
+      "date": "2027-03-13T18:50:00+05:00",
+      "home": "Lokomotiv",
+      "away": "Avtomobilist",
+      "name": "Lokomotiv — Avtomobilist",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002927",
+      "date": "2027-03-13T18:50:00+05:00",
+      "home": "Spartak",
+      "away": "Lada",
+      "name": "Spartak — Lada",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002951",
+      "date": "2027-03-14T18:50:00+05:00",
+      "home": "SKA",
+      "away": "HC Sochi",
+      "name": "SKA — HC Sochi",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002947",
+      "date": "2027-03-14T18:50:00+05:00",
+      "home": "Severstal",
+      "away": "Neftekhimik",
+      "name": "Severstal — Neftekhimik",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002943",
+      "date": "2027-03-14T18:50:00+05:00",
+      "home": "Torpedo",
+      "away": "Dragons",
+      "name": "Torpedo — Dragons",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002963",
+      "date": "2027-03-15T17:20:00+05:00",
+      "home": "Sibir",
+      "away": "Admiral",
+      "name": "Sibir — Admiral",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002955",
+      "date": "2027-03-15T18:50:00+05:00",
+      "home": "Salavat Yulaev",
+      "away": "Avangard",
+      "name": "Salavat Yulaev — Avangard",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002959",
+      "date": "2027-03-15T21:20:00+05:00",
+      "home": "CSKA",
+      "away": "Dinamo Mn",
+      "name": "CSKA — Dinamo Mn",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002971",
+      "date": "2027-03-16T18:50:00+05:00",
+      "home": "Avtomobilist",
+      "away": "Neftekhimik",
+      "name": "Avtomobilist — Neftekhimik",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002967",
+      "date": "2027-03-16T19:50:00+05:00",
+      "home": "Lada",
+      "away": "Torpedo",
+      "name": "Lada — Torpedo",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002983",
+      "date": "2027-03-16T20:50:00+05:00",
+      "home": "Ak Bars",
+      "away": "Dragons",
+      "name": "Ak Bars — Dragons",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002987",
+      "date": "2027-03-16T21:20:00+05:00",
+      "home": "Dynamo Msk",
+      "away": "Lokomotiv",
+      "name": "Dynamo Msk — Lokomotiv",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002979",
+      "date": "2027-03-16T21:20:00+05:00",
+      "home": "SKA",
+      "away": "Amur",
+      "name": "SKA — Amur",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002975",
+      "date": "2027-03-16T21:20:00+05:00",
+      "home": "Spartak",
+      "away": "HC Sochi",
+      "name": "Spartak — HC Sochi",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002991",
+      "date": "2027-03-17T18:50:00+05:00",
+      "home": "Salavat Yulaev",
+      "away": "Barys",
+      "name": "Salavat Yulaev — Barys",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002995",
+      "date": "2027-03-17T20:50:00+05:00",
+      "home": "Severstal",
+      "away": "CSKA",
+      "name": "Severstal — CSKA",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3003019",
+      "date": "2027-03-18T18:20:00+05:00",
+      "home": "Avangard",
+      "away": "Traktor",
+      "name": "Avangard — Traktor",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3003023",
+      "date": "2027-03-18T18:50:00+05:00",
+      "home": "Avtomobilist",
+      "away": "Sibir",
+      "name": "Avtomobilist — Sibir",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3003003",
+      "date": "2027-03-18T19:50:00+05:00",
+      "home": "Lada",
+      "away": "Dragons",
+      "name": "Lada — Dragons",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3003011",
+      "date": "2027-03-18T20:50:00+05:00",
+      "home": "Neftekhimik",
+      "away": "Torpedo",
+      "name": "Neftekhimik — Torpedo",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3003015",
+      "date": "2027-03-18T21:00:00+05:00",
+      "home": "Dinamo Mn",
+      "away": "Amur",
+      "name": "Dinamo Mn — Amur",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3003007",
+      "date": "2027-03-18T21:20:00+05:00",
+      "home": "Spartak",
+      "away": "Ak Bars",
+      "name": "Spartak — Ak Bars",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3002999",
+      "date": "2027-03-18T21:20:00+05:00",
+      "home": "SKA",
+      "away": "Metallurg Mg",
+      "name": "SKA — Metallurg Mg",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3003031",
+      "date": "2027-03-19T20:50:00+05:00",
+      "home": "Lokomotiv",
+      "away": "CSKA",
+      "name": "Lokomotiv — CSKA",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3003027",
+      "date": "2027-03-19T21:20:00+05:00",
+      "home": "HC Sochi",
+      "away": "Barys",
+      "name": "HC Sochi — Barys",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3003035",
+      "date": "2027-03-20T11:50:00+05:00",
+      "home": "Admiral",
+      "away": "Amur",
+      "name": "Admiral — Amur",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3003047",
+      "date": "2027-03-20T15:50:00+05:00",
+      "home": "Avangard",
+      "away": "Dragons",
+      "name": "Avangard — Dragons",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3003039",
+      "date": "2027-03-20T16:20:00+05:00",
+      "home": "Salavat Yulaev",
+      "away": "Traktor",
+      "name": "Salavat Yulaev — Traktor",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3003051",
+      "date": "2027-03-20T16:50:00+05:00",
+      "home": "Avtomobilist",
+      "away": "Metallurg Mg",
+      "name": "Avtomobilist — Metallurg Mg",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3003059",
+      "date": "2027-03-20T18:50:00+05:00",
+      "home": "SKA",
+      "away": "Ak Bars",
+      "name": "SKA — Ak Bars",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3003055",
+      "date": "2027-03-20T18:50:00+05:00",
+      "home": "Spartak",
+      "away": "Sibir",
+      "name": "Spartak — Sibir",
+      "status": "not_yet_started"
+    },
+    {
+      "id": "3003043",
+      "date": "2027-03-20T19:00:00+05:00",
+      "home": "Dinamo Mn",
+      "away": "Dynamo Msk",
+      "name": "Dinamo Mn — Dynamo Msk",
+      "status": "not_yet_started"
+    }
+  ]
 }
