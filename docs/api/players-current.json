@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T14:09:54.151710+05:00",
+  "updated_at": "2026-12-04T11:58:41.825455+05:00",
   "source": "KHL Webcaster players_v2_light.json",
   "record_count": 802,
   "data": [
@@ -1147,7 +1147,12 @@
       "khl_id": 45071,
       "image": "https://www.khl.ru/img/teamplayers_db/15556/45071.jpg",
       "name": "Ветров Ярослав",
-      "team": null
+      "team": {
+        "id": 24,
+        "khl_id": 29,
+        "name": "Сибирь",
+        "location": "Новосибирск"
+      }
     },
     {
       "id": 50612,
@@ -1876,12 +1881,7 @@
       "khl_id": 16356,
       "image": "https://www.khl.ru/img/teamplayers_db/15554/16356.jpg",
       "name": "Гуркин Ефим",
-      "team": {
-        "id": 32,
-        "khl_id": 38,
-        "name": "Салават Юлаев",
-        "location": "Уфа"
-      }
+      "team": null
     },
     {
       "id": 50372,
@@ -2095,12 +2095,7 @@
       "khl_id": 44863,
       "image": "https://www.khl.ru/img/teamplayers_db/15546/44863.jpg",
       "name": "Дёминский Ярослав",
-      "team": {
-        "id": 12,
-        "khl_id": 54,
-        "name": "Амур",
-        "location": "Хабаровск"
-      }
+      "team": null
     },
     {
       "id": 1878,
@@ -2276,7 +2271,7 @@
     },
     {
       "id": 48483,
-      "shirt_number": 86,
+      "shirt_number": 22,
       "khl_id": 43661,
       "image": "https://www.khl.ru/img/teamplayers_db/15546/43661.jpg",
       "name": "Дорошенко Михаил",
@@ -2348,12 +2343,7 @@
       "khl_id": 42491,
       "image": "https://www.khl.ru/img/teamplayers_db/15545/42491.jpg",
       "name": "Дульнев Андрей",
-      "team": {
-        "id": 40,
-        "khl_id": 53,
-        "name": "Ак Барс",
-        "location": "Казань"
-      }
+      "team": null
     },
     {
       "id": 30613,
@@ -2518,12 +2508,7 @@
       "khl_id": 45163,
       "image": "https://www.khl.ru/img/teamplayers_db/15562/45163.jpg",
       "name": "Ермолов Даниил",
-      "team": {
-        "id": 16,
-        "khl_id": 2,
-        "name": "ЦСКА",
-        "location": "Москва"
-      }
+      "team": null
     },
     {
       "id": 19209,
@@ -2815,7 +2800,12 @@
       "khl_id": 41378,
       "image": "https://www.khl.ru/img/teamplayers_db/15543/41378.jpg",
       "name": "Зинаддин Лоренс",
-      "team": null
+      "team": {
+        "id": 56,
+        "khl_id": 190,
+        "name": "Автомобилист",
+        "location": "Екатеринбург"
+      }
     },
     {
       "id": 34573,
@@ -3226,7 +3216,12 @@
       "khl_id": 44839,
       "image": "https://www.khl.ru/img/teamplayers_db/15548/44839.jpg",
       "name": "Карабань Егор",
-      "team": null
+      "team": {
+        "id": 38,
+        "khl_id": 207,
+        "name": "Динамо Мн",
+        "location": "Минск"
+      }
     },
     {
       "id": 9167,
@@ -3631,7 +3626,12 @@
       "khl_id": 44248,
       "image": "https://www.khl.ru/img/teamplayers_db/15558/44248.jpg",
       "name": "Комтуа Максим",
-      "team": null
+      "team": {
+        "id": 18,
+        "khl_id": 7,
+        "name": "Спартак",
+        "location": "Москва"
+      }
     },
     {
       "id": 9211,
@@ -4176,11 +4176,16 @@
     },
     {
       "id": 50244,
-      "shirt_number": 11,
+      "shirt_number": 25,
       "khl_id": 44899,
       "image": "https://www.khl.ru/img/teamplayers_db/15548/44899.jpg",
       "name": "Кулаков Илья",
-      "team": null
+      "team": {
+        "id": 38,
+        "khl_id": 207,
+        "name": "Динамо Мн",
+        "location": "Минск"
+      }
     },
     {
       "id": 2565,
@@ -4980,12 +4985,7 @@
       "khl_id": 22177,
       "image": "https://www.khl.ru/img/teamplayers_db/15557/22177.jpg",
       "name": "Мироманов Даниил",
-      "team": {
-        "id": 44,
-        "khl_id": 24,
-        "name": "СКА",
-        "location": "Санкт-Петербург"
-      }
+      "team": null
     },
     {
       "id": 1144,
@@ -5079,12 +5079,7 @@
       "khl_id": 31778,
       "image": "https://www.khl.ru/img/teamplayers_db/15550/31778.jpg",
       "name": "Мишуров Андрей",
-      "team": {
-        "id": 105,
-        "khl_id": 66,
-        "name": "Лада",
-        "location": "Тольятти"
-      }
+      "team": null
     },
     {
       "id": 19169,
@@ -5541,7 +5536,12 @@
       "khl_id": 41166,
       "image": "https://www.khl.ru/img/teamplayers_db/15550/41166.jpg",
       "name": "Овчарик Данила",
-      "team": null
+      "team": {
+        "id": 105,
+        "khl_id": 66,
+        "name": "Лада",
+        "location": "Тольятти"
+      }
     },
     {
       "id": 29165,
@@ -5690,12 +5690,7 @@
       "khl_id": 19457,
       "image": "https://www.khl.ru/img/teamplayers_db/15554/19457.jpg",
       "name": "Орлович-Грудков Денис",
-      "team": {
-        "id": 32,
-        "khl_id": 38,
-        "name": "Салават Юлаев",
-        "location": "Уфа"
-      }
+      "team": null
     },
     {
       "id": 3797,
@@ -6345,12 +6340,7 @@
       "khl_id": 41933,
       "image": "https://www.khl.ru/img/teamplayers_db/15548/41933.jpg",
       "name": "Прохоров Евгений Д.",
-      "team": {
-        "id": 38,
-        "khl_id": 207,
-        "name": "Динамо Мн",
-        "location": "Минск"
-      }
+      "team": null
     },
     {
       "id": 48227,
@@ -6694,12 +6684,7 @@
       "khl_id": 39837,
       "image": "https://www.khl.ru/img/teamplayers_db/15550/39837.jpg",
       "name": "Рыкманов Алексей",
-      "team": {
-        "id": 105,
-        "khl_id": 66,
-        "name": "Лада",
-        "location": "Тольятти"
-      }
+      "team": null
     },
     {
       "id": 38167,
@@ -6854,12 +6839,7 @@
       "khl_id": 42471,
       "image": "https://www.khl.ru/img/teamplayers_db/15548/42471.jpg",
       "name": "Салыго Николай",
-      "team": {
-        "id": 38,
-        "khl_id": 207,
-        "name": "Динамо Мн",
-        "location": "Минск"
-      }
+      "team": null
     },
     {
       "id": 4953,
@@ -7608,12 +7588,7 @@
       "khl_id": 45362,
       "image": "https://www.khl.ru/img/teamplayers_db/15556/45362.jpg",
       "name": "Сумароков Богдан",
-      "team": {
-        "id": 24,
-        "khl_id": 29,
-        "name": "Сибирь",
-        "location": "Новосибирск"
-      }
+      "team": null
     },
     {
       "id": 41227,
@@ -8229,12 +8204,7 @@
       "khl_id": 24118,
       "image": "https://www.khl.ru/img/teamplayers_db/15558/24118.jpg",
       "name": "Филин Егор",
-      "team": {
-        "id": 18,
-        "khl_id": 7,
-        "name": "Спартак",
-        "location": "Москва"
-      }
+      "team": null
     },
     {
       "id": 38255,
@@ -8833,12 +8803,7 @@
       "khl_id": 43488,
       "image": "https://www.khl.ru/img/teamplayers_db/15548/43488.jpg",
       "name": "Чухраев Арсений",
-      "team": {
-        "id": 38,
-        "khl_id": 207,
-        "name": "Динамо Мн",
-        "location": "Минск"
-      }
+      "team": null
     },
     {
       "id": 50692,
