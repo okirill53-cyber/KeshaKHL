@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-05T05:59:45.583010+05:00",
+  "updated_at": "2026-12-05T17:00:29.222247+05:00",
   "source": "KHL Webcaster players_v2_light.json",
-  "record_count": 803,
+  "record_count": 804,
   "data": [
     {
       "id": 50788,
@@ -753,12 +753,7 @@
       "khl_id": 30554,
       "image": "https://www.khl.ru/img/teamplayers_db/15553/30554.jpg",
       "name": "Ботов Матвей",
-      "team": {
-        "id": 36,
-        "khl_id": 71,
-        "name": "Нефтехимик",
-        "location": "Нижнекамск"
-      }
+      "team": null
     },
     {
       "id": 2653,
@@ -1147,12 +1142,7 @@
       "khl_id": 45071,
       "image": "https://www.khl.ru/img/teamplayers_db/15556/45071.jpg",
       "name": "Ветров Ярослав",
-      "team": {
-        "id": 24,
-        "khl_id": 29,
-        "name": "Сибирь",
-        "location": "Новосибирск"
-      }
+      "team": null
     },
     {
       "id": 50612,
@@ -3114,7 +3104,12 @@
       "khl_id": 45157,
       "image": "https://www.khl.ru/img/teamplayers_db/15558/45157.jpg",
       "name": "Кайрис Антон",
-      "team": null
+      "team": {
+        "id": 18,
+        "khl_id": 7,
+        "name": "Спартак",
+        "location": "Москва"
+      }
     },
     {
       "id": 34997,
@@ -3721,7 +3716,12 @@
       "khl_id": 41566,
       "image": "https://www.khl.ru/img/teamplayers_db/15557/41566.jpg",
       "name": "Короткий Матвей",
-      "team": null
+      "team": {
+        "id": 44,
+        "khl_id": 24,
+        "name": "СКА",
+        "location": "Санкт-Петербург"
+      }
     },
     {
       "id": 27045,
@@ -3893,6 +3893,19 @@
         "khl_id": 25,
         "name": "Трактор",
         "location": "Челябинск"
+      }
+    },
+    {
+      "id": 44531,
+      "shirt_number": 50,
+      "khl_id": 41364,
+      "image": "https://www.khl.ru/img/teamplayers_db/15463/41364.jpg",
+      "name": "Крамзин Егор",
+      "team": {
+        "id": 30,
+        "khl_id": 37,
+        "name": "Металлург Мг",
+        "location": "Магнитогорск"
       }
     },
     {
@@ -4429,12 +4442,7 @@
       "khl_id": 39307,
       "image": "https://www.khl.ru/img/teamplayers_db/15550/39307.jpg",
       "name": "Лукин Александр Ан.",
-      "team": {
-        "id": 105,
-        "khl_id": 66,
-        "name": "Лада",
-        "location": "Тольятти"
-      }
+      "team": null
     },
     {
       "id": 29061,
@@ -4877,12 +4885,7 @@
       "khl_id": 43224,
       "image": "https://www.khl.ru/img/teamplayers_db/15558/43224.jpg",
       "name": "Мидлак Егор",
-      "team": {
-        "id": 18,
-        "khl_id": 7,
-        "name": "Спартак",
-        "location": "Москва"
-      }
+      "team": null
     },
     {
       "id": 41667,
@@ -4955,7 +4958,12 @@
       "khl_id": 22177,
       "image": "https://www.khl.ru/img/teamplayers_db/15557/22177.jpg",
       "name": "Мироманов Даниил",
-      "team": null
+      "team": {
+        "id": 44,
+        "khl_id": 24,
+        "name": "СКА",
+        "location": "Санкт-Петербург"
+      }
     },
     {
       "id": 1144,
@@ -5279,7 +5287,12 @@
       "khl_id": 40668,
       "image": "https://www.khl.ru/img/teamplayers_db/15557/40668.jpg",
       "name": "Недопёкин Никита",
-      "team": null
+      "team": {
+        "id": 44,
+        "khl_id": 24,
+        "name": "СКА",
+        "location": "Санкт-Петербург"
+      }
     },
     {
       "id": 5975,
@@ -6559,7 +6572,12 @@
       "khl_id": 39113,
       "image": "https://www.khl.ru/img/teamplayers_db/15557/39113.jpg",
       "name": "Романов Владислав Ю.",
-      "team": null
+      "team": {
+        "id": 44,
+        "khl_id": 24,
+        "name": "СКА",
+        "location": "Санкт-Петербург"
+      }
     },
     {
       "id": 16811,
@@ -8197,7 +8215,12 @@
       "khl_id": 24118,
       "image": "https://www.khl.ru/img/teamplayers_db/15558/24118.jpg",
       "name": "Филин Егор",
-      "team": null
+      "team": {
+        "id": 18,
+        "khl_id": 7,
+        "name": "Спартак",
+        "location": "Москва"
+      }
     },
     {
       "id": 38255,
@@ -8804,12 +8827,7 @@
       "khl_id": 34421,
       "image": "https://www.khl.ru/img/teamplayers_db/15550/34421.jpg",
       "name": "Шавеко Вадим",
-      "team": {
-        "id": 105,
-        "khl_id": 66,
-        "name": "Лада",
-        "location": "Тольятти"
-      }
+      "team": null
     },
     {
       "id": 35999,

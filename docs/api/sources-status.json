@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T05:59:45.583010+05:00",
+  "updated_at": "2026-12-05T17:00:29.222247+05:00",
   "sources": [
     {
       "name": "KHL Webcaster schedule",
@@ -11,35 +11,35 @@
       "name": "tables",
       "status": "ok",
       "record_count": 19,
-      "updated_at": "2026-12-05T05:59:45.583010+05:00",
+      "updated_at": "2026-12-05T17:00:29.222247+05:00",
       "endpoint": "https://khl.api.webcaster.pro/api/khl_mobile/tables_v2.json"
     },
     {
       "name": "teams",
       "status": "ok",
       "record_count": 22,
-      "updated_at": "2026-12-05T05:59:45.583010+05:00",
+      "updated_at": "2026-12-05T17:00:29.222247+05:00",
       "endpoint": "https://khl.api.webcaster.pro/api/khl_mobile/teams_v2.json"
     },
     {
       "name": "players",
       "status": "ok",
       "record_count": 16,
-      "updated_at": "2026-12-05T05:59:45.583010+05:00",
+      "updated_at": "2026-12-05T17:00:29.222247+05:00",
       "endpoint": "https://khl.api.webcaster.pro/api/khl_mobile/players_v2.json"
     },
     {
       "name": "players-current",
       "status": "ok",
-      "record_count": 803,
-      "updated_at": "2026-12-05T05:59:45.583010+05:00",
+      "record_count": 804,
+      "updated_at": "2026-12-05T17:00:29.222247+05:00",
       "endpoint": "https://khl.api.webcaster.pro/api/khl_mobile/players_v2_light.json"
     },
     {
       "name": "leaders",
       "status": "ok",
       "record_count": 14,
-      "updated_at": "2026-12-05T05:59:45.583010+05:00",
+      "updated_at": "2026-12-05T17:00:29.222247+05:00",
       "endpoint": "https://khl.api.webcaster.pro/api/khl_mobile/leaders_v2.json"
     },
     {
@@ -47,7 +47,7 @@
       "status": "ok",
       "record_count": 30,
       "requested": 30,
-      "updated_at": "2026-12-05T05:59:45.583010+05:00",
+      "updated_at": "2026-12-05T17:00:29.222247+05:00",
       "endpoint": "https://khl.api.webcaster.pro/api/khl_mobile/event_v2.json"
     },
     {

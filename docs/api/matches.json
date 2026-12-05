@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T05:59:45.583010+05:00",
+  "updated_at": "2026-12-05T17:00:29.222247+05:00",
   "source": "KHL Webcaster events_v2",
   "season": 2027,
   "count": 748,
@@ -2914,7 +2914,7 @@
       "home": "Металлург Мг",
       "away": "Трактор",
       "name": "Металлург Мг — Трактор",
-      "status": "not_yet_started"
+      "status": "in_progress"
     },
     {
       "id": "3001519",
