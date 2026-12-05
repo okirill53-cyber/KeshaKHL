@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T11:58:41.825455+05:00",
+  "updated_at": "2026-12-05T05:59:45.583010+05:00",
   "source": "KHL Webcaster leaders_v2.json",
   "record_count": 14,
   "data": [
@@ -39,7 +39,7 @@
               "id": "gp",
               "title": "Игры",
               "val": 33.0,
-              "max": 34.0,
+              "max": 35.0,
               "leading": false
             },
             {
@@ -53,7 +53,7 @@
               "id": "pim",
               "title": "Время штрафа",
               "val": 28.0,
-              "max": 61.0,
+              "max": 63.0,
               "leading": false
             }
           ]
@@ -91,7 +91,7 @@
               "id": "gp",
               "title": "Игры",
               "val": 33.0,
-              "max": 34.0,
+              "max": 35.0,
               "leading": false
             },
             {
@@ -105,7 +105,7 @@
               "id": "pim",
               "title": "Время штрафа",
               "val": 18.0,
-              "max": 61.0,
+              "max": 63.0,
               "leading": false
             }
           ]
@@ -143,7 +143,7 @@
               "id": "gp",
               "title": "Игры",
               "val": 31.0,
-              "max": 34.0,
+              "max": 35.0,
               "leading": false
             },
             {
@@ -157,7 +157,7 @@
               "id": "pim",
               "title": "Время штрафа",
               "val": 20.0,
-              "max": 61.0,
+              "max": 63.0,
               "leading": false
             }
           ]
@@ -195,7 +195,7 @@
               "id": "gp",
               "title": "Игры",
               "val": 31.0,
-              "max": 34.0,
+              "max": 35.0,
               "leading": false
             },
             {
@@ -209,7 +209,7 @@
               "id": "pim",
               "title": "Время штрафа",
               "val": 14.0,
-              "max": 61.0,
+              "max": 63.0,
               "leading": false
             }
           ]
@@ -246,8 +246,8 @@
             {
               "id": "gp",
               "title": "Игры",
-              "val": 32.0,
-              "max": 34.0,
+              "val": 33.0,
+              "max": 35.0,
               "leading": false
             },
             {
@@ -261,7 +261,59 @@
               "id": "pim",
               "title": "Время штрафа",
               "val": 6.0,
-              "max": 61.0,
+              "max": 63.0,
+              "leading": false
+            }
+          ]
+        },
+        {
+          "id": 25833,
+          "khl_id": 20700,
+          "name": "Белозёров Андрей Ал.",
+          "image": "https://www.khl.ru/img/teamplayers_db/15553/20700.jpg",
+          "shirt_number": 71,
+          "role_key": "forward",
+          "team": {
+            "id": 36,
+            "khl_id": 71,
+            "name": "Нефтехимик",
+            "location": "Нижнекамск"
+          },
+          "pos": "6",
+          "stats": [
+            {
+              "id": "pts",
+              "title": "Очки",
+              "val": 29.0,
+              "max": 32.0,
+              "leading": true
+            },
+            {
+              "id": "g",
+              "title": "Голы",
+              "val": 10.0,
+              "max": 20.0,
+              "leading": false
+            },
+            {
+              "id": "gp",
+              "title": "Игры",
+              "val": 34.0,
+              "max": 35.0,
+              "leading": false
+            },
+            {
+              "id": "pm",
+              "title": "+/-",
+              "val": 1.0,
+              "max": 22.0,
+              "leading": false
+            },
+            {
+              "id": "pim",
+              "title": "Время штрафа",
+              "val": 22.0,
+              "max": 63.0,
               "leading": false
             }
           ]
@@ -279,7 +331,7 @@
             "name": "СКА",
             "location": "Санкт-Петербург"
           },
-          "pos": "6",
+          "pos": "7",
           "stats": [
             {
               "id": "pts",
@@ -299,7 +351,7 @@
               "id": "gp",
               "title": "Игры",
               "val": 25.0,
-              "max": 34.0,
+              "max": 35.0,
               "leading": false
             },
             {
@@ -313,7 +365,7 @@
               "id": "pim",
               "title": "Время штрафа",
               "val": 8.0,
-              "max": 61.0,
+              "max": 63.0,
               "leading": false
             }
           ]
@@ -331,7 +383,7 @@
             "name": "Динамо Мн",
             "location": "Минск"
           },
-          "pos": "7",
+          "pos": "8",
           "stats": [
             {
               "id": "pts",
@@ -350,8 +402,8 @@
             {
               "id": "gp",
               "title": "Игры",
-              "val": 32.0,
-              "max": 34.0,
+              "val": 33.0,
+              "max": 35.0,
               "leading": false
             },
             {
@@ -365,30 +417,30 @@
               "id": "pim",
               "title": "Время штрафа",
               "val": 4.0,
-              "max": 61.0,
+              "max": 63.0,
               "leading": false
             }
           ]
         },
         {
-          "id": 25833,
-          "khl_id": 20700,
-          "name": "Белозёров Андрей Ал.",
-          "image": "https://www.khl.ru/img/teamplayers_db/15553/20700.jpg",
-          "shirt_number": 71,
+          "id": 28985,
+          "khl_id": 22700,
+          "name": "Глотов Василий",
+          "image": "https://www.khl.ru/img/teamplayers_db/15557/22700.jpg",
+          "shirt_number": 7,
           "role_key": "forward",
           "team": {
-            "id": 36,
-            "khl_id": 71,
-            "name": "Нефтехимик",
-            "location": "Нижнекамск"
+            "id": 44,
+            "khl_id": 24,
+            "name": "СКА",
+            "location": "Санкт-Петербург"
           },
-          "pos": "8",
+          "pos": "9",
           "stats": [
             {
               "id": "pts",
               "title": "Очки",
-              "val": 28.0,
+              "val": 26.0,
               "max": 32.0,
               "leading": true
             },
@@ -402,8 +454,8 @@
             {
               "id": "gp",
               "title": "Игры",
-              "val": 33.0,
-              "max": 34.0,
+              "val": 32.0,
+              "max": 35.0,
               "leading": false
             },
             {
@@ -416,8 +468,8 @@
             {
               "id": "pim",
               "title": "Время штрафа",
-              "val": 22.0,
-              "max": 61.0,
+              "val": 12.0,
+              "max": 63.0,
               "leading": false
             }
           ]
@@ -435,7 +487,7 @@
             "name": "ЦСКА",
             "location": "Москва"
           },
-          "pos": "9",
+          "pos": "10",
           "stats": [
             {
               "id": "pts",
@@ -454,8 +506,8 @@
             {
               "id": "gp",
               "title": "Игры",
-              "val": 32.0,
-              "max": 34.0,
+              "val": 33.0,
+              "max": 35.0,
               "leading": false
             },
             {
@@ -469,59 +521,7 @@
               "id": "pim",
               "title": "Время штрафа",
               "val": 2.0,
-              "max": 61.0,
-              "leading": false
-            }
-          ]
-        },
-        {
-          "id": 28985,
-          "khl_id": 22700,
-          "name": "Глотов Василий",
-          "image": "https://www.khl.ru/img/teamplayers_db/15557/22700.jpg",
-          "shirt_number": 7,
-          "role_key": "forward",
-          "team": {
-            "id": 44,
-            "khl_id": 24,
-            "name": "СКА",
-            "location": "Санкт-Петербург"
-          },
-          "pos": "10",
-          "stats": [
-            {
-              "id": "pts",
-              "title": "Очки",
-              "val": 26.0,
-              "max": 32.0,
-              "leading": true
-            },
-            {
-              "id": "g",
-              "title": "Голы",
-              "val": 10.0,
-              "max": 20.0,
-              "leading": false
-            },
-            {
-              "id": "gp",
-              "title": "Игры",
-              "val": 32.0,
-              "max": 34.0,
-              "leading": false
-            },
-            {
-              "id": "pm",
-              "title": "+/-",
-              "val": 0.0,
-              "max": 22.0,
-              "leading": false
-            },
-            {
-              "id": "pim",
-              "title": "Время штрафа",
-              "val": 12.0,
-              "max": 61.0,
+              "max": 63.0,
               "leading": false
             }
           ]
@@ -563,7 +563,7 @@
             {
               "id": "gp",
               "title": "Игры",
-              "val": 32.0,
+              "val": 33.0,
               "max": 34.0,
               "leading": false
             },
@@ -571,7 +571,7 @@
               "id": "pm",
               "title": "+/-",
               "val": 2.0,
-              "max": 19.0,
+              "max": 20.0,
               "leading": false
             },
             {
@@ -623,7 +623,7 @@
               "id": "pm",
               "title": "+/-",
               "val": -11.0,
-              "max": 19.0,
+              "max": 20.0,
               "leading": false
             },
             {
@@ -675,7 +675,7 @@
               "id": "pm",
               "title": "+/-",
               "val": 0.0,
-              "max": 19.0,
+              "max": 20.0,
               "leading": false
             },
             {
@@ -727,7 +727,7 @@
               "id": "pm",
               "title": "+/-",
               "val": 16.0,
-              "max": 19.0,
+              "max": 20.0,
               "leading": false
             },
             {
@@ -779,7 +779,7 @@
               "id": "pm",
               "title": "+/-",
               "val": 1.0,
-              "max": 19.0,
+              "max": 20.0,
               "leading": false
             },
             {
@@ -831,7 +831,7 @@
               "id": "pm",
               "title": "+/-",
               "val": 7.0,
-              "max": 19.0,
+              "max": 20.0,
               "leading": false
             },
             {
@@ -875,21 +875,21 @@
             {
               "id": "gp",
               "title": "Игры",
-              "val": 33.0,
+              "val": 34.0,
               "max": 34.0,
               "leading": false
             },
             {
               "id": "pm",
               "title": "+/-",
-              "val": -6.0,
-              "max": 19.0,
+              "val": -7.0,
+              "max": 20.0,
               "leading": false
             },
             {
               "id": "pim",
               "title": "Время штрафа",
-              "val": 15.0,
+              "val": 17.0,
               "max": 49.0,
               "leading": false
             }
@@ -927,7 +927,7 @@
             {
               "id": "gp",
               "title": "Игры",
-              "val": 33.0,
+              "val": 34.0,
               "max": 34.0,
               "leading": false
             },
@@ -935,7 +935,7 @@
               "id": "pm",
               "title": "+/-",
               "val": 6.0,
-              "max": 19.0,
+              "max": 20.0,
               "leading": false
             },
             {
@@ -979,7 +979,7 @@
             {
               "id": "gp",
               "title": "Игры",
-              "val": 28.0,
+              "val": 29.0,
               "max": 34.0,
               "leading": false
             },
@@ -987,7 +987,7 @@
               "id": "pm",
               "title": "+/-",
               "val": 18.0,
-              "max": 19.0,
+              "max": 20.0,
               "leading": false
             },
             {
@@ -1031,15 +1031,15 @@
             {
               "id": "gp",
               "title": "Игры",
-              "val": 32.0,
+              "val": 33.0,
               "max": 34.0,
               "leading": false
             },
             {
               "id": "pm",
               "title": "+/-",
-              "val": -7.0,
-              "max": 19.0,
+              "val": -8.0,
+              "max": 20.0,
               "leading": false
             },
             {
@@ -1074,22 +1074,22 @@
             {
               "id": "sv_pct",
               "title": "Процент отраженных бросков",
-              "val": 94.7,
-              "max": 94.7,
+              "val": 94.5,
+              "max": 94.5,
               "leading": true
             },
             {
               "id": "gp",
               "title": "Игры",
-              "val": 12.0,
-              "max": 27.0,
+              "val": 13.0,
+              "max": 28.0,
               "leading": false
             },
             {
               "id": "sv",
               "title": "Отражено бросков",
-              "val": 302.0,
-              "max": 698.0,
+              "val": 325.0,
+              "max": 724.0,
               "leading": false
             },
             {
@@ -1120,21 +1120,21 @@
               "id": "sv_pct",
               "title": "Процент отраженных бросков",
               "val": 93.7,
-              "max": 94.7,
+              "max": 94.5,
               "leading": true
             },
             {
               "id": "gp",
               "title": "Игры",
               "val": 19.0,
-              "max": 27.0,
+              "max": 28.0,
               "leading": false
             },
             {
               "id": "sv",
               "title": "Отражено бросков",
               "val": 538.0,
-              "max": 698.0,
+              "max": 724.0,
               "leading": false
             },
             {
@@ -1160,21 +1160,21 @@
               "id": "sv_pct",
               "title": "Процент отраженных бросков",
               "val": 93.6,
-              "max": 94.7,
+              "max": 94.5,
               "leading": true
             },
             {
               "id": "gp",
               "title": "Игры",
               "val": 19.0,
-              "max": 27.0,
+              "max": 28.0,
               "leading": false
             },
             {
               "id": "sv",
               "title": "Отражено бросков",
               "val": 523.0,
-              "max": 698.0,
+              "max": 724.0,
               "leading": false
             },
             {
@@ -1205,72 +1205,27 @@
               "id": "sv_pct",
               "title": "Процент отраженных бросков",
               "val": 93.6,
-              "max": 94.7,
+              "max": 94.5,
               "leading": true
             },
             {
               "id": "gp",
               "title": "Игры",
               "val": 17.0,
-              "max": 27.0,
+              "max": 28.0,
               "leading": false
             },
             {
               "id": "sv",
               "title": "Отражено бросков",
               "val": 363.0,
-              "max": 698.0,
+              "max": 724.0,
               "leading": false
             },
             {
               "id": "w",
               "title": "Выигрыши",
               "val": 12.0,
-              "max": 17.0,
-              "leading": false
-            }
-          ]
-        },
-        {
-          "id": 22197,
-          "khl_id": 25400,
-          "name": "Исаев Даниил А.",
-          "image": "https://www.khl.ru/img/teamplayers_db/15551/25400.jpg",
-          "shirt_number": 92,
-          "role_key": "goaltender",
-          "team": {
-            "id": 26,
-            "khl_id": 1,
-            "name": "Локомотив",
-            "location": "Ярославль"
-          },
-          "pos": "5",
-          "stats": [
-            {
-              "id": "sv_pct",
-              "title": "Процент отраженных бросков",
-              "val": 93.1,
-              "max": 94.7,
-              "leading": true
-            },
-            {
-              "id": "gp",
-              "title": "Игры",
-              "val": 25.0,
-              "max": 27.0,
-              "leading": false
-            },
-            {
-              "id": "sv",
-              "title": "Отражено бросков",
-              "val": 524.0,
-              "max": 698.0,
-              "leading": false
-            },
-            {
-              "id": "w",
-              "title": "Выигрыши",
-              "val": 17.0,
               "max": 17.0,
               "leading": false
             }
@@ -1289,27 +1244,27 @@
             "name": "Барыс",
             "location": "Астана"
           },
-          "pos": "6",
+          "pos": "5",
           "stats": [
             {
               "id": "sv_pct",
               "title": "Процент отраженных бросков",
               "val": 93.0,
-              "max": 94.7,
+              "max": 94.5,
               "leading": true
             },
             {
               "id": "gp",
               "title": "Игры",
               "val": 12.0,
-              "max": 27.0,
+              "max": 28.0,
               "leading": false
             },
             {
               "id": "sv",
               "title": "Отражено бросков",
               "val": 343.0,
-              "max": 698.0,
+              "max": 724.0,
               "leading": false
             },
             {
@@ -1334,27 +1289,27 @@
             "name": "Автомобилист",
             "location": "Екатеринбург"
           },
-          "pos": "7",
+          "pos": "6",
           "stats": [
             {
               "id": "sv_pct",
               "title": "Процент отраженных бросков",
               "val": 92.9,
-              "max": 94.7,
+              "max": 94.5,
               "leading": true
             },
             {
               "id": "gp",
               "title": "Игры",
               "val": 23.0,
-              "max": 27.0,
+              "max": 28.0,
               "leading": false
             },
             {
               "id": "sv",
               "title": "Отражено бросков",
               "val": 598.0,
-              "max": 698.0,
+              "max": 724.0,
               "leading": false
             },
             {
@@ -1379,27 +1334,27 @@
             "name": "Нефтехимик",
             "location": "Нижнекамск"
           },
-          "pos": "8",
+          "pos": "7",
           "stats": [
             {
               "id": "sv_pct",
               "title": "Процент отраженных бросков",
               "val": 92.8,
-              "max": 94.7,
+              "max": 94.5,
               "leading": true
             },
             {
               "id": "gp",
               "title": "Игры",
-              "val": 16.0,
-              "max": 27.0,
+              "val": 17.0,
+              "max": 28.0,
               "leading": false
             },
             {
               "id": "sv",
               "title": "Отражено бросков",
               "val": 463.0,
-              "max": 698.0,
+              "max": 724.0,
               "leading": false
             },
             {
@@ -1412,17 +1367,62 @@
           ]
         },
         {
-          "id": 49380,
-          "khl_id": 24761,
-          "name": "Хёукеланд Хенрик",
-          "image": "https://www.khl.ru/img/teamplayers_db/15560/24761.jpg",
-          "shirt_number": 40,
+          "id": 5179,
+          "khl_id": 19184,
+          "name": "Загидулин Артём",
+          "image": "https://www.khl.ru/img/teamplayers_db/15558/19184.jpg",
+          "shirt_number": 50,
           "role_key": "goaltender",
           "team": {
-            "id": 28,
-            "khl_id": 25,
-            "name": "Трактор",
-            "location": "Челябинск"
+            "id": 18,
+            "khl_id": 7,
+            "name": "Спартак",
+            "location": "Москва"
+          },
+          "pos": "8",
+          "stats": [
+            {
+              "id": "sv_pct",
+              "title": "Процент отраженных бросков",
+              "val": 92.7,
+              "max": 94.5,
+              "leading": true
+            },
+            {
+              "id": "gp",
+              "title": "Игры",
+              "val": 18.0,
+              "max": 28.0,
+              "leading": false
+            },
+            {
+              "id": "sv",
+              "title": "Отражено бросков",
+              "val": 367.0,
+              "max": 724.0,
+              "leading": false
+            },
+            {
+              "id": "w",
+              "title": "Выигрыши",
+              "val": 8.0,
+              "max": 17.0,
+              "leading": false
+            }
+          ]
+        },
+        {
+          "id": 4953,
+          "khl_id": 22139,
+          "name": "Самойлов Александр",
+          "image": "https://www.khl.ru/img/teamplayers_db/15555/22139.jpg",
+          "shirt_number": 29,
+          "role_key": "goaltender",
+          "team": {
+            "id": 42,
+            "khl_id": 56,
+            "name": "Северсталь",
+            "location": "Череповец"
           },
           "pos": "9",
           "stats": [
@@ -1430,72 +1430,72 @@
               "id": "sv_pct",
               "title": "Процент отраженных бросков",
               "val": 92.6,
-              "max": 94.7,
+              "max": 94.5,
               "leading": true
             },
             {
               "id": "gp",
               "title": "Игры",
-              "val": 23.0,
-              "max": 27.0,
+              "val": 26.0,
+              "max": 28.0,
               "leading": false
             },
             {
               "id": "sv",
               "title": "Отражено бросков",
-              "val": 625.0,
-              "max": 698.0,
+              "val": 647.0,
+              "max": 724.0,
               "leading": false
             },
             {
               "id": "w",
               "title": "Выигрыши",
-              "val": 9.0,
+              "val": 13.0,
               "max": 17.0,
               "leading": false
             }
           ]
         },
         {
-          "id": 5077,
-          "khl_id": 17854,
-          "name": "Серебряков Никита",
-          "image": "https://www.khl.ru/img/teamplayers_db/15542/17854.jpg",
-          "shirt_number": 54,
+          "id": 22197,
+          "khl_id": 25400,
+          "name": "Исаев Даниил А.",
+          "image": "https://www.khl.ru/img/teamplayers_db/15551/25400.jpg",
+          "shirt_number": 92,
           "role_key": "goaltender",
           "team": {
-            "id": 10,
-            "khl_id": 34,
-            "name": "Авангард",
-            "location": "Омск"
+            "id": 26,
+            "khl_id": 1,
+            "name": "Локомотив",
+            "location": "Ярославль"
           },
           "pos": "10",
           "stats": [
             {
               "id": "sv_pct",
               "title": "Процент отраженных бросков",
-              "val": 92.5,
-              "max": 94.7,
+              "val": 92.6,
+              "max": 94.5,
               "leading": true
             },
             {
               "id": "gp",
               "title": "Игры",
-              "val": 21.0,
-              "max": 27.0,
+              "val": 26.0,
+              "max": 28.0,
               "leading": false
             },
             {
               "id": "sv",
               "title": "Отражено бросков",
-              "val": 541.0,
-              "max": 698.0,
+              "val": 537.0,
+              "max": 724.0,
               "leading": false
             },
             {
               "id": "w",
               "title": "Выигрыши",
-              "val": 12.0,
+              "val": 17.0,
               "max": 17.0,
               "leading": false
             }
@@ -1532,7 +1532,7 @@
               "id": "gp",
               "title": "Игры",
               "val": 33.0,
-              "max": 34.0,
+              "max": 35.0,
               "leading": false
             },
             {
@@ -1546,7 +1546,7 @@
               "id": "pim",
               "title": "Время штрафа",
               "val": 28.0,
-              "max": 61.0,
+              "max": 63.0,
               "leading": false
             }
           ]
@@ -1577,7 +1577,7 @@
               "id": "gp",
               "title": "Игры",
               "val": 34.0,
-              "max": 34.0,
+              "max": 35.0,
               "leading": false
             },
             {
@@ -1591,7 +1591,7 @@
               "id": "pim",
               "title": "Время штрафа",
               "val": 30.0,
-              "max": 61.0,
+              "max": 63.0,
               "leading": false
             }
           ]
@@ -1621,8 +1621,8 @@
             {
               "id": "gp",
               "title": "Игры",
-              "val": 32.0,
-              "max": 34.0,
+              "val": 33.0,
+              "max": 35.0,
               "leading": false
             },
             {
@@ -1636,7 +1636,7 @@
               "id": "pim",
               "title": "Время штрафа",
               "val": 4.0,
-              "max": 61.0,
+              "max": 63.0,
               "leading": false
             }
           ]
@@ -1667,7 +1667,7 @@
               "id": "gp",
               "title": "Игры",
               "val": 30.0,
-              "max": 34.0,
+              "max": 35.0,
               "leading": false
             },
             {
@@ -1681,7 +1681,7 @@
               "id": "pim",
               "title": "Время штрафа",
               "val": 18.0,
-              "max": 61.0,
+              "max": 63.0,
               "leading": false
             }
           ]
@@ -1712,7 +1712,7 @@
               "id": "gp",
               "title": "Игры",
               "val": 31.0,
-              "max": 34.0,
+              "max": 35.0,
               "leading": false
             },
             {
@@ -1726,7 +1726,7 @@
               "id": "pim",
               "title": "Время штрафа",
               "val": 20.0,
-              "max": 61.0,
+              "max": 63.0,
               "leading": false
             }
           ]
@@ -1757,7 +1757,7 @@
               "id": "gp",
               "title": "Игры",
               "val": 33.0,
-              "max": 34.0,
+              "max": 35.0,
               "leading": false
             },
             {
@@ -1771,52 +1771,7 @@
               "id": "pim",
               "title": "Время штрафа",
               "val": 18.0,
-              "max": 61.0,
-              "leading": false
-            }
-          ]
-        },
-        {
-          "id": 31089,
-          "khl_id": 31892,
-          "name": "Венгрыжановский Денис",
-          "image": "https://www.khl.ru/img/teamplayers_db/15561/31892.jpg",
-          "shirt_number": 10,
-          "role_key": "forward",
-          "team": {
-            "id": 113,
-            "khl_id": 451,
-            "name": "ХК Сочи",
-            "location": "Сочи"
-          },
-          "pos": "7",
-          "stats": [
-            {
-              "id": "g",
-              "title": "Голы",
-              "val": 14.0,
-              "max": 20.0,
-              "leading": true
-            },
-            {
-              "id": "gp",
-              "title": "Игры",
-              "val": 33.0,
-              "max": 34.0,
-              "leading": false
-            },
-            {
-              "id": "pm",
-              "title": "+/-",
-              "val": -24.0,
-              "max": 22.0,
-              "leading": false
-            },
-            {
-              "id": "pim",
-              "title": "Время штрафа",
-              "val": 14.0,
-              "max": 61.0,
+              "max": 63.0,
               "leading": false
             }
           ]
@@ -1834,20 +1789,20 @@
             "name": "Торпедо",
             "location": "Нижний Новгород"
           },
-          "pos": "8",
+          "pos": "7",
           "stats": [
             {
               "id": "g",
               "title": "Голы",
-              "val": 13.0,
+              "val": 14.0,
               "max": 20.0,
               "leading": true
             },
             {
               "id": "gp",
               "title": "Игры",
-              "val": 32.0,
-              "max": 34.0,
+              "val": 33.0,
+              "max": 35.0,
               "leading": false
             },
             {
@@ -1861,7 +1816,97 @@
               "id": "pim",
               "title": "Время штрафа",
               "val": 4.0,
-              "max": 61.0,
+              "max": 63.0,
+              "leading": false
+            }
+          ]
+        },
+        {
+          "id": 31089,
+          "khl_id": 31892,
+          "name": "Венгрыжановский Денис",
+          "image": "https://www.khl.ru/img/teamplayers_db/15561/31892.jpg",
+          "shirt_number": 10,
+          "role_key": "forward",
+          "team": {
+            "id": 113,
+            "khl_id": 451,
+            "name": "ХК Сочи",
+            "location": "Сочи"
+          },
+          "pos": "8",
+          "stats": [
+            {
+              "id": "g",
+              "title": "Голы",
+              "val": 14.0,
+              "max": 20.0,
+              "leading": true
+            },
+            {
+              "id": "gp",
+              "title": "Игры",
+              "val": 34.0,
+              "max": 35.0,
+              "leading": false
+            },
+            {
+              "id": "pm",
+              "title": "+/-",
+              "val": -24.0,
+              "max": 22.0,
+              "leading": false
+            },
+            {
+              "id": "pim",
+              "title": "Время штрафа",
+              "val": 14.0,
+              "max": 63.0,
+              "leading": false
+            }
+          ]
+        },
+        {
+          "id": 36003,
+          "khl_id": 22166,
+          "name": "Ян Денис",
+          "image": "https://www.khl.ru/img/teamplayers_db/15555/22166.jpg",
+          "shirt_number": 11,
+          "role_key": "forward",
+          "team": {
+            "id": 42,
+            "khl_id": 56,
+            "name": "Северсталь",
+            "location": "Череповец"
+          },
+          "pos": "9",
+          "stats": [
+            {
+              "id": "g",
+              "title": "Голы",
+              "val": 13.0,
+              "max": 20.0,
+              "leading": true
+            },
+            {
+              "id": "gp",
+              "title": "Игры",
+              "val": 34.0,
+              "max": 35.0,
+              "leading": false
+            },
+            {
+              "id": "pm",
+              "title": "+/-",
+              "val": -1.0,
+              "max": 22.0,
+              "leading": false
+            },
+            {
+              "id": "pim",
+              "title": "Время штрафа",
+              "val": 12.0,
+              "max": 63.0,
               "leading": false
             }
           ]
@@ -1879,7 +1924,7 @@
             "name": "Драконы",
             "location": "Шанхай"
           },
-          "pos": "9",
+          "pos": "10",
           "stats": [
             {
               "id": "g",
@@ -1892,7 +1937,7 @@
               "id": "gp",
               "title": "Игры",
               "val": 30.0,
-              "max": 34.0,
+              "max": 35.0,
               "leading": false
             },
             {
@@ -1906,52 +1951,7 @@
               "id": "pim",
               "title": "Время штрафа",
               "val": 2.0,
-              "max": 61.0,
-              "leading": false
-            }
-          ]
-        },
-        {
-          "id": 5787,
-          "khl_id": 19514,
-          "name": "Вовченко Даниил",
-          "image": "https://www.khl.ru/img/teamplayers_db/15552/19514.jpg",
-          "shirt_number": 29,
-          "role_key": "forward",
-          "team": {
-            "id": 30,
-            "khl_id": 37,
-            "name": "Металлург Мг",
-            "location": "Магнитогорск"
-          },
-          "pos": "10",
-          "stats": [
-            {
-              "id": "g",
-              "title": "Голы",
-              "val": 12.0,
-              "max": 20.0,
-              "leading": true
-            },
-            {
-              "id": "gp",
-              "title": "Игры",
-              "val": 31.0,
-              "max": 34.0,
-              "leading": false
-            },
-            {
-              "id": "pm",
-              "title": "+/-",
-              "val": 11.0,
-              "max": 22.0,
-              "leading": false
-            },
-            {
-              "id": "pim",
-              "title": "Время штрафа",
-              "val": 10.0,
-              "max": 61.0,
+              "max": 63.0,
               "leading": false
             }
           ]
@@ -1994,7 +1994,7 @@
               "id": "pm",
               "title": "+/-",
               "val": 16.0,
-              "max": 19.0,
+              "max": 20.0,
               "leading": false
             },
             {
@@ -2031,7 +2031,7 @@
             {
               "id": "gp",
               "title": "Игры",
-              "val": 32.0,
+              "val": 33.0,
               "max": 34.0,
               "leading": false
             },
@@ -2039,7 +2039,7 @@
               "id": "pm",
               "title": "+/-",
               "val": 2.0,
-              "max": 19.0,
+              "max": 20.0,
               "leading": false
             },
             {
@@ -2084,7 +2084,7 @@
               "id": "pm",
               "title": "+/-",
               "val": -11.0,
-              "max": 19.0,
+              "max": 20.0,
               "leading": false
             },
             {
@@ -2129,7 +2129,7 @@
               "id": "pm",
               "title": "+/-",
               "val": -6.0,
-              "max": 19.0,
+              "max": 20.0,
               "leading": false
             },
             {
@@ -2174,7 +2174,7 @@
               "id": "pm",
               "title": "+/-",
               "val": 9.0,
-              "max": 19.0,
+              "max": 20.0,
               "leading": false
             },
             {
@@ -2211,7 +2211,7 @@
             {
               "id": "gp",
               "title": "Игры",
-              "val": 33.0,
+              "val": 34.0,
               "max": 34.0,
               "leading": false
             },
@@ -2219,7 +2219,7 @@
               "id": "pm",
               "title": "+/-",
               "val": 6.0,
-              "max": 19.0,
+              "max": 20.0,
               "leading": false
             },
             {
@@ -2256,15 +2256,15 @@
             {
               "id": "gp",
               "title": "Игры",
-              "val": 33.0,
+              "val": 34.0,
               "max": 34.0,
               "leading": false
             },
             {
               "id": "pm",
               "title": "+/-",
-              "val": -1.0,
-              "max": 19.0,
+              "val": 1.0,
+              "max": 20.0,
               "leading": false
             },
             {
@@ -2301,21 +2301,21 @@
             {
               "id": "gp",
               "title": "Игры",
-              "val": 33.0,
+              "val": 34.0,
               "max": 34.0,
               "leading": false
             },
             {
               "id": "pm",
               "title": "+/-",
-              "val": -6.0,
-              "max": 19.0,
+              "val": -7.0,
+              "max": 20.0,
               "leading": false
             },
             {
               "id": "pim",
               "title": "Время штрафа",
-              "val": 15.0,
+              "val": 17.0,
               "max": 49.0,
               "leading": false
             }
@@ -2354,7 +2354,7 @@
               "id": "pm",
               "title": "+/-",
               "val": 2.0,
-              "max": 19.0,
+              "max": 20.0,
               "leading": false
             },
             {
@@ -2399,7 +2399,7 @@
               "id": "pm",
               "title": "+/-",
               "val": 2.0,
-              "max": 19.0,
+              "max": 20.0,
               "leading": false
             },
             {
@@ -2434,17 +2434,17 @@
             {
               "id": "gaa",
               "title": "Коэффициент надежности",
-              "val": 1.47,
-              "max": 3.42,
+              "val": 1.5,
+              "max": 3.39,
               "leading": true,
-              "min": 1.47,
+              "min": 1.5,
               "show_label": true
             },
             {
               "id": "gp",
               "title": "Игры",
-              "val": 12.0,
-              "max": 27.0,
+              "val": 13.0,
+              "max": 28.0,
               "leading": false
             },
             {
@@ -2457,8 +2457,8 @@
             {
               "id": "sv",
               "title": "Отражено бросков",
-              "val": 302.0,
-              "max": 698.0,
+              "val": 325.0,
+              "max": 724.0,
               "leading": false
             }
           ]
@@ -2482,16 +2482,16 @@
               "id": "gaa",
               "title": "Коэффициент надежности",
               "val": 1.58,
-              "max": 3.42,
+              "max": 3.39,
               "leading": true,
-              "min": 1.47,
+              "min": 1.5,
               "show_label": true
             },
             {
               "id": "gp",
               "title": "Игры",
               "val": 17.0,
-              "max": 27.0,
+              "max": 28.0,
               "leading": false
             },
             {
@@ -2505,7 +2505,7 @@
               "id": "sv",
               "title": "Отражено бросков",
               "val": 363.0,
-              "max": 698.0,
+              "max": 724.0,
               "leading": false
             }
           ]
@@ -2528,17 +2528,17 @@
             {
               "id": "gaa",
               "title": "Коэффициент надежности",
-              "val": 1.6,
-              "max": 3.42,
+              "val": 1.7,
+              "max": 3.39,
               "leading": true,
-              "min": 1.47,
+              "min": 1.5,
               "show_label": true
             },
             {
               "id": "gp",
               "title": "Игры",
-              "val": 25.0,
-              "max": 27.0,
+              "val": 26.0,
+              "max": 28.0,
               "leading": false
             },
             {
@@ -2551,8 +2551,8 @@
             {
               "id": "sv",
               "title": "Отражено бросков",
-              "val": 524.0,
-              "max": 698.0,
+              "val": 537.0,
+              "max": 724.0,
               "leading": false
             }
           ]
@@ -2575,17 +2575,17 @@
             {
               "id": "gaa",
               "title": "Коэффициент надежности",
-              "val": 1.83,
-              "max": 3.42,
+              "val": 1.77,
+              "max": 3.39,
               "leading": true,
-              "min": 1.47,
+              "min": 1.5,
               "show_label": true
             },
             {
               "id": "gp",
               "title": "Игры",
-              "val": 17.0,
-              "max": 27.0,
+              "val": 18.0,
+              "max": 28.0,
               "leading": false
             },
             {
@@ -2598,8 +2598,8 @@
             {
               "id": "sv",
               "title": "Отражено бросков",
-              "val": 343.0,
-              "max": 698.0,
+              "val": 363.0,
+              "max": 724.0,
               "leading": false
             }
           ]
@@ -2622,31 +2622,31 @@
             {
               "id": "gaa",
               "title": "Коэффициент надежности",
-              "val": 1.89,
-              "max": 3.42,
+              "val": 1.83,
+              "max": 3.39,
               "leading": true,
-              "min": 1.47,
+              "min": 1.5,
               "show_label": true
             },
             {
               "id": "gp",
               "title": "Игры",
-              "val": 17.0,
-              "max": 27.0,
+              "val": 18.0,
+              "max": 28.0,
               "leading": false
             },
             {
               "id": "w",
               "title": "Выигрыши",
-              "val": 7.0,
+              "val": 8.0,
               "max": 17.0,
               "leading": false
             },
             {
               "id": "sv",
               "title": "Отражено бросков",
-              "val": 331.0,
-              "max": 698.0,
+              "val": 367.0,
+              "max": 724.0,
               "leading": false
             }
           ]
@@ -2670,16 +2670,16 @@
               "id": "gaa",
               "title": "Коэффициент надежности",
               "val": 1.96,
-              "max": 3.42,
+              "max": 3.39,
               "leading": true,
-              "min": 1.47,
+              "min": 1.5,
               "show_label": true
             },
             {
               "id": "gp",
               "title": "Игры",
               "val": 19.0,
-              "max": 27.0,
+              "max": 28.0,
               "leading": false
             },
             {
@@ -2693,7 +2693,7 @@
               "id": "sv",
               "title": "Отражено бросков",
               "val": 538.0,
-              "max": 698.0,
+              "max": 724.0,
               "leading": false
             }
           ]
@@ -2716,17 +2716,64 @@
             {
               "id": "gaa",
               "title": "Коэффициент надежности",
-              "val": 2.03,
-              "max": 3.42,
+              "val": 1.99,
+              "max": 3.39,
               "leading": true,
-              "min": 1.47,
+              "min": 1.5,
+              "show_label": true
+            },
+            {
+              "id": "gp",
+              "title": "Игры",
+              "val": 24.0,
+              "max": 28.0,
+              "leading": false
+            },
+            {
+              "id": "w",
+              "title": "Выигрыши",
+              "val": 12.0,
+              "max": 17.0,
+              "leading": false
+            },
+            {
+              "id": "sv",
+              "title": "Отражено бросков",
+              "val": 518.0,
+              "max": 724.0,
+              "leading": false
+            }
+          ]
+        },
+        {
+          "id": 4021,
+          "khl_id": 20532,
+          "name": "Подъяпольский Владислав",
+          "image": "https://www.khl.ru/img/teamplayers_db/15549/20532.jpg",
+          "shirt_number": 59,
+          "role_key": "goaltender",
+          "team": {
+            "id": 8,
+            "khl_id": 719,
+            "name": "Динамо М",
+            "location": "Москва"
+          },
+          "pos": "8",
+          "stats": [
+            {
+              "id": "gaa",
+              "title": "Коэффициент надежности",
+              "val": 2.03,
+              "max": 3.39,
+              "leading": true,
+              "min": 1.5,
               "show_label": true
             },
             {
               "id": "gp",
               "title": "Игры",
               "val": 23.0,
-              "max": 27.0,
+              "max": 28.0,
               "leading": false
             },
             {
@@ -2739,8 +2786,8 @@
             {
               "id": "sv",
               "title": "Отражено бросков",
-              "val": 499.0,
-              "max": 698.0,
+              "val": 575.0,
+              "max": 724.0,
               "leading": false
             }
           ]
@@ -2753,22 +2800,22 @@
           "shirt_number": 33,
           "role_key": "goaltender",
           "team": null,
-          "pos": "8",
+          "pos": "9",
           "stats": [
             {
               "id": "gaa",
               "title": "Коэффициент надежности",
               "val": 2.04,
-              "max": 3.42,
+              "max": 3.39,
               "leading": true,
-              "min": 1.47,
+              "min": 1.5,
               "show_label": true
             },
             {
               "id": "gp",
               "title": "Игры",
               "val": 19.0,
-              "max": 27.0,
+              "max": 28.0,
               "leading": false
             },
             {
@@ -2782,7 +2829,7 @@
               "id": "sv",
               "title": "Отражено бросков",
               "val": 523.0,
-              "max": 698.0,
+              "max": 724.0,
               "leading": false
             }
           ]
@@ -2800,22 +2847,22 @@
             "name": "Автомобилист",
             "location": "Екатеринбург"
           },
-          "pos": "9",
+          "pos": "10",
           "stats": [
             {
               "id": "gaa",
               "title": "Коэффициент надежности",
               "val": 2.07,
-              "max": 3.42,
+              "max": 3.39,
               "leading": true,
-              "min": 1.47,
+              "min": 1.5,
               "show_label": true
             },
             {
               "id": "gp",
               "title": "Игры",
               "val": 23.0,
-              "max": 27.0,
+              "max": 28.0,
               "leading": false
             },
             {
@@ -2829,54 +2876,7 @@
               "id": "sv",
               "title": "Отражено бросков",
               "val": 598.0,
-              "max": 698.0,
-              "leading": false
-            }
-          ]
-        },
-        {
-          "id": 5077,
-          "khl_id": 17854,
-          "name": "Серебряков Никита",
-          "image": "https://www.khl.ru/img/teamplayers_db/15542/17854.jpg",
-          "shirt_number": 54,
-          "role_key": "goaltender",
-          "team": {
-            "id": 10,
-            "khl_id": 34,
-            "name": "Авангард",
-            "location": "Омск"
-          },
-          "pos": "10",
-          "stats": [
-            {
-              "id": "gaa",
-              "title": "Коэффициент надежности",
-              "val": 2.09,
-              "max": 3.42,
-              "leading": true,
-              "min": 1.47,
-              "show_label": true
-            },
-            {
-              "id": "gp",
-              "title": "Игры",
-              "val": 21.0,
-              "max": 27.0,
-              "leading": false
-            },
-            {
-              "id": "w",
-              "title": "Выигрыши",
-              "val": 12.0,
-              "max": 17.0,
-              "leading": false
-            },
-            {
-              "id": "sv",
-              "title": "Отражено бросков",
-              "val": 541.0,
-              "max": 698.0,
+              "max": 724.0,
               "leading": false
             }
           ]
@@ -2911,8 +2911,8 @@
             {
               "id": "gp",
               "title": "Игры",
-              "val": 32.0,
-              "max": 34.0,
+              "val": 33.0,
+              "max": 35.0,
               "leading": false
             },
             {
@@ -2926,7 +2926,7 @@
               "id": "pim",
               "title": "Время штрафа",
               "val": 4.0,
-              "max": 61.0,
+              "max": 63.0,
               "leading": false
             }
           ]
@@ -2957,7 +2957,7 @@
               "id": "gp",
               "title": "Игры",
               "val": 25.0,
-              "max": 34.0,
+              "max": 35.0,
               "leading": false
             },
             {
@@ -2971,7 +2971,7 @@
               "id": "pim",
               "title": "Время штрафа",
               "val": 8.0,
-              "max": 61.0,
+              "max": 63.0,
               "leading": false
             }
           ]
@@ -3001,8 +3001,8 @@
             {
               "id": "gp",
               "title": "Игры",
-              "val": 23.0,
-              "max": 34.0,
+              "val": 24.0,
+              "max": 35.0,
               "leading": false
             },
             {
@@ -3016,7 +3016,7 @@
               "id": "pim",
               "title": "Время штрафа",
               "val": 6.0,
-              "max": 61.0,
+              "max": 63.0,
               "leading": false
             }
           ]
@@ -3047,7 +3047,7 @@
               "id": "gp",
               "title": "Игры",
               "val": 31.0,
-              "max": 34.0,
+              "max": 35.0,
               "leading": false
             },
             {
@@ -3061,7 +3061,7 @@
               "id": "pim",
               "title": "Время штрафа",
               "val": 14.0,
-              "max": 61.0,
+              "max": 63.0,
               "leading": false
             }
           ]
@@ -3092,7 +3092,7 @@
               "id": "gp",
               "title": "Игры",
               "val": 33.0,
-              "max": 34.0,
+              "max": 35.0,
               "leading": false
             },
             {
@@ -3106,7 +3106,7 @@
               "id": "pim",
               "title": "Время штрафа",
               "val": 26.0,
-              "max": 61.0,
+              "max": 63.0,
               "leading": false
             }
           ]
@@ -3137,7 +3137,7 @@
               "id": "gp",
               "title": "Игры",
               "val": 28.0,
-              "max": 34.0,
+              "max": 35.0,
               "leading": false
             },
             {
@@ -3151,7 +3151,7 @@
               "id": "pim",
               "title": "Время штрафа",
               "val": 16.0,
-              "max": 61.0,
+              "max": 63.0,
               "leading": false
             }
           ]
@@ -3181,8 +3181,8 @@
             {
               "id": "gp",
               "title": "Игры",
-              "val": 28.0,
-              "max": 34.0,
+              "val": 29.0,
+              "max": 35.0,
               "leading": false
             },
             {
@@ -3196,7 +3196,7 @@
               "id": "pim",
               "title": "Время штрафа",
               "val": 2.0,
-              "max": 61.0,
+              "max": 63.0,
               "leading": false
             }
           ]
@@ -3227,7 +3227,7 @@
               "id": "gp",
               "title": "Игры",
               "val": 30.0,
-              "max": 34.0,
+              "max": 35.0,
               "leading": false
             },
             {
@@ -3241,7 +3241,7 @@
               "id": "pim",
               "title": "Время штрафа",
               "val": 4.0,
-              "max": 61.0,
+              "max": 63.0,
               "leading": false
             }
           ]
@@ -3271,8 +3271,8 @@
             {
               "id": "gp",
               "title": "Игры",
-              "val": 32.0,
-              "max": 34.0,
+              "val": 33.0,
+              "max": 35.0,
               "leading": false
             },
             {
@@ -3286,7 +3286,7 @@
               "id": "pim",
               "title": "Время штрафа",
               "val": 6.0,
-              "max": 61.0,
+              "max": 63.0,
               "leading": false
             }
           ]
@@ -3316,8 +3316,8 @@
             {
               "id": "gp",
               "title": "Игры",
-              "val": 32.0,
-              "max": 34.0,
+              "val": 33.0,
+              "max": 35.0,
               "leading": false
             },
             {
@@ -3331,7 +3331,7 @@
               "id": "pim",
               "title": "Время штрафа",
               "val": 4.0,
-              "max": 61.0,
+              "max": 63.0,
               "leading": false
             }
           ]
@@ -3374,7 +3374,7 @@
               "id": "pm",
               "title": "+/-",
               "val": 0.0,
-              "max": 19.0,
+              "max": 20.0,
               "leading": false
             },
             {
@@ -3411,7 +3411,7 @@
             {
               "id": "gp",
               "title": "Игры",
-              "val": 28.0,
+              "val": 29.0,
               "max": 34.0,
               "leading": false
             },
@@ -3419,7 +3419,7 @@
               "id": "pm",
               "title": "+/-",
               "val": 18.0,
-              "max": 19.0,
+              "max": 20.0,
               "leading": false
             },
             {
@@ -3464,7 +3464,7 @@
               "id": "pm",
               "title": "+/-",
               "val": 7.0,
-              "max": 19.0,
+              "max": 20.0,
               "leading": false
             },
             {
@@ -3501,7 +3501,7 @@
             {
               "id": "gp",
               "title": "Игры",
-              "val": 32.0,
+              "val": 33.0,
               "max": 34.0,
               "leading": false
             },
@@ -3509,7 +3509,7 @@
               "id": "pm",
               "title": "+/-",
               "val": 2.0,
-              "max": 19.0,
+              "max": 20.0,
               "leading": false
             },
             {
@@ -3554,7 +3554,7 @@
               "id": "pm",
               "title": "+/-",
               "val": -11.0,
-              "max": 19.0,
+              "max": 20.0,
               "leading": false
             },
             {
@@ -3599,7 +3599,7 @@
               "id": "pm",
               "title": "+/-",
               "val": 1.0,
-              "max": 19.0,
+              "max": 20.0,
               "leading": false
             },
             {
@@ -3644,7 +3644,7 @@
               "id": "pm",
               "title": "+/-",
               "val": 16.0,
-              "max": 19.0,
+              "max": 20.0,
               "leading": false
             },
             {
@@ -3681,7 +3681,7 @@
             {
               "id": "gp",
               "title": "Игры",
-              "val": 32.0,
+              "val": 33.0,
               "max": 34.0,
               "leading": false
             },
@@ -3689,7 +3689,7 @@
               "id": "pm",
               "title": "+/-",
               "val": 11.0,
-              "max": 19.0,
+              "max": 20.0,
               "leading": false
             },
             {
@@ -3726,15 +3726,15 @@
             {
               "id": "gp",
               "title": "Игры",
-              "val": 32.0,
+              "val": 33.0,
               "max": 34.0,
               "leading": false
             },
             {
               "id": "pm",
               "title": "+/-",
-              "val": -7.0,
-              "max": 19.0,
+              "val": -8.0,
+              "max": 20.0,
               "leading": false
             },
             {
@@ -3771,21 +3771,21 @@
             {
               "id": "gp",
               "title": "Игры",
-              "val": 33.0,
+              "val": 34.0,
               "max": 34.0,
               "leading": false
             },
             {
               "id": "pm",
               "title": "+/-",
-              "val": -6.0,
-              "max": 19.0,
+              "val": -7.0,
+              "max": 20.0,
               "leading": false
             },
             {
               "id": "pim",
               "title": "Время штрафа",
-              "val": 15.0,
+              "val": 17.0,
               "max": 49.0,
               "leading": false
             }
@@ -3821,8 +3821,8 @@
             {
               "id": "gp",
               "title": "Игры",
-              "val": 12.0,
-              "max": 27.0,
+              "val": 13.0,
+              "max": 28.0,
               "leading": false
             },
             {
@@ -3859,8 +3859,8 @@
             {
               "id": "gp",
               "title": "Игры",
-              "val": 27.0,
-              "max": 27.0,
+              "val": 28.0,
+              "max": 28.0,
               "leading": false
             },
             {
@@ -3898,7 +3898,7 @@
               "id": "gp",
               "title": "Игры",
               "val": 8.0,
-              "max": 27.0,
+              "max": 28.0,
               "leading": false
             },
             {
@@ -3936,7 +3936,7 @@
               "id": "gp",
               "title": "Игры",
               "val": 10.0,
-              "max": 27.0,
+              "max": 28.0,
               "leading": false
             },
             {
@@ -3974,7 +3974,7 @@
               "id": "gp",
               "title": "Игры",
               "val": 17.0,
-              "max": 27.0,
+              "max": 28.0,
               "leading": false
             },
             {
@@ -4011,8 +4011,8 @@
             {
               "id": "gp",
               "title": "Игры",
-              "val": 17.0,
-              "max": 27.0,
+              "val": 18.0,
+              "max": 28.0,
               "leading": false
             },
             {
@@ -4050,51 +4050,13 @@
               "id": "gp",
               "title": "Игры",
               "val": 19.0,
-              "max": 27.0,
+              "max": 28.0,
               "leading": false
             },
             {
               "id": "w",
               "title": "Выигрыши",
               "val": 7.0,
-              "max": 17.0,
-              "leading": false
-            }
-          ]
-        },
-        {
-          "id": 32829,
-          "khl_id": 28244,
-          "name": "Бояркин Никита",
-          "image": "https://www.khl.ru/img/teamplayers_db/15544/28244.jpg",
-          "shirt_number": 1,
-          "role_key": "goaltender",
-          "team": {
-            "id": 61,
-            "khl_id": 418,
-            "name": "Адмирал",
-            "location": "Владивосток"
-          },
-          "pos": "8",
-          "stats": [
-            {
-              "id": "so",
-              "title": "Сухие игры",
-              "val": 3.0,
-              "max": 5.0,
-              "leading": true
-            },
-            {
-              "id": "gp",
-              "title": "Игры",
-              "val": 20.0,
-              "max": 27.0,
-              "leading": false
-            },
-            {
-              "id": "w",
-              "title": "Выигрыши",
-              "val": 9.0,
               "max": 17.0,
               "leading": false
             }
@@ -4113,6 +4075,44 @@
             "name": "Барыс",
             "location": "Астана"
           },
+          "pos": "8",
+          "stats": [
+            {
+              "id": "so",
+              "title": "Сухие игры",
+              "val": 3.0,
+              "max": 5.0,
+              "leading": true
+            },
+            {
+              "id": "gp",
+              "title": "Игры",
+              "val": 21.0,
+              "max": 28.0,
+              "leading": false
+            },
+            {
+              "id": "w",
+              "title": "Выигрыши",
+              "val": 10.0,
+              "max": 17.0,
+              "leading": false
+            }
+          ]
+        },
+        {
+          "id": 32829,
+          "khl_id": 28244,
+          "name": "Бояркин Никита",
+          "image": "https://www.khl.ru/img/teamplayers_db/15544/28244.jpg",
+          "shirt_number": 1,
+          "role_key": "goaltender",
+          "team": {
+            "id": 61,
+            "khl_id": 418,
+            "name": "Адмирал",
+            "location": "Владивосток"
+          },
           "pos": "9",
           "stats": [
             {
@@ -4126,13 +4126,13 @@
               "id": "gp",
               "title": "Игры",
               "val": 21.0,
-              "max": 27.0,
+              "max": 28.0,
               "leading": false
             },
             {
               "id": "w",
               "title": "Выигрыши",
-              "val": 10.0,
+              "val": 9.0,
               "max": 17.0,
               "leading": false
             }
@@ -4163,14 +4163,14 @@
             {
               "id": "gp",
               "title": "Игры",
-              "val": 23.0,
-              "max": 27.0,
+              "val": 24.0,
+              "max": 28.0,
               "leading": false
             },
             {
               "id": "w",
               "title": "Выигрыши",
-              "val": 11.0,
+              "val": 12.0,
               "max": 17.0,
               "leading": false
             }
@@ -4206,8 +4206,8 @@
             {
               "id": "gp",
               "title": "Игры",
-              "val": 32.0,
-              "max": 34.0,
+              "val": 33.0,
+              "max": 35.0,
               "leading": false
             },
             {
@@ -4221,52 +4221,7 @@
               "id": "pim",
               "title": "Время штрафа",
               "val": 6.0,
-              "max": 61.0,
-              "leading": false
-            }
-          ]
-        },
-        {
-          "id": 28309,
-          "khl_id": 26195,
-          "name": "Соркин Максим",
-          "image": "https://www.khl.ru/img/teamplayers_db/15562/26195.jpg",
-          "shirt_number": 27,
-          "role_key": "forward",
-          "team": {
-            "id": 16,
-            "khl_id": 2,
-            "name": "ЦСКА",
-            "location": "Москва"
-          },
-          "pos": "2",
-          "stats": [
-            {
-              "id": "pm",
-              "title": "+/-",
-              "val": 19.0,
-              "max": 22.0,
-              "leading": true
-            },
-            {
-              "id": "gp",
-              "title": "Игры",
-              "val": 32.0,
-              "max": 34.0,
-              "leading": false
-            },
-            {
-              "id": "pts",
-              "title": "Очки",
-              "val": 22.0,
-              "max": 32.0,
-              "leading": false
-            },
-            {
-              "id": "pim",
-              "title": "Время штрафа",
-              "val": 4.0,
-              "max": 61.0,
+              "max": 63.0,
               "leading": false
             }
           ]
@@ -4284,20 +4239,20 @@
             "name": "Торпедо",
             "location": "Нижний Новгород"
           },
-          "pos": "3",
+          "pos": "2",
           "stats": [
             {
               "id": "pm",
               "title": "+/-",
-              "val": 19.0,
+              "val": 20.0,
               "max": 22.0,
               "leading": true
             },
             {
               "id": "gp",
               "title": "Игры",
-              "val": 32.0,
-              "max": 34.0,
+              "val": 33.0,
+              "max": 35.0,
               "leading": false
             },
             {
@@ -4311,7 +4266,52 @@
               "id": "pim",
               "title": "Время штрафа",
               "val": 30.0,
-              "max": 61.0,
+              "max": 63.0,
+              "leading": false
+            }
+          ]
+        },
+        {
+          "id": 28309,
+          "khl_id": 26195,
+          "name": "Соркин Максим",
+          "image": "https://www.khl.ru/img/teamplayers_db/15562/26195.jpg",
+          "shirt_number": 27,
+          "role_key": "forward",
+          "team": {
+            "id": 16,
+            "khl_id": 2,
+            "name": "ЦСКА",
+            "location": "Москва"
+          },
+          "pos": "3",
+          "stats": [
+            {
+              "id": "pm",
+              "title": "+/-",
+              "val": 19.0,
+              "max": 22.0,
+              "leading": true
+            },
+            {
+              "id": "gp",
+              "title": "Игры",
+              "val": 33.0,
+              "max": 35.0,
+              "leading": false
+            },
+            {
+              "id": "pts",
+              "title": "Очки",
+              "val": 22.0,
+              "max": 32.0,
+              "leading": false
+            },
+            {
+              "id": "pim",
+              "title": "Время штрафа",
+              "val": 4.0,
+              "max": 63.0,
               "leading": false
             }
           ]
@@ -4341,8 +4341,8 @@
             {
               "id": "gp",
               "title": "Игры",
-              "val": 31.0,
-              "max": 34.0,
+              "val": 32.0,
+              "max": 35.0,
               "leading": false
             },
             {
@@ -4356,7 +4356,7 @@
               "id": "pim",
               "title": "Время штрафа",
               "val": 2.0,
-              "max": 61.0,
+              "max": 63.0,
               "leading": false
             }
           ]
@@ -4386,8 +4386,8 @@
             {
               "id": "gp",
               "title": "Игры",
-              "val": 28.0,
-              "max": 34.0,
+              "val": 29.0,
+              "max": 35.0,
               "leading": false
             },
             {
@@ -4401,7 +4401,7 @@
               "id": "pim",
               "title": "Время штрафа",
               "val": 2.0,
-              "max": 61.0,
+              "max": 63.0,
               "leading": false
             }
           ]
@@ -4432,7 +4432,7 @@
               "id": "gp",
               "title": "Игры",
               "val": 33.0,
-              "max": 34.0,
+              "max": 35.0,
               "leading": false
             },
             {
@@ -4446,7 +4446,7 @@
               "id": "pim",
               "title": "Время штрафа",
               "val": 18.0,
-              "max": 61.0,
+              "max": 63.0,
               "leading": false
             }
           ]
@@ -4477,7 +4477,7 @@
               "id": "gp",
               "title": "Игры",
               "val": 32.0,
-              "max": 34.0,
+              "max": 35.0,
               "leading": false
             },
             {
@@ -4491,7 +4491,7 @@
               "id": "pim",
               "title": "Время штрафа",
               "val": 2.0,
-              "max": 61.0,
+              "max": 63.0,
               "leading": false
             }
           ]
@@ -4522,7 +4522,7 @@
               "id": "gp",
               "title": "Игры",
               "val": 28.0,
-              "max": 34.0,
+              "max": 35.0,
               "leading": false
             },
             {
@@ -4536,7 +4536,7 @@
               "id": "pim",
               "title": "Время штрафа",
               "val": 16.0,
-              "max": 61.0,
+              "max": 63.0,
               "leading": false
             }
           ]
@@ -4567,7 +4567,7 @@
               "id": "gp",
               "title": "Игры",
               "val": 32.0,
-              "max": 34.0,
+              "max": 35.0,
               "leading": false
             },
             {
@@ -4581,23 +4581,23 @@
               "id": "pim",
               "title": "Время штрафа",
               "val": 18.0,
-              "max": 61.0,
+              "max": 63.0,
               "leading": false
             }
           ]
         },
         {
-          "id": 32245,
-          "khl_id": 34397,
-          "name": "Рольгизер Михаил",
-          "image": "https://www.khl.ru/img/teamplayers_db/15560/34397.jpg",
-          "shirt_number": 45,
-          "role_key": "forward",
+          "id": 8903,
+          "khl_id": 20955,
+          "name": "Елесин Александр",
+          "image": "https://www.khl.ru/img/teamplayers_db/15551/20955.jpg",
+          "shirt_number": 4,
+          "role_key": "defensemen",
           "team": {
-            "id": 28,
-            "khl_id": 25,
-            "name": "Трактор",
-            "location": "Челябинск"
+            "id": 26,
+            "khl_id": 1,
+            "name": "Локомотив",
+            "location": "Ярославль"
           },
           "pos": "10",
           "stats": [
@@ -4612,21 +4612,21 @@
               "id": "gp",
               "title": "Игры",
               "val": 33.0,
-              "max": 34.0,
+              "max": 35.0,
               "leading": false
             },
             {
               "id": "pts",
               "title": "Очки",
-              "val": 15.0,
+              "val": 7.0,
               "max": 32.0,
               "leading": false
             },
             {
               "id": "pim",
               "title": "Время штрафа",
-              "val": 4.0,
-              "max": 61.0,
+              "val": 6.0,
+              "max": 63.0,
               "leading": false
             }
           ]
@@ -4675,8 +4675,8 @@
             {
               "id": "gp",
               "title": "Игры",
-              "val": 33.0,
-              "max": 34.0,
+              "val": 34.0,
+              "max": 35.0,
               "leading": false
             }
           ]
@@ -4720,8 +4720,8 @@
             {
               "id": "gp",
               "title": "Игры",
-              "val": 20.0,
-              "max": 34.0,
+              "val": 21.0,
+              "max": 35.0,
               "leading": false
             }
           ]
@@ -4766,7 +4766,7 @@
               "id": "gp",
               "title": "Игры",
               "val": 24.0,
-              "max": 34.0,
+              "max": 35.0,
               "leading": false
             }
           ]
@@ -4811,7 +4811,7 @@
               "id": "gp",
               "title": "Игры",
               "val": 25.0,
-              "max": 34.0,
+              "max": 35.0,
               "leading": false
             }
           ]
@@ -4856,52 +4856,7 @@
               "id": "gp",
               "title": "Игры",
               "val": 26.0,
-              "max": 34.0,
-              "leading": false
-            }
-          ]
-        },
-        {
-          "id": 35963,
-          "khl_id": 41865,
-          "name": "Родуолд Джек",
-          "image": "https://www.khl.ru/img/teamplayers_db/15554/41865.jpg",
-          "shirt_number": 21,
-          "role_key": "forward",
-          "team": {
-            "id": 32,
-            "khl_id": 38,
-            "name": "Салават Юлаев",
-            "location": "Уфа"
-          },
-          "pos": "6",
-          "stats": [
-            {
-              "id": "gwg",
-              "title": "Победные шайбы",
-              "val": 3.0,
-              "max": 4.0,
-              "leading": true
-            },
-            {
-              "id": "pts",
-              "title": "Очки",
-              "val": 19.0,
-              "max": 32.0,
-              "leading": false
-            },
-            {
-              "id": "g",
-              "title": "Голы",
-              "val": 8.0,
-              "max": 20.0,
-              "leading": false
-            },
-            {
-              "id": "gp",
-              "title": "Игры",
-              "val": 28.0,
-              "max": 34.0,
+              "max": 35.0,
               "leading": false
             }
           ]
@@ -4919,7 +4874,7 @@
             "name": "Амур",
             "location": "Хабаровск"
           },
-          "pos": "7",
+          "pos": "6",
           "stats": [
             {
               "id": "gwg",
@@ -4946,25 +4901,25 @@
               "id": "gp",
               "title": "Игры",
               "val": 28.0,
-              "max": 34.0,
+              "max": 35.0,
               "leading": false
             }
           ]
         },
         {
-          "id": 39739,
-          "khl_id": 43033,
-          "name": "Энэс Сэм",
-          "image": "https://www.khl.ru/img/teamplayers_db/15548/43033.jpg",
-          "shirt_number": 7,
+          "id": 35963,
+          "khl_id": 41865,
+          "name": "Родуолд Джек",
+          "image": "https://www.khl.ru/img/teamplayers_db/15554/41865.jpg",
+          "shirt_number": 21,
           "role_key": "forward",
           "team": {
-            "id": 38,
-            "khl_id": 207,
-            "name": "Динамо Мн",
-            "location": "Минск"
+            "id": 32,
+            "khl_id": 38,
+            "name": "Салават Юлаев",
+            "location": "Уфа"
           },
-          "pos": "8",
+          "pos": "7",
           "stats": [
             {
               "id": "gwg",
@@ -4976,7 +4931,7 @@
             {
               "id": "pts",
               "title": "Очки",
-              "val": 22.0,
+              "val": 21.0,
               "max": 32.0,
               "leading": false
             },
@@ -4991,7 +4946,52 @@
               "id": "gp",
               "title": "Игры",
               "val": 29.0,
-              "max": 34.0,
+              "max": 35.0,
+              "leading": false
+            }
+          ]
+        },
+        {
+          "id": 27301,
+          "khl_id": 16657,
+          "name": "Яшкин Дмитрий",
+          "image": "https://www.khl.ru/img/teamplayers_db/15563/16657.jpg",
+          "shirt_number": 23,
+          "role_key": "forward",
+          "team": {
+            "id": 315,
+            "khl_id": 568,
+            "name": "Драконы",
+            "location": "Шанхай"
+          },
+          "pos": "8",
+          "stats": [
+            {
+              "id": "gwg",
+              "title": "Победные шайбы",
+              "val": 3.0,
+              "max": 4.0,
+              "leading": true
+            },
+            {
+              "id": "pts",
+              "title": "Очки",
+              "val": 21.0,
+              "max": 32.0,
+              "leading": false
+            },
+            {
+              "id": "g",
+              "title": "Голы",
+              "val": 14.0,
+              "max": 20.0,
+              "leading": false
+            },
+            {
+              "id": "gp",
+              "title": "Игры",
+              "val": 30.0,
+              "max": 35.0,
               "leading": false
             }
           ]
@@ -5021,40 +5021,40 @@
             {
               "id": "pts",
               "title": "Очки",
-              "val": 20.0,
+              "val": 21.0,
               "max": 32.0,
               "leading": false
             },
             {
               "id": "g",
               "title": "Голы",
-              "val": 9.0,
+              "val": 10.0,
               "max": 20.0,
               "leading": false
             },
             {
               "id": "gp",
               "title": "Игры",
-              "val": 29.0,
-              "max": 34.0,
+              "val": 30.0,
+              "max": 35.0,
               "leading": false
             }
           ]
         },
         {
-          "id": 50404,
-          "khl_id": 46650,
-          "name": "Маджио Мэттью",
-          "image": "https://www.khl.ru/img/teamplayers_db/15554/46650.jpg",
-          "shirt_number": 81,
+          "id": 39739,
+          "khl_id": 43033,
+          "name": "Энэс Сэм",
+          "image": "https://www.khl.ru/img/teamplayers_db/15548/43033.jpg",
+          "shirt_number": 7,
           "role_key": "forward",
           "team": {
-            "id": 32,
-            "khl_id": 38,
-            "name": "Салават Юлаев",
-            "location": "Уфа"
+            "id": 38,
+            "khl_id": 207,
+            "name": "Динамо Мн",
+            "location": "Минск"
           },
-          "pos": "10",
+          "pos": "9",
           "stats": [
             {
               "id": "gwg",
@@ -5066,22 +5066,22 @@
             {
               "id": "pts",
               "title": "Очки",
-              "val": 17.0,
+              "val": 22.0,
               "max": 32.0,
               "leading": false
             },
             {
               "id": "g",
               "title": "Голы",
-              "val": 7.0,
+              "val": 10.0,
               "max": 20.0,
               "leading": false
             },
             {
               "id": "gp",
               "title": "Игры",
-              "val": 29.0,
-              "max": 34.0,
+              "val": 30.0,
+              "max": 35.0,
               "leading": false
             }
           ]
@@ -5109,15 +5109,15 @@
             {
               "id": "pim",
               "title": "Время штрафа",
-              "val": 61.0,
-              "max": 61.0,
+              "val": 63.0,
+              "max": 63.0,
               "leading": true
             },
             {
               "id": "gp",
               "title": "Игры",
-              "val": 28.0,
-              "max": 34.0,
+              "val": 29.0,
+              "max": 35.0,
               "leading": false
             }
           ]
@@ -5141,14 +5141,14 @@
               "id": "pim",
               "title": "Время штрафа",
               "val": 50.0,
-              "max": 61.0,
+              "max": 63.0,
               "leading": true
             },
             {
               "id": "gp",
               "title": "Игры",
-              "val": 24.0,
-              "max": 34.0,
+              "val": 25.0,
+              "max": 35.0,
               "leading": false
             }
           ]
@@ -5172,14 +5172,14 @@
               "id": "pim",
               "title": "Время штрафа",
               "val": 49.0,
-              "max": 61.0,
+              "max": 63.0,
               "leading": true
             },
             {
               "id": "gp",
               "title": "Игры",
-              "val": 25.0,
-              "max": 34.0,
+              "val": 26.0,
+              "max": 35.0,
               "leading": false
             }
           ]
@@ -5198,14 +5198,14 @@
               "id": "pim",
               "title": "Время штрафа",
               "val": 41.0,
-              "max": 61.0,
+              "max": 63.0,
               "leading": true
             },
             {
               "id": "gp",
               "title": "Игры",
               "val": 28.0,
-              "max": 34.0,
+              "max": 35.0,
               "leading": false
             }
           ]
@@ -5229,14 +5229,14 @@
               "id": "pim",
               "title": "Время штрафа",
               "val": 40.0,
-              "max": 61.0,
+              "max": 63.0,
               "leading": true
             },
             {
               "id": "gp",
               "title": "Игры",
-              "val": 27.0,
-              "max": 34.0,
+              "val": 28.0,
+              "max": 35.0,
               "leading": false
             }
           ]
@@ -5260,14 +5260,14 @@
               "id": "pim",
               "title": "Время штрафа",
               "val": 37.0,
-              "max": 61.0,
+              "max": 63.0,
               "leading": true
             },
             {
               "id": "gp",
               "title": "Игры",
-              "val": 25.0,
-              "max": 34.0,
+              "val": 26.0,
+              "max": 35.0,
               "leading": false
             }
           ]
@@ -5291,14 +5291,14 @@
               "id": "pim",
               "title": "Время штрафа",
               "val": 36.0,
-              "max": 61.0,
+              "max": 63.0,
               "leading": true
             },
             {
               "id": "gp",
               "title": "Игры",
-              "val": 31.0,
-              "max": 34.0,
+              "val": 32.0,
+              "max": 35.0,
               "leading": false
             }
           ]
@@ -5322,14 +5322,14 @@
               "id": "pim",
               "title": "Время штрафа",
               "val": 36.0,
-              "max": 61.0,
+              "max": 63.0,
               "leading": true
             },
             {
               "id": "gp",
               "title": "Игры",
-              "val": 32.0,
-              "max": 34.0,
+              "val": 33.0,
+              "max": 35.0,
               "leading": false
             }
           ]
@@ -5353,14 +5353,14 @@
               "id": "pim",
               "title": "Время штрафа",
               "val": 35.0,
-              "max": 61.0,
+              "max": 63.0,
               "leading": true
             },
             {
               "id": "gp",
               "title": "Игры",
-              "val": 20.0,
-              "max": 34.0,
+              "val": 21.0,
+              "max": 35.0,
               "leading": false
             }
           ]
@@ -5384,14 +5384,14 @@
               "id": "pim",
               "title": "Время штрафа",
               "val": 35.0,
-              "max": 61.0,
+              "max": 63.0,
               "leading": true
             },
             {
               "id": "gp",
               "title": "Игры",
               "val": 34.0,
-              "max": 34.0,
+              "max": 35.0,
               "leading": false
             }
           ]
@@ -5427,7 +5427,7 @@
               "id": "gp",
               "title": "Игры",
               "val": 33.0,
-              "max": 34.0,
+              "max": 35.0,
               "leading": false
             },
             {
@@ -5460,7 +5460,7 @@
               "id": "gp",
               "title": "Игры",
               "val": 27.0,
-              "max": 34.0,
+              "max": 35.0,
               "leading": false
             },
             {
@@ -5498,7 +5498,7 @@
               "id": "gp",
               "title": "Игры",
               "val": 31.0,
-              "max": 34.0,
+              "max": 35.0,
               "leading": false
             },
             {
@@ -5536,7 +5536,7 @@
               "id": "gp",
               "title": "Игры",
               "val": 34.0,
-              "max": 34.0,
+              "max": 35.0,
               "leading": false
             },
             {
@@ -5574,7 +5574,7 @@
               "id": "gp",
               "title": "Игры",
               "val": 31.0,
-              "max": 34.0,
+              "max": 35.0,
               "leading": false
             },
             {
@@ -5612,7 +5612,7 @@
               "id": "gp",
               "title": "Игры",
               "val": 31.0,
-              "max": 34.0,
+              "max": 35.0,
               "leading": false
             },
             {
@@ -5649,14 +5649,14 @@
             {
               "id": "gp",
               "title": "Игры",
-              "val": 23.0,
-              "max": 34.0,
+              "val": 24.0,
+              "max": 35.0,
               "leading": false
             },
             {
               "id": "sft_avg",
               "title": "Ср. смен за игру",
-              "val": 22.8,
+              "val": 22.7,
               "max": 27.1,
               "leading": false
             }
@@ -5687,8 +5687,8 @@
             {
               "id": "gp",
               "title": "Игры",
-              "val": 28.0,
-              "max": 34.0,
+              "val": 29.0,
+              "max": 35.0,
               "leading": false
             },
             {
@@ -5726,7 +5726,7 @@
               "id": "gp",
               "title": "Игры",
               "val": 34.0,
-              "max": 34.0,
+              "max": 35.0,
               "leading": false
             },
             {
@@ -5764,7 +5764,7 @@
               "id": "gp",
               "title": "Игры",
               "val": 30.0,
-              "max": 34.0,
+              "max": 35.0,
               "leading": false
             },
             {
@@ -5814,7 +5814,7 @@
               "id": "sft_avg",
               "title": "Ср. смен за игру",
               "val": 25.4,
-              "max": 29.4,
+              "max": 29.3,
               "leading": false
             }
           ]
@@ -5844,7 +5844,7 @@
             {
               "id": "gp",
               "title": "Игры",
-              "val": 31.0,
+              "val": 32.0,
               "max": 34.0,
               "leading": false
             },
@@ -5852,7 +5852,7 @@
               "id": "sft_avg",
               "title": "Ср. смен за игру",
               "val": 26.9,
-              "max": 29.4,
+              "max": 29.3,
               "leading": false
             }
           ]
@@ -5890,7 +5890,7 @@
               "id": "sft_avg",
               "title": "Ср. смен за игру",
               "val": 25.3,
-              "max": 29.4,
+              "max": 29.3,
               "leading": false
             }
           ]
@@ -5920,7 +5920,7 @@
             {
               "id": "gp",
               "title": "Игры",
-              "val": 33.0,
+              "val": 34.0,
               "max": 34.0,
               "leading": false
             },
@@ -5928,7 +5928,7 @@
               "id": "sft_avg",
               "title": "Ср. смен за игру",
               "val": 28.4,
-              "max": 29.4,
+              "max": 29.3,
               "leading": false
             }
           ]
@@ -5958,15 +5958,15 @@
             {
               "id": "gp",
               "title": "Игры",
-              "val": 33.0,
+              "val": 34.0,
               "max": 34.0,
               "leading": false
             },
             {
               "id": "sft_avg",
               "title": "Ср. смен за игру",
-              "val": 28.0,
-              "max": 29.4,
+              "val": 28.1,
+              "max": 29.3,
               "leading": false
             }
           ]
@@ -6004,7 +6004,7 @@
               "id": "sft_avg",
               "title": "Ср. смен за игру",
               "val": 28.1,
-              "max": 29.4,
+              "max": 29.3,
               "leading": false
             }
           ]
@@ -6037,7 +6037,7 @@
               "id": "sft_avg",
               "title": "Ср. смен за игру",
               "val": 26.5,
-              "max": 29.4,
+              "max": 29.3,
               "leading": false
             }
           ]
@@ -6067,7 +6067,7 @@
             {
               "id": "gp",
               "title": "Игры",
-              "val": 32.0,
+              "val": 33.0,
               "max": 34.0,
               "leading": false
             },
@@ -6075,7 +6075,7 @@
               "id": "sft_avg",
               "title": "Ср. смен за игру",
               "val": 25.5,
-              "max": 29.4,
+              "max": 29.3,
               "leading": false
             }
           ]
@@ -6113,7 +6113,7 @@
               "id": "sft_avg",
               "title": "Ср. смен за игру",
               "val": 28.2,
-              "max": 29.4,
+              "max": 29.3,
               "leading": false
             }
           ]
@@ -6151,7 +6151,7 @@
               "id": "sft_avg",
               "title": "Ср. смен за игру",
               "val": 25.6,
-              "max": 29.4,
+              "max": 29.3,
               "leading": false
             }
           ]

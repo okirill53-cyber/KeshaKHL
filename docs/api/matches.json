@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T11:58:41.825455+05:00",
+  "updated_at": "2026-12-05T05:59:45.583010+05:00",
   "source": "KHL Webcaster events_v2",
   "season": 2027,
   "count": 748,
@@ -2858,7 +2858,7 @@
       "home": "Сибирь",
       "away": "Спартак",
       "name": "Сибирь — Спартак",
-      "status": "not_yet_started"
+      "status": "finished"
     },
     {
       "id": "3001515",
@@ -2866,7 +2866,7 @@
       "home": "Салават Юлаев",
       "away": "Амур",
       "name": "Салават Юлаев — Амур",
-      "status": "not_yet_started"
+      "status": "finished"
     },
     {
       "id": "3001511",
@@ -2874,7 +2874,7 @@
       "home": "Лада",
       "away": "ХК Сочи",
       "name": "Лада — ХК Сочи",
-      "status": "not_yet_started"
+      "status": "finished"
     },
     {
       "id": "3001507",
@@ -2882,7 +2882,7 @@
       "home": "Локомотив",
       "away": "Северсталь",
       "name": "Локомотив — Северсталь",
-      "status": "not_yet_started"
+      "status": "finished"
     },
     {
       "id": "3001503",
@@ -2890,7 +2890,7 @@
       "home": "Нефтехимик",
       "away": "ЦСКА",
       "name": "Нефтехимик — ЦСКА",
-      "status": "not_yet_started"
+      "status": "finished"
     },
     {
       "id": "3001499",
@@ -2898,7 +2898,7 @@
       "home": "Динамо Мн",
       "away": "Динамо М",
       "name": "Динамо Мн — Динамо М",
-      "status": "not_yet_started"
+      "status": "finished"
     },
     {
       "id": "3001491",
@@ -2906,7 +2906,7 @@
       "home": "Торпедо",
       "away": "Адмирал",
       "name": "Торпедо — Адмирал",
-      "status": "not_yet_started"
+      "status": "finished"
     },
     {
       "id": "3001523",
