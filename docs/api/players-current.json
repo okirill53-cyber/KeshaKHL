@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T17:00:29.222247+05:00",
+  "updated_at": "2026-12-06T01:32:51.478231+05:00",
   "source": "KHL Webcaster players_v2_light.json",
   "record_count": 804,
   "data": [
@@ -3899,7 +3899,7 @@
       "id": 44531,
       "shirt_number": 50,
       "khl_id": 41364,
-      "image": "https://www.khl.ru/img/teamplayers_db/15463/41364.jpg",
+      "image": "https://www.khl.ru/img/teamplayers_db/15552/41364.jpg",
       "name": "Крамзин Егор",
       "team": {
         "id": 30,
@@ -4534,12 +4534,7 @@
       "khl_id": 42301,
       "image": "https://www.khl.ru/img/teamplayers_db/15547/42301.jpg",
       "name": "Ляпунов Кирилл",
-      "team": {
-        "id": 46,
-        "khl_id": 198,
-        "name": "Барыс",
-        "location": "Астана"
-      }
+      "team": null
     },
     {
       "id": 48107,
@@ -4649,7 +4644,12 @@
       "khl_id": 41352,
       "image": "https://www.khl.ru/img/teamplayers_db/15563/41352.jpg",
       "name": "Малоросиянов Даниил",
-      "team": null
+      "team": {
+        "id": 315,
+        "khl_id": 568,
+        "name": "Драконы",
+        "location": "Шанхай"
+      }
     },
     {
       "id": 47263,
@@ -8095,12 +8095,7 @@
       "khl_id": 20724,
       "image": "https://www.khl.ru/img/teamplayers_db/15551/20724.jpg",
       "name": "Фальковский Степан",
-      "team": {
-        "id": 26,
-        "khl_id": 1,
-        "name": "Локомотив",
-        "location": "Ярославль"
-      }
+      "team": null
     },
     {
       "id": 47695,
@@ -8216,10 +8211,10 @@
       "image": "https://www.khl.ru/img/teamplayers_db/15558/24118.jpg",
       "name": "Филин Егор",
       "team": {
-        "id": 18,
-        "khl_id": 7,
-        "name": "Спартак",
-        "location": "Москва"
+        "id": 44,
+        "khl_id": 24,
+        "name": "СКА",
+        "location": "Санкт-Петербург"
       }
     },
     {
