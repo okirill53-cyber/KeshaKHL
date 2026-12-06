@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T01:32:51.478231+05:00",
+  "updated_at": "2026-12-06T07:22:04.800636+05:00",
   "source": "KHL Webcaster players_v2_light.json",
   "record_count": 804,
   "data": [
@@ -202,7 +202,12 @@
       "khl_id": 42907,
       "image": "https://www.khl.ru/img/teamplayers_db/15547/42907.jpg",
       "name": "Алибек Абзал",
-      "team": null
+      "team": {
+        "id": 46,
+        "khl_id": 198,
+        "name": "Барыс",
+        "location": "Астана"
+      }
     },
     {
       "id": 5491,
@@ -3716,12 +3721,7 @@
       "khl_id": 41566,
       "image": "https://www.khl.ru/img/teamplayers_db/15557/41566.jpg",
       "name": "Короткий Матвей",
-      "team": {
-        "id": 44,
-        "khl_id": 24,
-        "name": "СКА",
-        "location": "Санкт-Петербург"
-      }
+      "team": null
     },
     {
       "id": 27045,
@@ -5287,12 +5287,7 @@
       "khl_id": 40668,
       "image": "https://www.khl.ru/img/teamplayers_db/15557/40668.jpg",
       "name": "Недопёкин Никита",
-      "team": {
-        "id": 44,
-        "khl_id": 24,
-        "name": "СКА",
-        "location": "Санкт-Петербург"
-      }
+      "team": null
     },
     {
       "id": 5975,
@@ -6572,12 +6567,7 @@
       "khl_id": 39113,
       "image": "https://www.khl.ru/img/teamplayers_db/15557/39113.jpg",
       "name": "Романов Владислав Ю.",
-      "team": {
-        "id": 44,
-        "khl_id": 24,
-        "name": "СКА",
-        "location": "Санкт-Петербург"
-      }
+      "team": null
     },
     {
       "id": 16811,
@@ -8208,7 +8198,7 @@
       "id": 18665,
       "shirt_number": 99,
       "khl_id": 24118,
-      "image": "https://www.khl.ru/img/teamplayers_db/15558/24118.jpg",
+      "image": "https://www.khl.ru/img/teamplayers_db/15557/24118.jpg",
       "name": "Филин Егор",
       "team": {
         "id": 44,
