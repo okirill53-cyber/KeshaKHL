@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T16:58:43.232732+05:00",
+  "updated_at": "2026-12-07T01:35:07.251272+05:00",
   "source": "KHL Webcaster teams_v2.json",
   "record_count": 22,
   "data": [
@@ -9,7 +9,7 @@
         "khl_id": 2,
         "name": "ЦСКА",
         "location": "Москва",
-        "image": "https://thumbs.webcaster.pro/rec-1-4.webcaster.pro/fc/sdi/team_pics/16/original/cska_2016_rus__200x200.png",
+        "image": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdc/team_pics/16/original/cska_2016_rus__200x200.png",
         "division": "Дивизион Тарасова",
         "division_key": "tarasov",
         "conference": "Конференция «Запад»",
@@ -35,7 +35,20 @@
         "khl_id": 1,
         "name": "Локомотив",
         "location": "Ярославль",
-        "image": "https://thumbs.webcaster.pro/rec-2-4.webcaster.pro/fc/sdc/team_pics/26/original/lokomotiv_2022__200x200.png",
+        "image": "https://thumbs.webcaster.pro/rec-1-4.webcaster.pro/fc/sdl/team_pics/26/original/lokomotiv_2022__200x200.png",
+        "division": "Дивизион Тарасова",
+        "division_key": "tarasov",
+        "conference": "Конференция «Запад»",
+        "conference_key": "west"
+      }
+    },
+    {
+      "team": {
+        "id": 8,
+        "khl_id": 719,
+        "name": "Динамо М",
+        "location": "Москва",
+        "image": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdi/team_pics/8/original/dynamo_msk_2019__200x200.png",
         "division": "Дивизион Тарасова",
         "division_key": "tarasov",
         "conference": "Конференция «Запад»",
@@ -48,7 +61,7 @@
         "khl_id": 26,
         "name": "Торпедо",
         "location": "Нижний Новгород",
-        "image": "https://thumbs.webcaster.pro/rec-2-10.webcaster.pro/fc/sdc/team_pics/22/original/Torpedo_2025_200x200_NEW.png",
+        "image": "https://thumbs.webcaster.pro/rec-1-1.webcaster.pro/fc/sda/team_pics/22/original/Torpedo_2025_200x200_NEW.png",
         "division": "Дивизион Боброва",
         "division_key": "bobrov",
         "conference": "Конференция «Запад»",
@@ -57,11 +70,24 @@
     },
     {
       "team": {
+        "id": 10,
+        "khl_id": 34,
+        "name": "Авангард",
+        "location": "Омск",
+        "image": "https://thumbs.webcaster.pro/rec-1-2.webcaster.pro/fc/sdb/team_pics/10/original/Avangard_2026_500x500_NEW.png",
+        "division": "Дивизион Чернышева",
+        "division_key": "chernyshev",
+        "conference": "Конференция «Восток»",
+        "conference_key": "east"
+      }
+    },
+    {
+      "team": {
         "id": 36,
         "khl_id": 71,
         "name": "Нефтехимик",
         "location": "Нижнекамск",
-        "image": "https://thumbs.webcaster.pro/rec-2-19.webcaster.pro/fc/sdc2/team_pics/36/original/neftekhimik_2022__200x200.png",
+        "image": "https://thumbs.webcaster.pro/rec-1-7.webcaster.pro/fc/sdj/team_pics/36/original/neftekhimik_2022__200x200.png",
         "division": "Дивизион Харламова",
         "division_key": "kharlamov",
         "conference": "Конференция «Восток»",
@@ -83,28 +109,15 @@
     },
     {
       "team": {
-        "id": 8,
-        "khl_id": 719,
-        "name": "Динамо М",
+        "id": 18,
+        "khl_id": 7,
+        "name": "Спартак",
         "location": "Москва",
-        "image": "https://thumbs.webcaster.pro/rec-1-2.webcaster.pro/fc/sda/team_pics/8/original/dynamo_msk_2019__200x200.png",
-        "division": "Дивизион Тарасова",
-        "division_key": "tarasov",
+        "image": "https://thumbs.webcaster.pro/rec-1-7.webcaster.pro/fc/sdj/team_pics/18/original/spartak_2015__200x200.png",
+        "division": "Дивизион Боброва",
+        "division_key": "bobrov",
         "conference": "Конференция «Запад»",
         "conference_key": "west"
-      }
-    },
-    {
-      "team": {
-        "id": 10,
-        "khl_id": 34,
-        "name": "Авангард",
-        "location": "Омск",
-        "image": "https://thumbs.webcaster.pro/rec-2-2.webcaster.pro/fc/sdh/team_pics/10/original/Avangard_2026_500x500_NEW.png",
-        "division": "Дивизион Чернышева",
-        "division_key": "chernyshev",
-        "conference": "Конференция «Восток»",
-        "conference_key": "east"
       }
     },
     {
@@ -122,15 +135,15 @@
     },
     {
       "team": {
-        "id": 18,
-        "khl_id": 7,
-        "name": "Спартак",
-        "location": "Москва",
-        "image": "https://thumbs.webcaster.pro/rec-2-19.webcaster.pro/fc/sdc2/team_pics/18/original/spartak_2015__200x200.png",
-        "division": "Дивизион Боброва",
-        "division_key": "bobrov",
-        "conference": "Конференция «Запад»",
-        "conference_key": "west"
+        "id": 32,
+        "khl_id": 38,
+        "name": "Салават Юлаев",
+        "location": "Уфа",
+        "image": "https://thumbs.webcaster.pro/rec-2-19.webcaster.pro/fc/sdc2/team_pics/32/original/salavat_yulaev_2020__200x200.png",
+        "division": "Дивизион Чернышева",
+        "division_key": "chernyshev",
+        "conference": "Конференция «Восток»",
+        "conference_key": "east"
       }
     },
     {
@@ -148,15 +161,15 @@
     },
     {
       "team": {
-        "id": 32,
-        "khl_id": 38,
-        "name": "Салават Юлаев",
-        "location": "Уфа",
-        "image": "https://thumbs.webcaster.pro/rec-1-2.webcaster.pro/fc/sdc/team_pics/32/original/salavat_yulaev_2020__200x200.png",
-        "division": "Дивизион Чернышева",
-        "division_key": "chernyshev",
-        "conference": "Конференция «Восток»",
-        "conference_key": "east"
+        "id": 38,
+        "khl_id": 207,
+        "name": "Динамо Мн",
+        "location": "Минск",
+        "image": "https://thumbs.webcaster.pro/rec-2-16.webcaster.pro/fc/sdd/team_pics/38/original/dinamo_mn_2019_alternative__200x200.png",
+        "division": "Дивизион Тарасова",
+        "division_key": "tarasov",
+        "conference": "Конференция «Запад»",
+        "conference_key": "west"
       }
     },
     {
@@ -178,7 +191,7 @@
         "khl_id": 198,
         "name": "Барыс",
         "location": "Астана",
-        "image": "https://thumbs.webcaster.pro/rec-2-16.webcaster.pro/fc/sdd/team_pics/46/original/barys_2022_head_only__200x200.png",
+        "image": "https://thumbs.webcaster.pro/rec-1-7.webcaster.pro/fc/sdj/team_pics/46/original/barys_2022_head_only__200x200.png",
         "division": "Дивизион Чернышева",
         "division_key": "chernyshev",
         "conference": "Конференция «Восток»",
@@ -187,24 +200,11 @@
     },
     {
       "team": {
-        "id": 38,
-        "khl_id": 207,
-        "name": "Динамо Мн",
-        "location": "Минск",
-        "image": "https://thumbs.webcaster.pro/rec-2-16.webcaster.pro/fc/sdd/team_pics/38/original/dinamo_mn_2019_alternative__200x200.png",
-        "division": "Дивизион Тарасова",
-        "division_key": "tarasov",
-        "conference": "Конференция «Запад»",
-        "conference_key": "west"
-      }
-    },
-    {
-      "team": {
         "id": 40,
         "khl_id": 53,
         "name": "Ак Барс",
         "location": "Казань",
-        "image": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdc/team_pics/40/original/ak_bars_2022__200x200.png",
+        "image": "https://thumbs.webcaster.pro/rec-1-4.webcaster.pro/fc/sdi/team_pics/40/original/ak_bars_2022__200x200.png",
         "division": "Дивизион Харламова",
         "division_key": "kharlamov",
         "conference": "Конференция «Восток»",
@@ -230,24 +230,11 @@
         "khl_id": 24,
         "name": "СКА",
         "location": "Санкт-Петербург",
-        "image": "https://thumbs.webcaster.pro/rec-1-4.webcaster.pro/fc/sda/team_pics/44/original/SKA_logo_2025_RU_200x200_NEW.png",
+        "image": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdd/team_pics/44/original/SKA_logo_2025_RU_200x200_NEW.png",
         "division": "Дивизион Боброва",
         "division_key": "bobrov",
         "conference": "Конференция «Запад»",
         "conference_key": "west"
-      }
-    },
-    {
-      "team": {
-        "id": 24,
-        "khl_id": 29,
-        "name": "Сибирь",
-        "location": "Новосибирск",
-        "image": "https://thumbs.webcaster.pro/rec-1-2.webcaster.pro/fc/sda/team_pics/24/original/sibir_rus__200x200.png",
-        "division": "Дивизион Чернышева",
-        "division_key": "chernyshev",
-        "conference": "Конференция «Восток»",
-        "conference_key": "east"
       }
     },
     {
@@ -257,6 +244,19 @@
         "name": "Адмирал",
         "location": "Владивосток",
         "image": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdg/team_pics/61/original/admiral_2024_200x200.png",
+        "division": "Дивизион Чернышева",
+        "division_key": "chernyshev",
+        "conference": "Конференция «Восток»",
+        "conference_key": "east"
+      }
+    },
+    {
+      "team": {
+        "id": 24,
+        "khl_id": 29,
+        "name": "Сибирь",
+        "location": "Новосибирск",
+        "image": "https://thumbs.webcaster.pro/rec-1-2.webcaster.pro/fc/sda/team_pics/24/original/sibir_rus__200x200.png",
         "division": "Дивизион Чернышева",
         "division_key": "chernyshev",
         "conference": "Конференция «Восток»",

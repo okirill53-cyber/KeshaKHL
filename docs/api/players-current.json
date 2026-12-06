@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T16:58:43.232732+05:00",
+  "updated_at": "2026-12-07T01:35:07.251272+05:00",
   "source": "KHL Webcaster players_v2_light.json",
   "record_count": 804,
   "data": [
@@ -2775,12 +2775,7 @@
       "khl_id": 41378,
       "image": "https://www.khl.ru/img/teamplayers_db/15543/41378.jpg",
       "name": "Зинаддин Лоренс",
-      "team": {
-        "id": 56,
-        "khl_id": 190,
-        "name": "Автомобилист",
-        "location": "Екатеринбург"
-      }
+      "team": null
     },
     {
       "id": 34573,
@@ -3282,12 +3277,7 @@
       "khl_id": 39892,
       "image": "https://www.khl.ru/img/teamplayers_db/15542/39892.jpg",
       "name": "Кашников Евгений",
-      "team": {
-        "id": 10,
-        "khl_id": 34,
-        "name": "Авангард",
-        "location": "Омск"
-      }
+      "team": null
     },
     {
       "id": 38083,
@@ -4959,10 +4949,10 @@
       "image": "https://www.khl.ru/img/teamplayers_db/15557/22177.jpg",
       "name": "Мироманов Даниил",
       "team": {
-        "id": 44,
-        "khl_id": 24,
-        "name": "СКА",
-        "location": "Санкт-Петербург"
+        "id": 18,
+        "khl_id": 7,
+        "name": "Спартак",
+        "location": "Москва"
       }
     },
     {
@@ -6462,12 +6452,7 @@
       "khl_id": 38376,
       "image": "https://www.khl.ru/img/teamplayers_db/15542/38376.jpg",
       "name": "Рейнгардт Илья",
-      "team": {
-        "id": 10,
-        "khl_id": 34,
-        "name": "Авангард",
-        "location": "Омск"
-      }
+      "team": null
     },
     {
       "id": 38295,
@@ -7889,12 +7874,7 @@
       "khl_id": 39262,
       "image": "https://www.khl.ru/img/teamplayers_db/15543/39262.jpg",
       "name": "Тулинов Никита",
-      "team": {
-        "id": 56,
-        "khl_id": 190,
-        "name": "Автомобилист",
-        "location": "Екатеринбург"
-      }
+      "team": null
     },
     {
       "id": 31993,
@@ -8081,15 +8061,15 @@
     },
     {
       "id": 29993,
-      "shirt_number": 77,
+      "shirt_number": 7,
       "khl_id": 20724,
       "image": "https://www.khl.ru/img/teamplayers_db/15551/20724.jpg",
       "name": "Фальковский Степан",
       "team": {
-        "id": 26,
-        "khl_id": 1,
-        "name": "Локомотив",
-        "location": "Ярославль"
+        "id": 40,
+        "khl_id": 53,
+        "name": "Ак Барс",
+        "location": "Казань"
       }
     },
     {
