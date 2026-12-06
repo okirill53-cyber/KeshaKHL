@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "updated_at": "2026-12-06T07:22:04.800636+05:00",
+  "updated_at": "2026-12-06T16:58:43.232732+05:00",
   "matches": [
     {
       "id": "3001531",
@@ -8,7 +8,7 @@
       "home": "Авангард",
       "away": "Амур",
       "name": "Авангард — Амур",
-      "status": "not_yet_started"
+      "status": "in_progress"
     },
     {
       "id": "3001551",
@@ -16,7 +16,7 @@
       "home": "Салават Юлаев",
       "away": "Северсталь",
       "name": "Салават Юлаев — Северсталь",
-      "status": "not_yet_started"
+      "status": "in_progress"
     },
     {
       "id": "3001535",
@@ -24,7 +24,7 @@
       "home": "Барыс",
       "away": "Спартак",
       "name": "Барыс — Спартак",
-      "status": "not_yet_started"
+      "status": "in_progress"
     },
     {
       "id": "3001527",

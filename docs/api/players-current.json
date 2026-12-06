@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T07:22:04.800636+05:00",
+  "updated_at": "2026-12-06T16:58:43.232732+05:00",
   "source": "KHL Webcaster players_v2_light.json",
   "record_count": 804,
   "data": [
@@ -387,12 +387,7 @@
       "khl_id": 41136,
       "image": "https://www.khl.ru/img/teamplayers_db/15556/41136.jpg",
       "name": "Баклашёв Никита",
-      "team": {
-        "id": 24,
-        "khl_id": 29,
-        "name": "Сибирь",
-        "location": "Новосибирск"
-      }
+      "team": null
     },
     {
       "id": 4497,
@@ -1385,12 +1380,7 @@
       "khl_id": 42279,
       "image": "https://www.khl.ru/img/teamplayers_db/15556/42279.jpg",
       "name": "Габдрахманов Денис",
-      "team": {
-        "id": 24,
-        "khl_id": 29,
-        "name": "Сибирь",
-        "location": "Новосибирск"
-      }
+      "team": null
     },
     {
       "id": 48499,
@@ -1547,12 +1537,7 @@
       "khl_id": 42544,
       "image": "https://www.khl.ru/img/teamplayers_db/15553/42544.jpg",
       "name": "Гизятов Амир",
-      "team": {
-        "id": 36,
-        "khl_id": 71,
-        "name": "Нефтехимик",
-        "location": "Нижнекамск"
-      }
+      "team": null
     },
     {
       "id": 50528,
@@ -2936,7 +2921,12 @@
       "khl_id": 44425,
       "image": "https://www.khl.ru/img/teamplayers_db/15542/44425.jpg",
       "name": "Ивченко Дмитрий",
-      "team": null
+      "team": {
+        "id": 10,
+        "khl_id": 34,
+        "name": "Авангард",
+        "location": "Омск"
+      }
     },
     {
       "id": 5691,
@@ -3292,7 +3282,12 @@
       "khl_id": 39892,
       "image": "https://www.khl.ru/img/teamplayers_db/15542/39892.jpg",
       "name": "Кашников Евгений",
-      "team": null
+      "team": {
+        "id": 10,
+        "khl_id": 34,
+        "name": "Авангард",
+        "location": "Омск"
+      }
     },
     {
       "id": 38083,
@@ -3352,7 +3347,12 @@
       "khl_id": 25697,
       "image": "https://www.khl.ru/img/teamplayers_db/15555/25697.jpg",
       "name": "Кизимов Семён",
-      "team": null
+      "team": {
+        "id": 42,
+        "khl_id": 56,
+        "name": "Северсталь",
+        "location": "Череповец"
+      }
     },
     {
       "id": 35859,
@@ -3880,7 +3880,12 @@
       "khl_id": 17903,
       "image": "https://www.khl.ru/img/teamplayers_db/15556/17903.jpg",
       "name": "Кошелев Семён",
-      "team": null
+      "team": {
+        "id": 24,
+        "khl_id": 29,
+        "name": "Сибирь",
+        "location": "Новосибирск"
+      }
     },
     {
       "id": 8915,
@@ -4542,12 +4547,7 @@
       "khl_id": 42536,
       "image": "https://www.khl.ru/img/teamplayers_db/15551/42536.jpg",
       "name": "Магомедсултанов Ильяс",
-      "team": {
-        "id": 26,
-        "khl_id": 1,
-        "name": "Локомотив",
-        "location": "Ярославль"
-      }
+      "team": null
     },
     {
       "id": 50404,
@@ -4954,7 +4954,7 @@
     },
     {
       "id": 19233,
-      "shirt_number": 62,
+      "shirt_number": 53,
       "khl_id": 22177,
       "image": "https://www.khl.ru/img/teamplayers_db/15557/22177.jpg",
       "name": "Мироманов Даниил",
@@ -6462,7 +6462,12 @@
       "khl_id": 38376,
       "image": "https://www.khl.ru/img/teamplayers_db/15542/38376.jpg",
       "name": "Рейнгардт Илья",
-      "team": null
+      "team": {
+        "id": 10,
+        "khl_id": 34,
+        "name": "Авангард",
+        "location": "Омск"
+      }
     },
     {
       "id": 38295,
@@ -7000,12 +7005,7 @@
       "khl_id": 40887,
       "image": "https://www.khl.ru/img/teamplayers_db/15559/40887.jpg",
       "name": "Свищёв Кирилл",
-      "team": {
-        "id": 22,
-        "khl_id": 26,
-        "name": "Торпедо",
-        "location": "Нижний Новгород"
-      }
+      "team": null
     },
     {
       "id": 41643,
@@ -8085,7 +8085,12 @@
       "khl_id": 20724,
       "image": "https://www.khl.ru/img/teamplayers_db/15551/20724.jpg",
       "name": "Фальковский Степан",
-      "team": null
+      "team": {
+        "id": 26,
+        "khl_id": 1,
+        "name": "Локомотив",
+        "location": "Ярославль"
+      }
     },
     {
       "id": 47695,
@@ -8577,12 +8582,7 @@
       "khl_id": 34643,
       "image": "https://www.khl.ru/img/teamplayers_db/15556/34643.jpg",
       "name": "Чайка Даниил",
-      "team": {
-        "id": 24,
-        "khl_id": 29,
-        "name": "Сибирь",
-        "location": "Новосибирск"
-      }
+      "team": null
     },
     {
       "id": 50520,
