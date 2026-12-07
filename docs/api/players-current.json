@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T01:35:07.251272+05:00",
+  "updated_at": "2026-12-07T07:34:50.090162+05:00",
   "source": "KHL Webcaster players_v2_light.json",
   "record_count": 804,
   "data": [
@@ -1822,12 +1822,7 @@
       "khl_id": 35065,
       "image": "https://www.khl.ru/img/teamplayers_db/15562/35065.jpg",
       "name": "Грушников Артём",
-      "team": {
-        "id": 16,
-        "khl_id": 2,
-        "name": "ЦСКА",
-        "location": "Москва"
-      }
+      "team": null
     },
     {
       "id": 35899,
@@ -4946,7 +4941,7 @@
       "id": 19233,
       "shirt_number": 53,
       "khl_id": 22177,
-      "image": "https://www.khl.ru/img/teamplayers_db/15557/22177.jpg",
+      "image": "https://www.khl.ru/img/teamplayers_db/15558/22177.jpg",
       "name": "Мироманов Даниил",
       "team": {
         "id": 18,
@@ -7201,12 +7196,7 @@
       "khl_id": 45320,
       "image": "https://www.khl.ru/img/teamplayers_db/15559/45320.jpg",
       "name": "Скворцов Сергей А.",
-      "team": {
-        "id": 22,
-        "khl_id": 26,
-        "name": "Торпедо",
-        "location": "Нижний Новгород"
-      }
+      "team": null
     },
     {
       "id": 38315,
@@ -8063,7 +8053,7 @@
       "id": 29993,
       "shirt_number": 7,
       "khl_id": 20724,
-      "image": "https://www.khl.ru/img/teamplayers_db/15551/20724.jpg",
+      "image": "https://www.khl.ru/img/teamplayers_db/15545/20724.jpg",
       "name": "Фальковский Степан",
       "team": {
         "id": 40,
@@ -8753,12 +8743,7 @@
       "khl_id": 40236,
       "image": "https://www.khl.ru/img/teamplayers_db/15562/40236.jpg",
       "name": "Чуркин Алексей",
-      "team": {
-        "id": 16,
-        "khl_id": 2,
-        "name": "ЦСКА",
-        "location": "Москва"
-      }
+      "team": null
     },
     {
       "id": 33493,
