@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T18:33:28.484354+05:00",
+  "updated_at": "2026-12-08T09:25:49.219337+05:00",
   "source": "KHL Webcaster leaders_v2.json",
   "record_count": 14,
   "data": [
@@ -3841,12 +3841,7 @@
           "image": "https://www.khl.ru/img/teamplayers_db/15554/35352.jpg",
           "shirt_number": 35,
           "role_key": "goaltender",
-          "team": {
-            "id": 32,
-            "khl_id": 38,
-            "name": "Салават Юлаев",
-            "location": "Уфа"
-          },
+          "team": null,
           "pos": "2",
           "stats": [
             {
