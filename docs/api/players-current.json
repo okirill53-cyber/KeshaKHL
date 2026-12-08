@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T09:25:49.219337+05:00",
+  "updated_at": "2026-12-08T23:33:10.293630+05:00",
   "source": "KHL Webcaster players_v2_light.json",
   "record_count": 804,
   "data": [
@@ -189,12 +189,7 @@
       "khl_id": 25813,
       "image": "https://www.khl.ru/img/teamplayers_db/15543/25813.jpg",
       "name": "Алексеев Егор Ал.",
-      "team": {
-        "id": 56,
-        "khl_id": 190,
-        "name": "Автомобилист",
-        "location": "Екатеринбург"
-      }
+      "team": null
     },
     {
       "id": 50200,
@@ -2769,12 +2764,7 @@
       "khl_id": 33998,
       "image": "https://www.khl.ru/img/teamplayers_db/15549/33998.jpg",
       "name": "Зуган Дмитрий",
-      "team": {
-        "id": 8,
-        "khl_id": 719,
-        "name": "Динамо М",
-        "location": "Москва"
-      }
+      "team": null
     },
     {
       "id": 35061,
@@ -3913,7 +3903,12 @@
       "khl_id": 16355,
       "image": "https://www.khl.ru/img/teamplayers_db/15546/16355.jpg",
       "name": "Кручинин Алексей",
-      "team": null
+      "team": {
+        "id": 12,
+        "khl_id": 54,
+        "name": "Амур",
+        "location": "Хабаровск"
+      }
     },
     {
       "id": 50680,
@@ -4719,12 +4714,7 @@
       "khl_id": 44033,
       "image": "https://www.khl.ru/img/teamplayers_db/15549/44033.jpg",
       "name": "Меликов Михаил Г.",
-      "team": {
-        "id": 8,
-        "khl_id": 719,
-        "name": "Динамо М",
-        "location": "Москва"
-      }
+      "team": null
     },
     {
       "id": 41427,
@@ -8758,12 +8748,7 @@
       "khl_id": 39223,
       "image": "https://www.khl.ru/img/teamplayers_db/15549/39223.jpg",
       "name": "Шараканов Магомед",
-      "team": {
-        "id": 8,
-        "khl_id": 719,
-        "name": "Динамо М",
-        "location": "Москва"
-      }
+      "team": null
     },
     {
       "id": 18905,

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T09:25:49.219337+05:00",
+  "updated_at": "2026-12-08T23:33:10.293630+05:00",
   "source": "KHL Webcaster leaders_v2.json",
   "record_count": 14,
   "data": [
@@ -1133,7 +1133,7 @@
             {
               "id": "sv",
               "title": "Отражено бросков",
-              "val": 567.0,
+              "val": 568.0,
               "max": 759.0,
               "leading": false
             },
@@ -1232,6 +1232,51 @@
           ]
         },
         {
+          "id": 32009,
+          "khl_id": 25222,
+          "name": "Николаев Дмитрий Н.",
+          "image": "https://www.khl.ru/img/teamplayers_db/15547/25222.jpg",
+          "shirt_number": 72,
+          "role_key": "goaltender",
+          "team": {
+            "id": 46,
+            "khl_id": 198,
+            "name": "Барыс",
+            "location": "Астана"
+          },
+          "pos": "5",
+          "stats": [
+            {
+              "id": "sv_pct",
+              "title": "Процент отраженных бросков",
+              "val": 93.0,
+              "max": 94.5,
+              "leading": true
+            },
+            {
+              "id": "gp",
+              "title": "Игры",
+              "val": 12.0,
+              "max": 29.0,
+              "leading": false
+            },
+            {
+              "id": "sv",
+              "title": "Отражено бросков",
+              "val": 343.0,
+              "max": 759.0,
+              "leading": false
+            },
+            {
+              "id": "w",
+              "title": "Выигрыши",
+              "val": 7.0,
+              "max": 17.0,
+              "leading": false
+            }
+          ]
+        },
+        {
           "id": 25433,
           "khl_id": 27076,
           "name": "Галкин Владимир",
@@ -1244,7 +1289,7 @@
             "name": "Автомобилист",
             "location": "Екатеринбург"
           },
-          "pos": "5",
+          "pos": "6",
           "stats": [
             {
               "id": "sv_pct",
@@ -1289,7 +1334,7 @@
             "name": "Трактор",
             "location": "Челябинск"
           },
-          "pos": "6",
+          "pos": "7",
           "stats": [
             {
               "id": "sv_pct",
@@ -1334,7 +1379,7 @@
             "name": "Автомобилист",
             "location": "Екатеринбург"
           },
-          "pos": "7",
+          "pos": "8",
           "stats": [
             {
               "id": "sv_pct",
@@ -1379,7 +1424,7 @@
             "name": "Нефтехимик",
             "location": "Нижнекамск"
           },
-          "pos": "8",
+          "pos": "9",
           "stats": [
             {
               "id": "sv_pct",
@@ -1424,7 +1469,7 @@
             "name": "Спартак",
             "location": "Москва"
           },
-          "pos": "9",
+          "pos": "10",
           "stats": [
             {
               "id": "sv_pct",
@@ -1451,51 +1496,6 @@
               "id": "w",
               "title": "Выигрыши",
               "val": 8.0,
-              "max": 17.0,
-              "leading": false
-            }
-          ]
-        },
-        {
-          "id": 22197,
-          "khl_id": 25400,
-          "name": "Исаев Даниил А.",
-          "image": "https://www.khl.ru/img/teamplayers_db/15551/25400.jpg",
-          "shirt_number": 92,
-          "role_key": "goaltender",
-          "team": {
-            "id": 26,
-            "khl_id": 1,
-            "name": "Локомотив",
-            "location": "Ярославль"
-          },
-          "pos": "10",
-          "stats": [
-            {
-              "id": "sv_pct",
-              "title": "Процент отраженных бросков",
-              "val": 92.6,
-              "max": 94.5,
-              "leading": true
-            },
-            {
-              "id": "gp",
-              "title": "Игры",
-              "val": 26.0,
-              "max": 29.0,
-              "leading": false
-            },
-            {
-              "id": "sv",
-              "title": "Отражено бросков",
-              "val": 537.0,
-              "max": 759.0,
-              "leading": false
-            },
-            {
-              "id": "w",
-              "title": "Выигрыши",
-              "val": 17.0,
               "max": 17.0,
               "leading": false
             }
@@ -2739,7 +2739,7 @@
             {
               "id": "sv",
               "title": "Отражено бросков",
-              "val": 567.0,
+              "val": 568.0,
               "max": 759.0,
               "leading": false
             }
@@ -6107,7 +6107,7 @@
             {
               "id": "sft_avg",
               "title": "Ср. смен за игру",
-              "val": 28.1,
+              "val": 28.0,
               "max": 29.3,
               "leading": false
             }
