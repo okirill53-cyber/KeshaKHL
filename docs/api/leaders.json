@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T10:51:16.711197+05:00",
+  "updated_at": "2026-12-10T02:07:25.192905+05:00",
   "source": "KHL Webcaster leaders_v2.json",
   "record_count": 14,
   "data": [
@@ -5846,7 +5846,7 @@
             {
               "id": "sft_avg",
               "title": "Ср. смен за игру",
-              "val": 27.0,
+              "val": 26.8,
               "max": 29.3,
               "leading": false
             }
@@ -6069,7 +6069,7 @@
             {
               "id": "sft_avg",
               "title": "Ср. смен за игру",
-              "val": 25.5,
+              "val": 25.2,
               "max": 29.3,
               "leading": false
             }

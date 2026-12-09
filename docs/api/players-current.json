@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T10:51:16.711197+05:00",
+  "updated_at": "2026-12-10T02:07:25.192905+05:00",
   "source": "KHL Webcaster players_v2_light.json",
   "record_count": 804,
   "data": [
@@ -382,7 +382,12 @@
       "khl_id": 41136,
       "image": "https://www.khl.ru/img/teamplayers_db/15556/41136.jpg",
       "name": "Баклашёв Никита",
-      "team": null
+      "team": {
+        "id": 24,
+        "khl_id": 29,
+        "name": "Сибирь",
+        "location": "Новосибирск"
+      }
     },
     {
       "id": 4497,
@@ -2211,7 +2216,7 @@
     },
     {
       "id": 48483,
-      "shirt_number": 22,
+      "shirt_number": 86,
       "khl_id": 43661,
       "image": "https://www.khl.ru/img/teamplayers_db/15546/43661.jpg",
       "name": "Дорошенко Михаил",
@@ -2443,7 +2448,12 @@
       "khl_id": 45163,
       "image": "https://www.khl.ru/img/teamplayers_db/15562/45163.jpg",
       "name": "Ермолов Даниил",
-      "team": null
+      "team": {
+        "id": 16,
+        "khl_id": 2,
+        "name": "ЦСКА",
+        "location": "Москва"
+      }
     },
     {
       "id": 19209,
@@ -4049,7 +4059,12 @@
       "khl_id": 35395,
       "image": "https://www.khl.ru/img/teamplayers_db/15546/35395.jpg",
       "name": "Кузьмин Григорий Д.",
-      "team": null
+      "team": {
+        "id": 12,
+        "khl_id": 54,
+        "name": "Амур",
+        "location": "Хабаровск"
+      }
     },
     {
       "id": 49368,
@@ -5007,7 +5022,12 @@
       "khl_id": 44300,
       "image": "https://www.khl.ru/img/teamplayers_db/15559/44300.jpg",
       "name": "Морилов Игорь",
-      "team": null
+      "team": {
+        "id": 22,
+        "khl_id": 26,
+        "name": "Торпедо",
+        "location": "Нижний Новгород"
+      }
     },
     {
       "id": 44299,
@@ -5266,12 +5286,7 @@
       "khl_id": 44082,
       "image": "https://www.khl.ru/img/teamplayers_db/15545/44082.jpg",
       "name": "Никитин Константин",
-      "team": {
-        "id": 40,
-        "khl_id": 53,
-        "name": "Ак Барс",
-        "location": "Казань"
-      }
+      "team": null
     },
     {
       "id": 32009,
@@ -7469,7 +7484,12 @@
       "khl_id": 45362,
       "image": "https://www.khl.ru/img/teamplayers_db/15556/45362.jpg",
       "name": "Сумароков Богдан",
-      "team": null
+      "team": {
+        "id": 24,
+        "khl_id": 29,
+        "name": "Сибирь",
+        "location": "Новосибирск"
+      }
     },
     {
       "id": 41227,
@@ -8109,7 +8129,12 @@
       "khl_id": 42087,
       "image": "https://www.khl.ru/img/teamplayers_db/15555/42087.jpg",
       "name": "Фомин Макар",
-      "team": null
+      "team": {
+        "id": 42,
+        "khl_id": 56,
+        "name": "Северсталь",
+        "location": "Череповец"
+      }
     },
     {
       "id": 50736,
