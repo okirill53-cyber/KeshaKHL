@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T23:33:10.293630+05:00",
+  "updated_at": "2026-12-09T10:51:16.711197+05:00",
   "source": "KHL Webcaster players_v2_light.json",
   "record_count": 804,
   "data": [
@@ -61,7 +61,12 @@
       "khl_id": 43281,
       "image": "https://www.khl.ru/img/teamplayers_db/15559/43281.jpg",
       "name": "Агафонов Максим",
-      "team": null
+      "team": {
+        "id": 22,
+        "khl_id": 26,
+        "name": "Торпедо",
+        "location": "Нижний Новгород"
+      }
     },
     {
       "id": 47627,
@@ -406,12 +411,7 @@
       "khl_id": 42735,
       "image": "https://www.khl.ru/img/teamplayers_db/15562/42735.jpg",
       "name": "Барак Дерек",
-      "team": {
-        "id": 16,
-        "khl_id": 2,
-        "name": "ЦСКА",
-        "location": "Москва"
-      }
+      "team": null
     },
     {
       "id": 30509,
@@ -3531,12 +3531,7 @@
       "khl_id": 44248,
       "image": "https://www.khl.ru/img/teamplayers_db/15558/44248.jpg",
       "name": "Комтуа Максим",
-      "team": {
-        "id": 18,
-        "khl_id": 7,
-        "name": "Спартак",
-        "location": "Москва"
-      }
+      "team": null
     },
     {
       "id": 9211,
@@ -7101,7 +7096,12 @@
       "khl_id": 45320,
       "image": "https://www.khl.ru/img/teamplayers_db/15559/45320.jpg",
       "name": "Скворцов Сергей А.",
-      "team": null
+      "team": {
+        "id": 22,
+        "khl_id": 26,
+        "name": "Торпедо",
+        "location": "Нижний Новгород"
+      }
     },
     {
       "id": 38315,
