@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T02:07:25.192905+05:00",
+  "updated_at": "2026-12-10T14:43:30.865247+05:00",
   "source": "KHL Webcaster players_v2_light.json",
   "record_count": 804,
   "data": [
@@ -5124,12 +5124,7 @@
       "khl_id": 24799,
       "image": "https://www.khl.ru/img/teamplayers_db/15560/24799.jpg",
       "name": "Мыльников Сергей И.",
-      "team": {
-        "id": 28,
-        "khl_id": 25,
-        "name": "Трактор",
-        "location": "Челябинск"
-      }
+      "team": null
     },
     {
       "id": 49624,
