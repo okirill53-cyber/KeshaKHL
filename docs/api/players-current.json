@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T14:43:30.865247+05:00",
+  "updated_at": "2026-12-11T10:54:13.741168+05:00",
   "source": "KHL Webcaster players_v2_light.json",
   "record_count": 804,
   "data": [
@@ -1009,7 +1009,12 @@
       "khl_id": 46287,
       "image": "https://www.khl.ru/img/teamplayers_db/15557/46287.jpg",
       "name": "Вайссбак Линус",
-      "team": null
+      "team": {
+        "id": 44,
+        "khl_id": 24,
+        "name": "СКА",
+        "location": "Санкт-Петербург"
+      }
     },
     {
       "id": 18399,
@@ -3347,7 +3352,12 @@
       "khl_id": 43489,
       "image": "https://www.khl.ru/img/teamplayers_db/15561/43489.jpg",
       "name": "Клеймёнов Матвей",
-      "team": null
+      "team": {
+        "id": 113,
+        "khl_id": 451,
+        "name": "ХК Сочи",
+        "location": "Сочи"
+      }
     },
     {
       "id": 37759,
@@ -3541,7 +3551,12 @@
       "khl_id": 44248,
       "image": "https://www.khl.ru/img/teamplayers_db/15558/44248.jpg",
       "name": "Комтуа Максим",
-      "team": null
+      "team": {
+        "id": 18,
+        "khl_id": 7,
+        "name": "Спартак",
+        "location": "Москва"
+      }
     },
     {
       "id": 9211,
@@ -3921,12 +3936,7 @@
       "khl_id": 46169,
       "image": "https://www.khl.ru/img/teamplayers_db/15552/46169.jpg",
       "name": "Кугаевский Дмитрий",
-      "team": {
-        "id": 30,
-        "khl_id": 37,
-        "name": "Металлург Мг",
-        "location": "Магнитогорск"
-      }
+      "team": null
     },
     {
       "id": 962,
@@ -8653,7 +8663,12 @@
       "khl_id": 40236,
       "image": "https://www.khl.ru/img/teamplayers_db/15562/40236.jpg",
       "name": "Чуркин Алексей",
-      "team": null
+      "team": {
+        "id": 16,
+        "khl_id": 2,
+        "name": "ЦСКА",
+        "location": "Москва"
+      }
     },
     {
       "id": 33493,
