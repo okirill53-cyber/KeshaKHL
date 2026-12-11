@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T10:54:13.741168+05:00",
+  "updated_at": "2026-12-12T04:36:02.303256+05:00",
   "source": "KHL Webcaster leaders_v2.json",
   "record_count": 14,
   "data": [
@@ -5696,19 +5696,57 @@
           ]
         },
         {
-          "id": 32001,
-          "khl_id": 29136,
-          "name": "Гуськов Матвей",
-          "image": "https://www.khl.ru/img/teamplayers_db/15561/29136.jpg",
-          "shirt_number": 77,
+          "id": 43575,
+          "khl_id": 44370,
+          "name": "Петан Николас",
+          "image": "https://www.khl.ru/img/teamplayers_db/15563/44370.jpg",
+          "shirt_number": 7,
           "role_key": "forward",
           "team": {
-            "id": 113,
-            "khl_id": 451,
-            "name": "ХК Сочи",
-            "location": "Сочи"
+            "id": 315,
+            "khl_id": 568,
+            "name": "Драконы",
+            "location": "Шанхай"
           },
           "pos": "9",
+          "stats": [
+            {
+              "id": "toi_avg",
+              "title": "Среднее время на льду за игру",
+              "val": 19,
+              "max": 20.0,
+              "leading": true
+            },
+            {
+              "id": "gp",
+              "title": "Игры",
+              "val": 26.0,
+              "max": 35.0,
+              "leading": false
+            },
+            {
+              "id": "sft_avg",
+              "title": "Ср. смен за игру",
+              "val": 21.2,
+              "max": 26.9,
+              "leading": false
+            }
+          ]
+        },
+        {
+          "id": 27301,
+          "khl_id": 16657,
+          "name": "Яшкин Дмитрий",
+          "image": "https://www.khl.ru/img/teamplayers_db/15563/16657.jpg",
+          "shirt_number": 23,
+          "role_key": "forward",
+          "team": {
+            "id": 315,
+            "khl_id": 568,
+            "name": "Драконы",
+            "location": "Шанхай"
+          },
+          "pos": "10",
           "stats": [
             {
               "id": "toi_avg",
@@ -5727,45 +5765,7 @@
             {
               "id": "sft_avg",
               "title": "Ср. смен за игру",
-              "val": 23.6,
-              "max": 26.9,
-              "leading": false
-            }
-          ]
-        },
-        {
-          "id": 35963,
-          "khl_id": 41865,
-          "name": "Родуолд Джек",
-          "image": "https://www.khl.ru/img/teamplayers_db/15554/41865.jpg",
-          "shirt_number": 21,
-          "role_key": "forward",
-          "team": {
-            "id": 32,
-            "khl_id": 38,
-            "name": "Салават Юлаев",
-            "location": "Уфа"
-          },
-          "pos": "10",
-          "stats": [
-            {
-              "id": "toi_avg",
-              "title": "Среднее время на льду за игру",
-              "val": 19,
-              "max": 20.0,
-              "leading": true
-            },
-            {
-              "id": "gp",
-              "title": "Игры",
-              "val": 30.0,
-              "max": 35.0,
-              "leading": false
-            },
-            {
-              "id": "sft_avg",
-              "title": "Ср. смен за игру",
-              "val": 21.9,
+              "val": 20.7,
               "max": 26.9,
               "leading": false
             }
