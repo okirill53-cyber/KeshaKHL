@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T04:36:02.303256+05:00",
+  "updated_at": "2026-12-13T10:58:33.611978+05:00",
   "source": "KHL Webcaster players_v2_light.json",
   "record_count": 804,
   "data": [
@@ -275,7 +275,12 @@
       "khl_id": 39787,
       "image": "https://www.khl.ru/img/teamplayers_db/15553/39787.jpg",
       "name": "Андрейченко Виктор",
-      "team": null
+      "team": {
+        "id": 36,
+        "khl_id": 71,
+        "name": "Нефтехимик",
+        "location": "Нижнекамск"
+      }
     },
     {
       "id": 44735,
@@ -2531,12 +2536,7 @@
       "khl_id": 31508,
       "image": "https://www.khl.ru/img/teamplayers_db/15549/31508.jpg",
       "name": "Жеренко Вадим",
-      "team": {
-        "id": 8,
-        "khl_id": 719,
-        "name": "Динамо М",
-        "location": "Москва"
-      }
+      "team": null
     },
     {
       "id": 39843,
@@ -2936,7 +2936,12 @@
       "khl_id": 42453,
       "image": "https://www.khl.ru/img/teamplayers_db/15560/42453.jpg",
       "name": "Исаков Ярослав",
-      "team": null
+      "team": {
+        "id": 28,
+        "khl_id": 25,
+        "name": "Трактор",
+        "location": "Челябинск"
+      }
     },
     {
       "id": 43551,
@@ -3640,7 +3645,12 @@
       "khl_id": 35732,
       "image": "https://www.khl.ru/img/teamplayers_db/15561/35732.jpg",
       "name": "Коростелёв Максим",
-      "team": null
+      "team": {
+        "id": 113,
+        "khl_id": 451,
+        "name": "ХК Сочи",
+        "location": "Сочи"
+      }
     },
     {
       "id": 28841,
@@ -4487,7 +4497,12 @@
       "khl_id": 42536,
       "image": "https://www.khl.ru/img/teamplayers_db/15551/42536.jpg",
       "name": "Магомедсултанов Ильяс",
-      "team": null
+      "team": {
+        "id": 26,
+        "khl_id": 1,
+        "name": "Локомотив",
+        "location": "Ярославль"
+      }
     },
     {
       "id": 50404,
@@ -5149,7 +5164,12 @@
       "khl_id": 24799,
       "image": "https://www.khl.ru/img/teamplayers_db/15560/24799.jpg",
       "name": "Мыльников Сергей И.",
-      "team": null
+      "team": {
+        "id": 28,
+        "khl_id": 25,
+        "name": "Трактор",
+        "location": "Челябинск"
+      }
     },
     {
       "id": 49624,
@@ -7243,7 +7263,12 @@
       "khl_id": 39515,
       "image": "https://www.khl.ru/img/teamplayers_db/15552/39515.jpg",
       "name": "Смолин Александр С.",
-      "team": null
+      "team": {
+        "id": 30,
+        "khl_id": 37,
+        "name": "Металлург Мг",
+        "location": "Магнитогорск"
+      }
     },
     {
       "id": 47299,
@@ -8044,7 +8069,12 @@
       "khl_id": 42814,
       "image": "https://www.khl.ru/img/teamplayers_db/15560/42814.jpg",
       "name": "Федосеев Ярослав",
-      "team": null
+      "team": {
+        "id": 28,
+        "khl_id": 25,
+        "name": "Трактор",
+        "location": "Челябинск"
+      }
     },
     {
       "id": 4785,
@@ -8377,7 +8407,12 @@
       "khl_id": 40421,
       "image": "https://www.khl.ru/img/teamplayers_db/15553/40421.jpg",
       "name": "Хоружев Никита",
-      "team": null
+      "team": {
+        "id": 36,
+        "khl_id": 71,
+        "name": "Нефтехимик",
+        "location": "Нижнекамск"
+      }
     },
     {
       "id": 1610,
