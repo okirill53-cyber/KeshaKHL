@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T02:43:02.087656+05:00",
+  "updated_at": "2026-12-14T19:13:04.093299+05:00",
   "source": "KHL Webcaster leaders_v2.json",
   "record_count": 14,
   "data": [
@@ -5217,7 +5217,12 @@
           "image": "https://www.khl.ru/img/teamplayers_db/15561/18974.jpg",
           "shirt_number": 74,
           "role_key": "defensemen",
-          "team": null,
+          "team": {
+            "id": 113,
+            "khl_id": 451,
+            "name": "ХК Сочи",
+            "location": "Сочи"
+          },
           "pos": "5",
           "stats": [
             {
@@ -5897,12 +5902,7 @@
           "image": "https://www.khl.ru/img/teamplayers_db/15555/43034.jpg",
           "shirt_number": 8,
           "role_key": "defensemen",
-          "team": {
-            "id": 42,
-            "khl_id": 56,
-            "name": "Северсталь",
-            "location": "Череповец"
-          },
+          "team": null,
           "pos": "4",
           "stats": [
             {
