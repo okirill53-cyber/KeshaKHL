@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T19:13:04.093299+05:00",
+  "updated_at": "2026-12-15T17:02:04.938031+05:00",
   "source": "KHL Webcaster leaders_v2.json",
   "record_count": 14,
   "data": [
@@ -1153,7 +1153,12 @@
           "image": "https://www.khl.ru/img/teamplayers_db/15556/21516.jpg",
           "shirt_number": 33,
           "role_key": "goaltender",
-          "team": null,
+          "team": {
+            "id": 24,
+            "khl_id": 29,
+            "name": "Сибирь",
+            "location": "Новосибирск"
+          },
           "pos": "3",
           "stats": [
             {
@@ -2846,7 +2851,12 @@
           "image": "https://www.khl.ru/img/teamplayers_db/15556/21516.jpg",
           "shirt_number": 33,
           "role_key": "goaltender",
-          "team": null,
+          "team": {
+            "id": 24,
+            "khl_id": 29,
+            "name": "Сибирь",
+            "location": "Новосибирск"
+          },
           "pos": "10",
           "stats": [
             {
@@ -3841,7 +3851,12 @@
           "image": "https://www.khl.ru/img/teamplayers_db/15554/35352.jpg",
           "shirt_number": 35,
           "role_key": "goaltender",
-          "team": null,
+          "team": {
+            "id": 32,
+            "khl_id": 38,
+            "name": "Салават Юлаев",
+            "location": "Уфа"
+          },
           "pos": "2",
           "stats": [
             {
@@ -5446,7 +5461,12 @@
           "image": "https://www.khl.ru/img/teamplayers_db/15554/44032.jpg",
           "shirt_number": 56,
           "role_key": "forward",
-          "team": null,
+          "team": {
+            "id": 32,
+            "khl_id": 38,
+            "name": "Салават Юлаев",
+            "location": "Уфа"
+          },
           "pos": "2",
           "stats": [
             {
