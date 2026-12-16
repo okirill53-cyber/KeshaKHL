@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T10:58:19.875816+05:00",
+  "updated_at": "2026-12-16T22:17:28.564392+05:00",
   "source": "KHL Webcaster leaders_v2.json",
   "record_count": 14,
   "data": [
@@ -2819,7 +2819,7 @@
               "max": 3.39,
               "leading": true,
               "min": 1.5,
-              "show_label": true
+              "show_label": false
             },
             {
               "id": "gp",
@@ -6096,6 +6096,44 @@
           ]
         },
         {
+          "id": 47267,
+          "khl_id": 45586,
+          "name": "Масси Джейк",
+          "image": "https://www.khl.ru/img/teamplayers_db/15547/45586.jpg",
+          "shirt_number": 2,
+          "role_key": "defensemen",
+          "team": {
+            "id": 46,
+            "khl_id": 198,
+            "name": "Барыс",
+            "location": "Астана"
+          },
+          "pos": "9",
+          "stats": [
+            {
+              "id": "toi_avg",
+              "title": "Среднее время на льду за игру",
+              "val": 22,
+              "max": 24.0,
+              "leading": true
+            },
+            {
+              "id": "gp",
+              "title": "Игры",
+              "val": 35.0,
+              "max": 36.0,
+              "leading": false
+            },
+            {
+              "id": "sft_avg",
+              "title": "Ср. смен за игру",
+              "val": 28.0,
+              "max": 29.4,
+              "leading": false
+            }
+          ]
+        },
+        {
           "id": 5563,
           "khl_id": 20521,
           "name": "Лямкин Никита",
@@ -6108,7 +6146,7 @@
             "name": "Ак Барс",
             "location": "Казань"
           },
-          "pos": "9",
+          "pos": "10",
           "stats": [
             {
               "id": "toi_avg",
@@ -6128,44 +6166,6 @@
               "id": "sft_avg",
               "title": "Ср. смен за игру",
               "val": 25.5,
-              "max": 29.4,
-              "leading": false
-            }
-          ]
-        },
-        {
-          "id": 29985,
-          "khl_id": 39679,
-          "name": "Менелл Бреннан",
-          "image": "https://www.khl.ru/img/teamplayers_db/15563/39679.jpg",
-          "shirt_number": 27,
-          "role_key": "defensemen",
-          "team": {
-            "id": 315,
-            "khl_id": 568,
-            "name": "Драконы",
-            "location": "Шанхай"
-          },
-          "pos": "10",
-          "stats": [
-            {
-              "id": "toi_avg",
-              "title": "Среднее время на льду за игру",
-              "val": 21,
-              "max": 24.0,
-              "leading": true
-            },
-            {
-              "id": "gp",
-              "title": "Игры",
-              "val": 32.0,
-              "max": 36.0,
-              "leading": false
-            },
-            {
-              "id": "sft_avg",
-              "title": "Ср. смен за игру",
-              "val": 23.7,
               "max": 29.4,
               "leading": false
             }

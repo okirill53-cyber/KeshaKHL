@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-16T10:58:19.875816+05:00",
+  "updated_at": "2026-12-16T22:17:28.564392+05:00",
   "source": "KHL Webcaster players_v2_light.json",
-  "record_count": 815,
+  "record_count": 816,
   "data": [
     {
       "id": 50788,
@@ -511,7 +511,12 @@
       "khl_id": 42511,
       "image": "https://www.khl.ru/img/teamplayers_db/15548/42511.jpg",
       "name": "Белкин Богдан",
-      "team": null
+      "team": {
+        "id": 38,
+        "khl_id": 207,
+        "name": "Динамо Мн",
+        "location": "Минск"
+      }
     },
     {
       "id": 25833,
@@ -1378,12 +1383,7 @@
       "khl_id": 42279,
       "image": "https://www.khl.ru/img/teamplayers_db/15556/42279.jpg",
       "name": "Габдрахманов Денис",
-      "team": {
-        "id": 24,
-        "khl_id": 29,
-        "name": "Сибирь",
-        "location": "Новосибирск"
-      }
+      "team": null
     },
     {
       "id": 48499,
@@ -2042,6 +2042,19 @@
       "image": "https://www.khl.ru/img/teamplayers_db/15559/40284.jpg",
       "name": "Дагестанский Дмитрий",
       "team": null
+    },
+    {
+      "id": 680,
+      "shirt_number": 63,
+      "khl_id": 14590,
+      "image": "https://www.khl.ru/img/teamplayers_db/15545/14590.jpg",
+      "name": "Дадонов Евгений А.",
+      "team": {
+        "id": 40,
+        "khl_id": 53,
+        "name": "Ак Барс",
+        "location": "Казань"
+      }
     },
     {
       "id": 50792,
@@ -2974,12 +2987,7 @@
       "khl_id": 44425,
       "image": "https://www.khl.ru/img/teamplayers_db/15542/44425.jpg",
       "name": "Ивченко Дмитрий",
-      "team": {
-        "id": 10,
-        "khl_id": 34,
-        "name": "Авангард",
-        "location": "Омск"
-      }
+      "team": null
     },
     {
       "id": 5691,
@@ -3932,7 +3940,7 @@
     },
     {
       "id": 5707,
-      "shirt_number": 11,
+      "shirt_number": 19,
       "khl_id": 17903,
       "image": "https://www.khl.ru/img/teamplayers_db/15556/17903.jpg",
       "name": "Кошелев Семён",
@@ -4196,7 +4204,7 @@
     },
     {
       "id": 42143,
-      "shirt_number": 56,
+      "shirt_number": 59,
       "khl_id": 35395,
       "image": "https://www.khl.ru/img/teamplayers_db/15546/35395.jpg",
       "name": "Кузьмин Григорий Д.",
@@ -4749,7 +4757,12 @@
       "khl_id": 44700,
       "image": "https://www.khl.ru/img/teamplayers_db/15548/44700.jpg",
       "name": "Маманович Тимофей",
-      "team": null
+      "team": {
+        "id": 38,
+        "khl_id": 207,
+        "name": "Динамо Мн",
+        "location": "Минск"
+      }
     },
     {
       "id": 4445,
@@ -5442,7 +5455,12 @@
       "khl_id": 44082,
       "image": "https://www.khl.ru/img/teamplayers_db/15545/44082.jpg",
       "name": "Никитин Константин",
-      "team": null
+      "team": {
+        "id": 40,
+        "khl_id": 53,
+        "name": "Ак Барс",
+        "location": "Казань"
+      }
     },
     {
       "id": 32009,
@@ -6937,12 +6955,7 @@
       "khl_id": 42471,
       "image": "https://www.khl.ru/img/teamplayers_db/15548/42471.jpg",
       "name": "Салыго Николай",
-      "team": {
-        "id": 38,
-        "khl_id": 207,
-        "name": "Динамо Мн",
-        "location": "Минск"
-      }
+      "team": null
     },
     {
       "id": 4953,
@@ -8922,12 +8935,7 @@
       "khl_id": 43488,
       "image": "https://www.khl.ru/img/teamplayers_db/15548/43488.jpg",
       "name": "Чухраев Арсений",
-      "team": {
-        "id": 38,
-        "khl_id": 207,
-        "name": "Динамо Мн",
-        "location": "Минск"
-      }
+      "team": null
     },
     {
       "id": 50692,
