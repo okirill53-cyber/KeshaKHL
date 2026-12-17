@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T18:10:30.778479+05:00",
+  "updated_at": "2026-12-18T00:46:06.457035+05:00",
   "source": "KHL Webcaster teams_v2.json",
   "record_count": 22,
   "data": [
@@ -18,19 +18,6 @@
     },
     {
       "team": {
-        "id": 30,
-        "khl_id": 37,
-        "name": "Металлург Мг",
-        "location": "Магнитогорск",
-        "image": "https://thumbs.webcaster.pro/rec-2-4.webcaster.pro/fc/sdc/team_pics/30/original/metallurg_mg_2020__200x200.png",
-        "division": "Дивизион Харламова",
-        "division_key": "kharlamov",
-        "conference": "Конференция «Восток»",
-        "conference_key": "east"
-      }
-    },
-    {
-      "team": {
         "id": 26,
         "khl_id": 1,
         "name": "Локомотив",
@@ -40,6 +27,19 @@
         "division_key": "tarasov",
         "conference": "Конференция «Запад»",
         "conference_key": "west"
+      }
+    },
+    {
+      "team": {
+        "id": 30,
+        "khl_id": 37,
+        "name": "Металлург Мг",
+        "location": "Магнитогорск",
+        "image": "https://thumbs.webcaster.pro/rec-2-4.webcaster.pro/fc/sdc/team_pics/30/original/metallurg_mg_2020__200x200.png",
+        "division": "Дивизион Харламова",
+        "division_key": "kharlamov",
+        "conference": "Конференция «Восток»",
+        "conference_key": "east"
       }
     },
     {
@@ -122,6 +122,19 @@
     },
     {
       "team": {
+        "id": 28,
+        "khl_id": 25,
+        "name": "Трактор",
+        "location": "Челябинск",
+        "image": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdb/team_pics/28/original/traktor_2020__200x200.png",
+        "division": "Дивизион Харламова",
+        "division_key": "kharlamov",
+        "conference": "Конференция «Восток»",
+        "conference_key": "east"
+      }
+    },
+    {
+      "team": {
         "id": 56,
         "khl_id": 190,
         "name": "Автомобилист",
@@ -135,13 +148,13 @@
     },
     {
       "team": {
-        "id": 28,
-        "khl_id": 25,
-        "name": "Трактор",
-        "location": "Челябинск",
-        "image": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdb/team_pics/28/original/traktor_2020__200x200.png",
-        "division": "Дивизион Харламова",
-        "division_key": "kharlamov",
+        "id": 12,
+        "khl_id": 54,
+        "name": "Амур",
+        "location": "Хабаровск",
+        "image": "https://thumbs.webcaster.pro/rec-2-2.webcaster.pro/fc/sdc/team_pics/12/original/amur_2015__200x200.png",
+        "division": "Дивизион Чернышева",
+        "division_key": "chernyshev",
         "conference": "Конференция «Восток»",
         "conference_key": "east"
       }
@@ -174,15 +187,15 @@
     },
     {
       "team": {
-        "id": 12,
-        "khl_id": 54,
-        "name": "Амур",
-        "location": "Хабаровск",
-        "image": "https://thumbs.webcaster.pro/rec-2-2.webcaster.pro/fc/sdc/team_pics/12/original/amur_2015__200x200.png",
-        "division": "Дивизион Чернышева",
-        "division_key": "chernyshev",
-        "conference": "Конференция «Восток»",
-        "conference_key": "east"
+        "id": 44,
+        "khl_id": 24,
+        "name": "СКА",
+        "location": "Санкт-Петербург",
+        "image": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdd/team_pics/44/original/SKA_logo_2025_RU_200x200_NEW.png",
+        "division": "Дивизион Боброва",
+        "division_key": "bobrov",
+        "conference": "Конференция «Запад»",
+        "conference_key": "west"
       }
     },
     {
@@ -209,19 +222,6 @@
         "division_key": "chernyshev",
         "conference": "Конференция «Восток»",
         "conference_key": "east"
-      }
-    },
-    {
-      "team": {
-        "id": 44,
-        "khl_id": 24,
-        "name": "СКА",
-        "location": "Санкт-Петербург",
-        "image": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdd/team_pics/44/original/SKA_logo_2025_RU_200x200_NEW.png",
-        "division": "Дивизион Боброва",
-        "division_key": "bobrov",
-        "conference": "Конференция «Запад»",
-        "conference_key": "west"
       }
     },
     {

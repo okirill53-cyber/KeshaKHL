@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17T18:10:30.778479+05:00",
+  "updated_at": "2026-12-18T00:46:06.457035+05:00",
   "source": "KHL Webcaster players_v2_light.json",
-  "record_count": 818,
+  "record_count": 820,
   "data": [
     {
       "id": 50788,
@@ -978,12 +978,7 @@
       "khl_id": 32951,
       "image": "https://www.khl.ru/img/teamplayers_db/15545/32951.jpg",
       "name": "Быков Максим Дм.",
-      "team": {
-        "id": 40,
-        "khl_id": 53,
-        "name": "Ак Барс",
-        "location": "Казань"
-      }
+      "team": null
     },
     {
       "id": 33881,
@@ -1677,6 +1672,19 @@
       "image": "https://www.khl.ru/img/teamplayers_db/15556/43049.jpg",
       "name": "Гордеев Фёдор",
       "team": null
+    },
+    {
+      "id": 50924,
+      "shirt_number": 54,
+      "khl_id": 43522,
+      "image": "https://www.khl.ru/img/teamplayers_db/15557/43522.jpg",
+      "name": "Горохов Савелий",
+      "team": {
+        "id": 44,
+        "khl_id": 24,
+        "name": "СКА",
+        "location": "Санкт-Петербург"
+      }
     },
     {
       "id": 44243,
@@ -2977,7 +2985,12 @@
       "khl_id": 44425,
       "image": "https://www.khl.ru/img/teamplayers_db/15542/44425.jpg",
       "name": "Ивченко Дмитрий",
-      "team": null
+      "team": {
+        "id": 10,
+        "khl_id": 34,
+        "name": "Авангард",
+        "location": "Омск"
+      }
     },
     {
       "id": 5691,
@@ -3778,12 +3791,7 @@
       "khl_id": 41566,
       "image": "https://www.khl.ru/img/teamplayers_db/15557/41566.jpg",
       "name": "Короткий Матвей",
-      "team": {
-        "id": 44,
-        "khl_id": 24,
-        "name": "СКА",
-        "location": "Санкт-Петербург"
-      }
+      "team": null
     },
     {
       "id": 27045,
@@ -4988,6 +4996,19 @@
       }
     },
     {
+      "id": 34661,
+      "shirt_number": 70,
+      "khl_id": 33119,
+      "image": "https://www.khl.ru/img/teamplayers_db/15465/33119.jpg",
+      "name": "Миллер Никита",
+      "team": {
+        "id": 16,
+        "khl_id": 2,
+        "name": "ЦСКА",
+        "location": "Москва"
+      }
+    },
+    {
       "id": 49928,
       "shirt_number": 12,
       "khl_id": 46488,
@@ -5374,12 +5395,7 @@
       "khl_id": 40668,
       "image": "https://www.khl.ru/img/teamplayers_db/15557/40668.jpg",
       "name": "Недопёкин Никита",
-      "team": {
-        "id": 44,
-        "khl_id": 24,
-        "name": "СКА",
-        "location": "Санкт-Петербург"
-      }
+      "team": null
     },
     {
       "id": 5975,
@@ -6575,12 +6591,7 @@
       "khl_id": 38376,
       "image": "https://www.khl.ru/img/teamplayers_db/15542/38376.jpg",
       "name": "Рейнгардт Илья",
-      "team": {
-        "id": 10,
-        "khl_id": 34,
-        "name": "Авангард",
-        "location": "Омск"
-      }
+      "team": null
     },
     {
       "id": 38295,
@@ -6690,12 +6701,7 @@
       "khl_id": 39113,
       "image": "https://www.khl.ru/img/teamplayers_db/15557/39113.jpg",
       "name": "Романов Владислав Ю.",
-      "team": {
-        "id": 44,
-        "khl_id": 24,
-        "name": "СКА",
-        "location": "Санкт-Петербург"
-      }
+      "team": null
     },
     {
       "id": 16811,
@@ -7041,12 +7047,7 @@
       "khl_id": 39449,
       "image": "https://www.khl.ru/img/teamplayers_db/15557/39449.jpg",
       "name": "Саранчук Глеб",
-      "team": {
-        "id": 44,
-        "khl_id": 24,
-        "name": "СКА",
-        "location": "Санкт-Петербург"
-      }
+      "team": null
     },
     {
       "id": 50272,
