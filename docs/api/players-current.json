@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T05:08:10.703945+05:00",
+  "updated_at": "2026-12-17T10:55:52.913832+05:00",
   "source": "KHL Webcaster players_v2_light.json",
   "record_count": 817,
   "data": [
@@ -3945,7 +3945,7 @@
       "id": 5707,
       "shirt_number": 19,
       "khl_id": 17903,
-      "image": "https://www.khl.ru/img/teamplayers_db/15556/17903.jpg",
+      "image": "https://www.khl.ru/img/teamplayers_db/15553/17903.jpg",
       "name": "Кошелев Семён",
       "team": {
         "id": 36,
@@ -4209,7 +4209,7 @@
       "id": 42143,
       "shirt_number": 59,
       "khl_id": 35395,
-      "image": "https://www.khl.ru/img/teamplayers_db/15546/35395.jpg",
+      "image": "https://www.khl.ru/img/teamplayers_db/15555/35395.jpg",
       "name": "Кузьмин Григорий Д.",
       "team": {
         "id": 42,
