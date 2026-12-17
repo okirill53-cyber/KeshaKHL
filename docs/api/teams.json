@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T22:17:28.564392+05:00",
+  "updated_at": "2026-12-17T05:08:10.703945+05:00",
   "source": "KHL Webcaster teams_v2.json",
   "record_count": 22,
   "data": [
@@ -148,6 +148,19 @@
     },
     {
       "team": {
+        "id": 38,
+        "khl_id": 207,
+        "name": "Динамо Мн",
+        "location": "Минск",
+        "image": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdc/team_pics/38/original/dinamo_mn_2019_alternative__200x200.png",
+        "division": "Дивизион Тарасова",
+        "division_key": "tarasov",
+        "conference": "Конференция «Запад»",
+        "conference_key": "west"
+      }
+    },
+    {
+      "team": {
         "id": 32,
         "khl_id": 38,
         "name": "Салават Юлаев",
@@ -174,15 +187,15 @@
     },
     {
       "team": {
-        "id": 38,
-        "khl_id": 207,
-        "name": "Динамо Мн",
-        "location": "Минск",
-        "image": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdc/team_pics/38/original/dinamo_mn_2019_alternative__200x200.png",
-        "division": "Дивизион Тарасова",
-        "division_key": "tarasov",
-        "conference": "Конференция «Запад»",
-        "conference_key": "west"
+        "id": 40,
+        "khl_id": 53,
+        "name": "Ак Барс",
+        "location": "Казань",
+        "image": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdc/team_pics/40/original/ak_bars_2022__200x200.png",
+        "division": "Дивизион Харламова",
+        "division_key": "kharlamov",
+        "conference": "Конференция «Восток»",
+        "conference_key": "east"
       }
     },
     {
@@ -209,19 +222,6 @@
         "division_key": "bobrov",
         "conference": "Конференция «Запад»",
         "conference_key": "west"
-      }
-    },
-    {
-      "team": {
-        "id": 40,
-        "khl_id": 53,
-        "name": "Ак Барс",
-        "location": "Казань",
-        "image": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdc/team_pics/40/original/ak_bars_2022__200x200.png",
-        "division": "Дивизион Харламова",
-        "division_key": "kharlamov",
-        "conference": "Конференция «Восток»",
-        "conference_key": "east"
       }
     },
     {

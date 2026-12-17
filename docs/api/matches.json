@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T22:17:28.564392+05:00",
+  "updated_at": "2026-12-17T05:08:10.703945+05:00",
   "source": "KHL Webcaster events_v2",
   "season": 2027,
   "count": 748,
@@ -3050,7 +3050,7 @@
       "home": "Динамо Мн",
       "away": "Северсталь",
       "name": "Динамо Мн — Северсталь",
-      "status": "in_progress"
+      "status": "finished"
     },
     {
       "id": "3001587",
@@ -3058,7 +3058,7 @@
       "home": "Ак Барс",
       "away": "Салават Юлаев",
       "name": "Ак Барс — Салават Юлаев",
-      "status": "in_progress"
+      "status": "finished"
     },
     {
       "id": "3001599",

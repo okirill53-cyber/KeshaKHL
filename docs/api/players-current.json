@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-16T22:17:28.564392+05:00",
+  "updated_at": "2026-12-17T05:08:10.703945+05:00",
   "source": "KHL Webcaster players_v2_light.json",
-  "record_count": 816,
+  "record_count": 817,
   "data": [
     {
       "id": 50788,
@@ -291,12 +291,7 @@
       "khl_id": 44296,
       "image": "https://www.khl.ru/img/teamplayers_db/15559/44296.jpg",
       "name": "Анисимов Алексей С.",
-      "team": {
-        "id": 22,
-        "khl_id": 26,
-        "name": "Торпедо",
-        "location": "Нижний Новгород"
-      }
+      "team": null
     },
     {
       "id": 41191,
@@ -2232,12 +2227,7 @@
       "khl_id": 31961,
       "image": "https://www.khl.ru/img/teamplayers_db/15547/31961.jpg",
       "name": "Диханбек Мади",
-      "team": {
-        "id": 46,
-        "khl_id": 198,
-        "name": "Барыс",
-        "location": "Астана"
-      }
+      "team": null
     },
     {
       "id": 18997,
@@ -2846,7 +2836,12 @@
       "khl_id": 41378,
       "image": "https://www.khl.ru/img/teamplayers_db/15543/41378.jpg",
       "name": "Зинаддин Лоренс",
-      "team": null
+      "team": {
+        "id": 56,
+        "khl_id": 190,
+        "name": "Автомобилист",
+        "location": "Екатеринбург"
+      }
     },
     {
       "id": 34573,
@@ -3513,6 +3508,14 @@
       }
     },
     {
+      "id": 50920,
+      "shirt_number": 72,
+      "khl_id": 46380,
+      "image": "https://www.khl.ru/img/teamplayers_db/15549/46380.jpg",
+      "name": "Князев Глеб",
+      "team": null
+    },
+    {
       "id": 35709,
       "shirt_number": 60,
       "khl_id": 40354,
@@ -3945,10 +3948,10 @@
       "image": "https://www.khl.ru/img/teamplayers_db/15556/17903.jpg",
       "name": "Кошелев Семён",
       "team": {
-        "id": 24,
-        "khl_id": 29,
-        "name": "Сибирь",
-        "location": "Новосибирск"
+        "id": 36,
+        "khl_id": 71,
+        "name": "Нефтехимик",
+        "location": "Нижнекамск"
       }
     },
     {
@@ -4209,10 +4212,10 @@
       "image": "https://www.khl.ru/img/teamplayers_db/15546/35395.jpg",
       "name": "Кузьмин Григорий Д.",
       "team": {
-        "id": 12,
-        "khl_id": 54,
-        "name": "Амур",
-        "location": "Хабаровск"
+        "id": 42,
+        "khl_id": 56,
+        "name": "Северсталь",
+        "location": "Череповец"
       }
     },
     {
@@ -4956,7 +4959,12 @@
       "khl_id": 41966,
       "image": "https://www.khl.ru/img/teamplayers_db/15549/41966.jpg",
       "name": "Меркли Ник",
-      "team": null
+      "team": {
+        "id": 8,
+        "khl_id": 719,
+        "name": "Динамо М",
+        "location": "Москва"
+      }
     },
     {
       "id": 44959,
@@ -5708,12 +5716,7 @@
       "khl_id": 42941,
       "image": "https://www.khl.ru/img/teamplayers_db/15547/42941.jpg",
       "name": "Оразов Бейбарыс",
-      "team": {
-        "id": 46,
-        "khl_id": 198,
-        "name": "Барыс",
-        "location": "Астана"
-      }
+      "team": null
     },
     {
       "id": 16431,
@@ -5935,12 +5938,7 @@
       "khl_id": 32987,
       "image": "https://www.khl.ru/img/teamplayers_db/15558/32987.jpg",
       "name": "Пашин Александр",
-      "team": {
-        "id": 18,
-        "khl_id": 7,
-        "name": "Спартак",
-        "location": "Москва"
-      }
+      "team": null
     },
     {
       "id": 21937,
@@ -6454,7 +6452,12 @@
       "khl_id": 44301,
       "image": "https://www.khl.ru/img/teamplayers_db/15559/44301.jpg",
       "name": "Пугачёв Глеб",
-      "team": null
+      "team": {
+        "id": 22,
+        "khl_id": 26,
+        "name": "Торпедо",
+        "location": "Нижний Новгород"
+      }
     },
     {
       "id": 50136,
@@ -7407,12 +7410,7 @@
       "khl_id": 46425,
       "image": "https://www.khl.ru/img/teamplayers_db/15563/46425.jpg",
       "name": "Смит Дживани",
-      "team": {
-        "id": 315,
-        "khl_id": 568,
-        "name": "Драконы",
-        "location": "Шанхай"
-      }
+      "team": null
     },
     {
       "id": 47295,
@@ -8017,7 +8015,12 @@
       "khl_id": 39262,
       "image": "https://www.khl.ru/img/teamplayers_db/15543/39262.jpg",
       "name": "Тулинов Никита",
-      "team": null
+      "team": {
+        "id": 56,
+        "khl_id": 190,
+        "name": "Автомобилист",
+        "location": "Екатеринбург"
+      }
     },
     {
       "id": 31993,
