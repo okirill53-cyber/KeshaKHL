@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T22:43:38.890569+05:00",
+  "updated_at": "2026-12-19T03:01:42.031982+05:00",
   "source": "KHL Webcaster teams_v2.json",
   "record_count": 22,
   "data": [
@@ -96,19 +96,6 @@
     },
     {
       "team": {
-        "id": 18,
-        "khl_id": 7,
-        "name": "Спартак",
-        "location": "Москва",
-        "image": "https://thumbs.webcaster.pro/rec-2-19.webcaster.pro/fc/sdc2/team_pics/18/original/spartak_2015__200x200.png",
-        "division": "Дивизион Боброва",
-        "division_key": "bobrov",
-        "conference": "Конференция «Запад»",
-        "conference_key": "west"
-      }
-    },
-    {
-      "team": {
         "id": 36,
         "khl_id": 71,
         "name": "Нефтехимик",
@@ -118,6 +105,19 @@
         "division_key": "kharlamov",
         "conference": "Конференция «Восток»",
         "conference_key": "east"
+      }
+    },
+    {
+      "team": {
+        "id": 18,
+        "khl_id": 7,
+        "name": "Спартак",
+        "location": "Москва",
+        "image": "https://thumbs.webcaster.pro/rec-2-19.webcaster.pro/fc/sdc2/team_pics/18/original/spartak_2015__200x200.png",
+        "division": "Дивизион Боброва",
+        "division_key": "bobrov",
+        "conference": "Конференция «Запад»",
+        "conference_key": "west"
       }
     },
     {
@@ -187,19 +187,6 @@
     },
     {
       "team": {
-        "id": 44,
-        "khl_id": 24,
-        "name": "СКА",
-        "location": "Санкт-Петербург",
-        "image": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdd/team_pics/44/original/SKA_logo_2025_RU_200x200_NEW.png",
-        "division": "Дивизион Боброва",
-        "division_key": "bobrov",
-        "conference": "Конференция «Запад»",
-        "conference_key": "west"
-      }
-    },
-    {
-      "team": {
         "id": 40,
         "khl_id": 53,
         "name": "Ак Барс",
@@ -209,6 +196,19 @@
         "division_key": "kharlamov",
         "conference": "Конференция «Восток»",
         "conference_key": "east"
+      }
+    },
+    {
+      "team": {
+        "id": 44,
+        "khl_id": 24,
+        "name": "СКА",
+        "location": "Санкт-Петербург",
+        "image": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdd/team_pics/44/original/SKA_logo_2025_RU_200x200_NEW.png",
+        "division": "Дивизион Боброва",
+        "division_key": "bobrov",
+        "conference": "Конференция «Запад»",
+        "conference_key": "west"
       }
     },
     {
