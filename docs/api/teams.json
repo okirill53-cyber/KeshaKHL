@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T14:40:05.136152+05:00",
+  "updated_at": "2026-12-18T22:43:38.890569+05:00",
   "source": "KHL Webcaster teams_v2.json",
   "record_count": 22,
   "data": [
@@ -83,6 +83,19 @@
     },
     {
       "team": {
+        "id": 42,
+        "khl_id": 56,
+        "name": "Северсталь",
+        "location": "Череповец",
+        "image": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdc/team_pics/42/original/severstal_2021__200x200.png",
+        "division": "Дивизион Тарасова",
+        "division_key": "tarasov",
+        "conference": "Конференция «Запад»",
+        "conference_key": "west"
+      }
+    },
+    {
+      "team": {
         "id": 18,
         "khl_id": 7,
         "name": "Спартак",
@@ -105,19 +118,6 @@
         "division_key": "kharlamov",
         "conference": "Конференция «Восток»",
         "conference_key": "east"
-      }
-    },
-    {
-      "team": {
-        "id": 42,
-        "khl_id": 56,
-        "name": "Северсталь",
-        "location": "Череповец",
-        "image": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdc/team_pics/42/original/severstal_2021__200x200.png",
-        "division": "Дивизион Тарасова",
-        "division_key": "tarasov",
-        "conference": "Конференция «Запад»",
-        "conference_key": "west"
       }
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T14:40:05.136152+05:00",
+  "updated_at": "2026-12-18T22:43:38.890569+05:00",
   "source": "KHL Webcaster events_v2",
   "season": 2027,
   "count": 748,
@@ -3122,7 +3122,7 @@
       "home": "Лада",
       "away": "Северсталь",
       "name": "Лада — Северсталь",
-      "status": "not_yet_started"
+      "status": "finished"
     },
     {
       "id": "3001627",
@@ -3130,7 +3130,7 @@
       "home": "Ак Барс",
       "away": "Нефтехимик",
       "name": "Ак Барс — Нефтехимик",
-      "status": "not_yet_started"
+      "status": "in_progress"
     },
     {
       "id": "3001635",
