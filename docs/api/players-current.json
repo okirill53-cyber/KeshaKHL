@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T00:46:06.457035+05:00",
+  "updated_at": "2026-12-18T05:38:16.134642+05:00",
   "source": "KHL Webcaster players_v2_light.json",
   "record_count": 820,
   "data": [
@@ -4999,7 +4999,7 @@
       "id": 34661,
       "shirt_number": 70,
       "khl_id": 33119,
-      "image": "https://www.khl.ru/img/teamplayers_db/15465/33119.jpg",
+      "image": "https://www.khl.ru/img/teamplayers_db/15562/33119.jpg",
       "name": "Миллер Никита",
       "team": {
         "id": 16,
@@ -6077,7 +6077,12 @@
       "khl_id": 44872,
       "image": "https://www.khl.ru/img/teamplayers_db/15544/44872.jpg",
       "name": "Пешков Глеб",
-      "team": null
+      "team": {
+        "id": 61,
+        "khl_id": 418,
+        "name": "Адмирал",
+        "location": "Владивосток"
+      }
     },
     {
       "id": 44043,
