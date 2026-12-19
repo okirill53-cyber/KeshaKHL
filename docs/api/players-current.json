@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T17:15:22.902893+05:00",
+  "updated_at": "2026-12-20T00:07:42.150023+05:00",
   "source": "KHL Webcaster players_v2_light.json",
   "record_count": 820,
   "data": [
@@ -1135,12 +1135,7 @@
       "khl_id": 45071,
       "image": "https://www.khl.ru/img/teamplayers_db/15556/45071.jpg",
       "name": "Ветров Ярослав",
-      "team": {
-        "id": 24,
-        "khl_id": 29,
-        "name": "Сибирь",
-        "location": "Новосибирск"
-      }
+      "team": null
     },
     {
       "id": 50612,
@@ -2854,7 +2849,12 @@
       "khl_id": 41378,
       "image": "https://www.khl.ru/img/teamplayers_db/15543/41378.jpg",
       "name": "Зинаддин Лоренс",
-      "team": null
+      "team": {
+        "id": 56,
+        "khl_id": 190,
+        "name": "Автомобилист",
+        "location": "Екатеринбург"
+      }
     },
     {
       "id": 34573,
@@ -7009,12 +7009,7 @@
       "khl_id": 42471,
       "image": "https://www.khl.ru/img/teamplayers_db/15548/42471.jpg",
       "name": "Салыго Николай",
-      "team": {
-        "id": 38,
-        "khl_id": 207,
-        "name": "Динамо Мн",
-        "location": "Минск"
-      }
+      "team": null
     },
     {
       "id": 4953,
@@ -7308,10 +7303,10 @@
       "image": "https://www.khl.ru/img/teamplayers_db/15550/18485.jpg",
       "name": "Сетдиков Никита",
       "team": {
-        "id": 105,
-        "khl_id": 66,
-        "name": "Лада",
-        "location": "Тольятти"
+        "id": 315,
+        "khl_id": 568,
+        "name": "Драконы",
+        "location": "Шанхай"
       }
     },
     {
@@ -8061,12 +8056,7 @@
       "khl_id": 39262,
       "image": "https://www.khl.ru/img/teamplayers_db/15543/39262.jpg",
       "name": "Тулинов Никита",
-      "team": {
-        "id": 56,
-        "khl_id": 190,
-        "name": "Автомобилист",
-        "location": "Екатеринбург"
-      }
+      "team": null
     },
     {
       "id": 31993,
@@ -8579,12 +8569,7 @@
       "khl_id": 17881,
       "image": "https://www.khl.ru/img/teamplayers_db/15553/17881.jpg",
       "name": "Хлыстов Никита",
-      "team": {
-        "id": 36,
-        "khl_id": 71,
-        "name": "Нефтехимик",
-        "location": "Нижнекамск"
-      }
+      "team": null
     },
     {
       "id": 35991,
@@ -8974,12 +8959,7 @@
       "khl_id": 43488,
       "image": "https://www.khl.ru/img/teamplayers_db/15548/43488.jpg",
       "name": "Чухраев Арсений",
-      "team": {
-        "id": 38,
-        "khl_id": 207,
-        "name": "Динамо Мн",
-        "location": "Минск"
-      }
+      "team": null
     },
     {
       "id": 50692,

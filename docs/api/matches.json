@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T17:15:22.902893+05:00",
+  "updated_at": "2026-12-20T00:07:42.150023+05:00",
   "source": "KHL Webcaster events_v2",
   "season": 2027,
   "count": 748,
@@ -3138,7 +3138,7 @@
       "home": "Авангард",
       "away": "Трактор",
       "name": "Авангард — Трактор",
-      "status": "in_progress"
+      "status": "finished"
     },
     {
       "id": "3001647",
@@ -3146,7 +3146,7 @@
       "home": "Салават Юлаев",
       "away": "Адмирал",
       "name": "Салават Юлаев — Адмирал",
-      "status": "in_progress"
+      "status": "finished"
     },
     {
       "id": "3001631",
@@ -3154,7 +3154,7 @@
       "home": "Барыс",
       "away": "Амур",
       "name": "Барыс — Амур",
-      "status": "in_progress"
+      "status": "finished"
     },
     {
       "id": "3001643",
@@ -3162,7 +3162,7 @@
       "home": "Драконы",
       "away": "Спартак",
       "name": "Драконы — Спартак",
-      "status": "not_yet_started"
+      "status": "finished"
     },
     {
       "id": "3001639",
@@ -3170,7 +3170,7 @@
       "home": "Торпедо",
       "away": "Локомотив",
       "name": "Торпедо — Локомотив",
-      "status": "not_yet_started"
+      "status": "finished"
     },
     {
       "id": "3001651",
@@ -3178,7 +3178,7 @@
       "home": "Динамо Мн",
       "away": "ЦСКА",
       "name": "Динамо Мн — ЦСКА",
-      "status": "not_yet_started"
+      "status": "finished"
     },
     {
       "id": "3001663",
