@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T00:07:42.150023+05:00",
+  "updated_at": "2026-12-20T04:53:39.252968+05:00",
   "source": "KHL Webcaster tables_v2.json",
   "record_count": 19,
   "data": [
@@ -7464,7 +7464,7 @@
                 "pima": "577",
                 "id": 54,
                 "khl_id": 208,
-                "image": "https://thumbs.webcaster.pro/rec-1-3.webcaster.pro/fc/sdc/team_pics/54/original/Dinamo_Riga_Logotype_Symbol_RGB.PNG",
+                "image": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdk/team_pics/54/original/Dinamo_Riga_Logotype_Symbol_RGB.PNG",
                 "tv_image": "/images/khl_tv/teams/54.png",
                 "name": "Динамо Р",
                 "location": "Рига",

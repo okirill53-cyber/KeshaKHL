@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T00:07:42.150023+05:00",
+  "updated_at": "2026-12-20T04:53:39.252968+05:00",
   "source": "KHL Webcaster players_v2_light.json",
   "record_count": 820,
   "data": [
@@ -905,12 +905,7 @@
       "khl_id": 44722,
       "image": "https://www.khl.ru/img/teamplayers_db/15542/44722.jpg",
       "name": "Бурлака Глеб",
-      "team": {
-        "id": 10,
-        "khl_id": 34,
-        "name": "Авангард",
-        "location": "Омск"
-      }
+      "team": null
     },
     {
       "id": 35189,
@@ -6503,12 +6498,7 @@
       "khl_id": 44301,
       "image": "https://www.khl.ru/img/teamplayers_db/15559/44301.jpg",
       "name": "Пугачёв Глеб",
-      "team": {
-        "id": 22,
-        "khl_id": 26,
-        "name": "Торпедо",
-        "location": "Нижний Новгород"
-      }
+      "team": null
     },
     {
       "id": 50136,
@@ -9290,12 +9280,7 @@
       "khl_id": 46679,
       "image": "https://www.khl.ru/img/teamplayers_db/15563/46679.jpg",
       "name": "Эддисон Кейлен",
-      "team": {
-        "id": 315,
-        "khl_id": 568,
-        "name": "Драконы",
-        "location": "Шанхай"
-      }
+      "team": null
     },
     {
       "id": 39739,
