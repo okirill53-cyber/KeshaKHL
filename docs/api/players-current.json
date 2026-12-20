@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-20T17:23:18.115758+05:00",
+  "updated_at": "2026-12-21T00:21:31.321298+05:00",
   "source": "KHL Webcaster players_v2_light.json",
-  "record_count": 820,
+  "record_count": 821,
   "data": [
     {
       "id": 50788,
@@ -506,12 +506,7 @@
       "khl_id": 42511,
       "image": "https://www.khl.ru/img/teamplayers_db/15548/42511.jpg",
       "name": "Белкин Богдан",
-      "team": {
-        "id": 38,
-        "khl_id": 207,
-        "name": "Динамо Мн",
-        "location": "Минск"
-      }
+      "team": null
     },
     {
       "id": 25833,
@@ -2105,12 +2100,7 @@
       "khl_id": 44863,
       "image": "https://www.khl.ru/img/teamplayers_db/15546/44863.jpg",
       "name": "Дёминский Ярослав",
-      "team": {
-        "id": 12,
-        "khl_id": 54,
-        "name": "Амур",
-        "location": "Хабаровск"
-      }
+      "team": null
     },
     {
       "id": 1878,
@@ -2513,12 +2503,7 @@
       "khl_id": 42781,
       "image": "https://www.khl.ru/img/teamplayers_db/15551/42781.jpg",
       "name": "Емельянов Кирилл Д.",
-      "team": {
-        "id": 26,
-        "khl_id": 1,
-        "name": "Локомотив",
-        "location": "Ярославль"
-      }
+      "team": null
     },
     {
       "id": 26725,
@@ -2539,12 +2524,7 @@
       "khl_id": 45163,
       "image": "https://www.khl.ru/img/teamplayers_db/15562/45163.jpg",
       "name": "Ермолов Даниил",
-      "team": {
-        "id": 16,
-        "khl_id": 2,
-        "name": "ЦСКА",
-        "location": "Москва"
-      }
+      "team": null
     },
     {
       "id": 19209,
@@ -3796,7 +3776,12 @@
       "khl_id": 41566,
       "image": "https://www.khl.ru/img/teamplayers_db/15557/41566.jpg",
       "name": "Короткий Матвей",
-      "team": null
+      "team": {
+        "id": 44,
+        "khl_id": 24,
+        "name": "СКА",
+        "location": "Санкт-Петербург"
+      }
     },
     {
       "id": 27045,
@@ -3882,12 +3867,7 @@
       "khl_id": 44320,
       "image": "https://www.khl.ru/img/teamplayers_db/15551/44320.jpg",
       "name": "Котков Матвей",
-      "team": {
-        "id": 26,
-        "khl_id": 1,
-        "name": "Локомотив",
-        "location": "Ярославль"
-      }
+      "team": null
     },
     {
       "id": 10043,
@@ -3947,12 +3927,7 @@
       "khl_id": 43764,
       "image": "https://www.khl.ru/img/teamplayers_db/15546/43764.jpg",
       "name": "Кочурин Семён",
-      "team": {
-        "id": 12,
-        "khl_id": 54,
-        "name": "Амур",
-        "location": "Хабаровск"
-      }
+      "team": null
     },
     {
       "id": 5707,
@@ -4642,12 +4617,7 @@
       "khl_id": 42536,
       "image": "https://www.khl.ru/img/teamplayers_db/15551/42536.jpg",
       "name": "Магомедсултанов Ильяс",
-      "team": {
-        "id": 26,
-        "khl_id": 1,
-        "name": "Локомотив",
-        "location": "Ярославль"
-      }
+      "team": null
     },
     {
       "id": 50404,
@@ -4783,7 +4753,12 @@
       "khl_id": 44700,
       "image": "https://www.khl.ru/img/teamplayers_db/15548/44700.jpg",
       "name": "Маманович Тимофей",
-      "team": null
+      "team": {
+        "id": 38,
+        "khl_id": 207,
+        "name": "Динамо Мн",
+        "location": "Минск"
+      }
     },
     {
       "id": 4445,
@@ -4987,6 +4962,19 @@
         "khl_id": 719,
         "name": "Динамо М",
         "location": "Москва"
+      }
+    },
+    {
+      "id": 40747,
+      "shirt_number": 24,
+      "khl_id": 43252,
+      "image": "https://www.khl.ru/img/teamplayers_db/14214/43252.jpg",
+      "name": "Меркли Райан",
+      "team": {
+        "id": 44,
+        "khl_id": 24,
+        "name": "СКА",
+        "location": "Санкт-Петербург"
       }
     },
     {
@@ -5337,12 +5325,7 @@
       "khl_id": 24799,
       "image": "https://www.khl.ru/img/teamplayers_db/15560/24799.jpg",
       "name": "Мыльников Сергей И.",
-      "team": {
-        "id": 28,
-        "khl_id": 25,
-        "name": "Трактор",
-        "location": "Челябинск"
-      }
+      "team": null
     },
     {
       "id": 49624,
@@ -5410,7 +5393,12 @@
       "khl_id": 40668,
       "image": "https://www.khl.ru/img/teamplayers_db/15557/40668.jpg",
       "name": "Недопёкин Никита",
-      "team": null
+      "team": {
+        "id": 44,
+        "khl_id": 24,
+        "name": "СКА",
+        "location": "Санкт-Петербург"
+      }
     },
     {
       "id": 5975,
@@ -6726,7 +6714,12 @@
       "khl_id": 39113,
       "image": "https://www.khl.ru/img/teamplayers_db/15557/39113.jpg",
       "name": "Романов Владислав Ю.",
-      "team": null
+      "team": {
+        "id": 44,
+        "khl_id": 24,
+        "name": "СКА",
+        "location": "Санкт-Петербург"
+      }
     },
     {
       "id": 16811,
@@ -6878,7 +6871,12 @@
       "khl_id": 45080,
       "image": "https://www.khl.ru/img/teamplayers_db/15556/45080.jpg",
       "name": "Рябов Иван Мак.",
-      "team": null
+      "team": {
+        "id": 24,
+        "khl_id": 29,
+        "name": "Сибирь",
+        "location": "Новосибирск"
+      }
     },
     {
       "id": 44567,
@@ -7054,12 +7052,7 @@
       "khl_id": 39875,
       "image": "https://www.khl.ru/img/teamplayers_db/15557/39875.jpg",
       "name": "Сапего Сергей",
-      "team": {
-        "id": 44,
-        "khl_id": 24,
-        "name": "СКА",
-        "location": "Санкт-Петербург"
-      }
+      "team": null
     },
     {
       "id": 35549,
@@ -7067,7 +7060,12 @@
       "khl_id": 39449,
       "image": "https://www.khl.ru/img/teamplayers_db/15557/39449.jpg",
       "name": "Саранчук Глеб",
-      "team": null
+      "team": {
+        "id": 44,
+        "khl_id": 24,
+        "name": "СКА",
+        "location": "Санкт-Петербург"
+      }
     },
     {
       "id": 50272,
@@ -8386,7 +8384,12 @@
       "khl_id": 42087,
       "image": "https://www.khl.ru/img/teamplayers_db/15555/42087.jpg",
       "name": "Фомин Макар",
-      "team": null
+      "team": {
+        "id": 42,
+        "khl_id": 56,
+        "name": "Северсталь",
+        "location": "Череповец"
+      }
     },
     {
       "id": 50736,
@@ -8679,7 +8682,12 @@
       "khl_id": 19035,
       "image": "https://www.khl.ru/img/teamplayers_db/15563/19035.jpg",
       "name": "Хрипунов Степан",
-      "team": null
+      "team": {
+        "id": 315,
+        "khl_id": 568,
+        "name": "Драконы",
+        "location": "Шанхай"
+      }
     },
     {
       "id": 32301,
@@ -8910,12 +8918,7 @@
       "khl_id": 44494,
       "image": "https://www.khl.ru/img/teamplayers_db/15555/44494.jpg",
       "name": "Чуклинов Семён",
-      "team": {
-        "id": 42,
-        "khl_id": 56,
-        "name": "Северсталь",
-        "location": "Череповец"
-      }
+      "team": null
     },
     {
       "id": 44163,
@@ -9137,12 +9140,7 @@
       "khl_id": 43933,
       "image": "https://www.khl.ru/img/teamplayers_db/15546/43933.jpg",
       "name": "Шерстнёв Иван",
-      "team": {
-        "id": 12,
-        "khl_id": 54,
-        "name": "Амур",
-        "location": "Хабаровск"
-      }
+      "team": null
     },
     {
       "id": 27321,
