@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T04:53:39.252968+05:00",
+  "updated_at": "2026-12-20T10:06:09.501439+05:00",
   "source": "KHL Webcaster players_v2_light.json",
   "record_count": 820,
   "data": [
@@ -7290,7 +7290,7 @@
       "id": 4033,
       "shirt_number": 88,
       "khl_id": 18485,
-      "image": "https://www.khl.ru/img/teamplayers_db/15550/18485.jpg",
+      "image": "https://www.khl.ru/img/teamplayers_db/15563/18485.jpg",
       "name": "Сетдиков Никита",
       "team": {
         "id": 315,
