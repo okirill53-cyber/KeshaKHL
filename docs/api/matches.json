@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T10:06:09.501439+05:00",
+  "updated_at": "2026-12-20T17:23:18.115758+05:00",
   "source": "KHL Webcaster events_v2",
   "season": 2027,
   "count": 748,
@@ -3186,7 +3186,7 @@
       "home": "Лада",
       "away": "Нефтехимик",
       "name": "Лада — Нефтехимик",
-      "status": "not_yet_started"
+      "status": "in_progress"
     },
     {
       "id": "3001659",
@@ -3194,7 +3194,7 @@
       "home": "Металлург Мг",
       "away": "Автомобилист",
       "name": "Металлург Мг — Автомобилист",
-      "status": "not_yet_started"
+      "status": "in_progress"
     },
     {
       "id": "3001655",

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T10:06:09.501439+05:00",
+  "updated_at": "2026-12-20T17:23:18.115758+05:00",
   "source": "KHL Webcaster tables_v2.json",
   "record_count": 19,
   "data": [
@@ -26595,7 +26595,7 @@
                       "khl_id": 206,
                       "name": "Атлант",
                       "pos": 4,
-                      "image": "https://thumbs.webcaster.pro/rec-1-7.webcaster.pro/fc/sdb1/team_pics/14/original/atlant.png",
+                      "image": "https://thumbs.webcaster.pro/rec-2-4.webcaster.pro/fc/sdc/team_pics/14/original/atlant.png",
                       "conference_key": "west"
                     }
                   ],
