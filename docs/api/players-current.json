@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T05:24:44.409437+05:00",
+  "updated_at": "2026-12-21T15:40:31.940237+05:00",
   "source": "KHL Webcaster players_v2_light.json",
   "record_count": 821,
   "data": [
@@ -506,7 +506,12 @@
       "khl_id": 42511,
       "image": "https://www.khl.ru/img/teamplayers_db/15548/42511.jpg",
       "name": "Белкин Богдан",
-      "team": null
+      "team": {
+        "id": 38,
+        "khl_id": 207,
+        "name": "Динамо Мн",
+        "location": "Минск"
+      }
     },
     {
       "id": 25833,
@@ -2503,7 +2508,12 @@
       "khl_id": 42781,
       "image": "https://www.khl.ru/img/teamplayers_db/15551/42781.jpg",
       "name": "Емельянов Кирилл Д.",
-      "team": null
+      "team": {
+        "id": 26,
+        "khl_id": 1,
+        "name": "Локомотив",
+        "location": "Ярославль"
+      }
     },
     {
       "id": 26725,
@@ -3862,7 +3872,12 @@
       "khl_id": 44320,
       "image": "https://www.khl.ru/img/teamplayers_db/15551/44320.jpg",
       "name": "Котков Матвей",
-      "team": null
+      "team": {
+        "id": 26,
+        "khl_id": 1,
+        "name": "Локомотив",
+        "location": "Ярославль"
+      }
     },
     {
       "id": 10043,
@@ -4612,7 +4627,12 @@
       "khl_id": 42536,
       "image": "https://www.khl.ru/img/teamplayers_db/15551/42536.jpg",
       "name": "Магомедсултанов Ильяс",
-      "team": null
+      "team": {
+        "id": 26,
+        "khl_id": 1,
+        "name": "Локомотив",
+        "location": "Ярославль"
+      }
     },
     {
       "id": 50404,
@@ -4748,12 +4768,7 @@
       "khl_id": 44700,
       "image": "https://www.khl.ru/img/teamplayers_db/15548/44700.jpg",
       "name": "Маманович Тимофей",
-      "team": {
-        "id": 38,
-        "khl_id": 207,
-        "name": "Динамо Мн",
-        "location": "Минск"
-      }
+      "team": null
     },
     {
       "id": 4445,
@@ -4963,7 +4978,7 @@
       "id": 40747,
       "shirt_number": 24,
       "khl_id": 43252,
-      "image": "https://www.khl.ru/img/teamplayers_db/14214/43252.jpg",
+      "image": "https://www.khl.ru/img/teamplayers_db/15557/43252.jpg",
       "name": "Меркли Райан",
       "team": {
         "id": 44,
@@ -6738,12 +6753,7 @@
       "khl_id": 43680,
       "image": "https://www.khl.ru/img/teamplayers_db/15552/43680.jpg",
       "name": "Рубин Антон",
-      "team": {
-        "id": 30,
-        "khl_id": 37,
-        "name": "Металлург Мг",
-        "location": "Магнитогорск"
-      }
+      "team": null
     },
     {
       "id": 9127,
@@ -8730,7 +8740,12 @@
       "khl_id": 34643,
       "image": "https://www.khl.ru/img/teamplayers_db/15556/34643.jpg",
       "name": "Чайка Даниил",
-      "team": null
+      "team": {
+        "id": 24,
+        "khl_id": 29,
+        "name": "Сибирь",
+        "location": "Новосибирск"
+      }
     },
     {
       "id": 50520,
@@ -8827,7 +8842,12 @@
       "khl_id": 21259,
       "image": "https://www.khl.ru/img/teamplayers_db/15563/21259.jpg",
       "name": "Чернов Артём А.",
-      "team": null
+      "team": {
+        "id": 315,
+        "khl_id": 568,
+        "name": "Драконы",
+        "location": "Шанхай"
+      }
     },
     {
       "id": 50484,
@@ -8940,12 +8960,7 @@
       "khl_id": 34421,
       "image": "https://www.khl.ru/img/teamplayers_db/15550/34421.jpg",
       "name": "Шавеко Вадим",
-      "team": {
-        "id": 105,
-        "khl_id": 66,
-        "name": "Лада",
-        "location": "Тольятти"
-      }
+      "team": null
     },
     {
       "id": 35999,
@@ -9154,12 +9169,7 @@
       "khl_id": 46223,
       "image": "https://www.khl.ru/img/teamplayers_db/15551/46223.jpg",
       "name": "Шувалов Даниил",
-      "team": {
-        "id": 26,
-        "khl_id": 1,
-        "name": "Локомотив",
-        "location": "Ярославль"
-      }
+      "team": null
     },
     {
       "id": 28785,
