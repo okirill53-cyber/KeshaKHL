@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T15:40:31.940237+05:00",
+  "updated_at": "2026-12-22T02:05:45.013924+05:00",
   "source": "KHL Webcaster events_v2",
   "season": 2027,
   "count": 748,
@@ -3210,7 +3210,7 @@
       "home": "Сибирь",
       "away": "Адмирал",
       "name": "Сибирь — Адмирал",
-      "status": "not_yet_started"
+      "status": "finished"
     },
     {
       "id": "3001675",
@@ -3218,7 +3218,7 @@
       "home": "Динамо Мн",
       "away": "Салават Юлаев",
       "name": "Динамо Мн — Салават Юлаев",
-      "status": "not_yet_started"
+      "status": "finished"
     },
     {
       "id": "3001667",
@@ -3226,7 +3226,7 @@
       "home": "Драконы",
       "away": "ХК Сочи",
       "name": "Драконы — ХК Сочи",
-      "status": "not_yet_started"
+      "status": "finished"
     },
     {
       "id": "3001687",
@@ -3709,19 +3709,19 @@
       "status": "not_yet_started"
     },
     {
+      "id": "3001915",
+      "date": "2027-01-07T16:50:00+05:00",
+      "home": "Барыс",
+      "away": "Торпедо",
+      "name": "Барыс — Торпедо",
+      "status": "not_yet_started"
+    },
+    {
       "id": "3001911",
       "date": "2027-01-07T18:50:00+05:00",
       "home": "ХК Сочи",
       "away": "Лада",
       "name": "ХК Сочи — Лада",
-      "status": "not_yet_started"
-    },
-    {
-      "id": "3001915",
-      "date": "2027-01-07T19:20:00+05:00",
-      "home": "Барыс",
-      "away": "Торпедо",
-      "name": "Барыс — Торпедо",
       "status": "not_yet_started"
     },
     {

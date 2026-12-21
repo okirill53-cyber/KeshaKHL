@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-21T15:40:31.940237+05:00",
+  "updated_at": "2026-12-22T02:05:45.013924+05:00",
   "source": "KHL Webcaster players_v2_light.json",
-  "record_count": 821,
+  "record_count": 822,
   "data": [
     {
       "id": 50788,
@@ -320,7 +320,12 @@
       "khl_id": 40847,
       "image": "https://www.khl.ru/img/teamplayers_db/15553/40847.jpg",
       "name": "Артемьев Сергей",
-      "team": null
+      "team": {
+        "id": 36,
+        "khl_id": 71,
+        "name": "Нефтехимик",
+        "location": "Нижнекамск"
+      }
     },
     {
       "id": 5819,
@@ -952,12 +957,7 @@
       "khl_id": 39102,
       "image": "https://www.khl.ru/img/teamplayers_db/15562/39102.jpg",
       "name": "Бучельников Дмитрий",
-      "team": {
-        "id": 16,
-        "khl_id": 2,
-        "name": "ЦСКА",
-        "location": "Москва"
-      }
+      "team": null
     },
     {
       "id": 4749,
@@ -2087,6 +2087,19 @@
       "team": null
     },
     {
+      "id": 50936,
+      "shirt_number": 7,
+      "khl_id": 43694,
+      "image": "https://www.khl.ru/img/teamplayers_db/15556/43694.jpg",
+      "name": "Деллерт Алексей",
+      "team": {
+        "id": 24,
+        "khl_id": 29,
+        "name": "Сибирь",
+        "location": "Новосибирск"
+      }
+    },
+    {
       "id": 33785,
       "shirt_number": 61,
       "khl_id": 34031,
@@ -2980,12 +2993,7 @@
       "khl_id": 44425,
       "image": "https://www.khl.ru/img/teamplayers_db/15542/44425.jpg",
       "name": "Ивченко Дмитрий",
-      "team": {
-        "id": 10,
-        "khl_id": 34,
-        "name": "Авангард",
-        "location": "Омск"
-      }
+      "team": null
     },
     {
       "id": 5691,
@@ -6095,12 +6103,7 @@
       "khl_id": 44872,
       "image": "https://www.khl.ru/img/teamplayers_db/15544/44872.jpg",
       "name": "Пешков Глеб",
-      "team": {
-        "id": 61,
-        "khl_id": 418,
-        "name": "Адмирал",
-        "location": "Владивосток"
-      }
+      "team": null
     },
     {
       "id": 44043,
