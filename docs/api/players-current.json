@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T02:05:45.013924+05:00",
+  "updated_at": "2026-12-22T15:18:28.465236+05:00",
   "source": "KHL Webcaster players_v2_light.json",
   "record_count": 822,
   "data": [
@@ -6494,7 +6494,12 @@
       "khl_id": 44301,
       "image": "https://www.khl.ru/img/teamplayers_db/15559/44301.jpg",
       "name": "Пугачёв Глеб",
-      "team": null
+      "team": {
+        "id": 22,
+        "khl_id": 26,
+        "name": "Торпедо",
+        "location": "Нижний Новгород"
+      }
     },
     {
       "id": 50136,
@@ -7771,12 +7776,7 @@
       "khl_id": 22691,
       "image": "https://www.khl.ru/img/teamplayers_db/15561/22691.jpg",
       "name": "Сушко Илья",
-      "team": {
-        "id": 113,
-        "khl_id": 451,
-        "name": "ХК Сочи",
-        "location": "Сочи"
-      }
+      "team": null
     },
     {
       "id": 29949,
