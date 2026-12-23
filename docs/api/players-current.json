@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T00:21:59.105424+05:00",
+  "updated_at": "2026-12-23T06:26:01.446542+05:00",
   "source": "KHL Webcaster players_v2_light.json",
   "record_count": 827,
   "data": [
@@ -3794,12 +3794,7 @@
       "khl_id": 39569,
       "image": "https://www.khl.ru/img/teamplayers_db/15555/39569.jpg",
       "name": "Королёв Тимофей",
-      "team": {
-        "id": 42,
-        "khl_id": 56,
-        "name": "Северсталь",
-        "location": "Череповец"
-      }
+      "team": null
     },
     {
       "id": 31017,
@@ -3846,12 +3841,7 @@
       "khl_id": 41566,
       "image": "https://www.khl.ru/img/teamplayers_db/15557/41566.jpg",
       "name": "Короткий Матвей",
-      "team": {
-        "id": 44,
-        "khl_id": 24,
-        "name": "СКА",
-        "location": "Санкт-Петербург"
-      }
+      "team": null
     },
     {
       "id": 27045,
@@ -5473,12 +5463,7 @@
       "khl_id": 40668,
       "image": "https://www.khl.ru/img/teamplayers_db/15557/40668.jpg",
       "name": "Недопёкин Никита",
-      "team": {
-        "id": 44,
-        "khl_id": 24,
-        "name": "СКА",
-        "location": "Санкт-Петербург"
-      }
+      "team": null
     },
     {
       "id": 5975,
@@ -6574,12 +6559,7 @@
       "khl_id": 44301,
       "image": "https://www.khl.ru/img/teamplayers_db/15559/44301.jpg",
       "name": "Пугачёв Глеб",
-      "team": {
-        "id": 22,
-        "khl_id": 26,
-        "name": "Торпедо",
-        "location": "Нижний Новгород"
-      }
+      "team": null
     },
     {
       "id": 50136,
@@ -6807,12 +6787,7 @@
       "khl_id": 39113,
       "image": "https://www.khl.ru/img/teamplayers_db/15557/39113.jpg",
       "name": "Романов Владислав Ю.",
-      "team": {
-        "id": 44,
-        "khl_id": 24,
-        "name": "СКА",
-        "location": "Санкт-Петербург"
-      }
+      "team": null
     },
     {
       "id": 16811,
@@ -7148,12 +7123,7 @@
       "khl_id": 39449,
       "image": "https://www.khl.ru/img/teamplayers_db/15557/39449.jpg",
       "name": "Саранчук Глеб",
-      "team": {
-        "id": 44,
-        "khl_id": 24,
-        "name": "СКА",
-        "location": "Санкт-Петербург"
-      }
+      "team": null
     },
     {
       "id": 50272,
