@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T06:26:01.446542+05:00",
+  "updated_at": "2026-12-23T15:08:09.373849+05:00",
   "source": "KHL Webcaster leaders_v2.json",
   "record_count": 14,
   "data": [
@@ -5711,44 +5711,6 @@
           ]
         },
         {
-          "id": 3381,
-          "khl_id": 17695,
-          "name": "Семёнов Кирилл Е.",
-          "image": "https://www.khl.ru/img/teamplayers_db/15545/17695.jpg",
-          "shirt_number": 94,
-          "role_key": "forward",
-          "team": {
-            "id": 40,
-            "khl_id": 53,
-            "name": "Ак Барс",
-            "location": "Казань"
-          },
-          "pos": "9",
-          "stats": [
-            {
-              "id": "toi_avg",
-              "title": "Среднее время на льду за игру",
-              "val": 19,
-              "max": 20.0,
-              "leading": true
-            },
-            {
-              "id": "gp",
-              "title": "Игры",
-              "val": 37.0,
-              "max": 39.0,
-              "leading": false
-            },
-            {
-              "id": "sft_avg",
-              "title": "Ср. смен за игру",
-              "val": 24.1,
-              "max": 27.0,
-              "leading": false
-            }
-          ]
-        },
-        {
           "id": 27301,
           "khl_id": 16657,
           "name": "Яшкин Дмитрий",
@@ -5761,7 +5723,7 @@
             "name": "Драконы",
             "location": "Шанхай"
           },
-          "pos": "10",
+          "pos": "9",
           "stats": [
             {
               "id": "toi_avg",
@@ -5781,6 +5743,44 @@
               "id": "sft_avg",
               "title": "Ср. смен за игру",
               "val": 20.6,
+              "max": 27.0,
+              "leading": false
+            }
+          ]
+        },
+        {
+          "id": 3381,
+          "khl_id": 17695,
+          "name": "Семёнов Кирилл Е.",
+          "image": "https://www.khl.ru/img/teamplayers_db/15545/17695.jpg",
+          "shirt_number": 94,
+          "role_key": "forward",
+          "team": {
+            "id": 40,
+            "khl_id": 53,
+            "name": "Ак Барс",
+            "location": "Казань"
+          },
+          "pos": "10",
+          "stats": [
+            {
+              "id": "toi_avg",
+              "title": "Среднее время на льду за игру",
+              "val": 19,
+              "max": 20.0,
+              "leading": true
+            },
+            {
+              "id": "gp",
+              "title": "Игры",
+              "val": 37.0,
+              "max": 39.0,
+              "leading": false
+            },
+            {
+              "id": "sft_avg",
+              "title": "Ср. смен за игру",
+              "val": 24.1,
               "max": 27.0,
               "leading": false
             }
@@ -5912,7 +5912,12 @@
           "image": "https://www.khl.ru/img/teamplayers_db/15555/43034.jpg",
           "shirt_number": 8,
           "role_key": "defensemen",
-          "team": null,
+          "team": {
+            "id": 42,
+            "khl_id": 56,
+            "name": "Северсталь",
+            "location": "Череповец"
+          },
           "pos": "4",
           "stats": [
             {

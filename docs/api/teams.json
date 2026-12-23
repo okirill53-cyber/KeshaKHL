@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T06:26:01.446542+05:00",
+  "updated_at": "2026-12-23T15:08:09.373849+05:00",
   "source": "KHL Webcaster teams_v2.json",
   "record_count": 22,
   "data": [
@@ -100,7 +100,7 @@
         "khl_id": 71,
         "name": "Нефтехимик",
         "location": "Нижнекамск",
-        "image": "https://thumbs.webcaster.pro/rec-2-19.webcaster.pro/fc/sdc2/team_pics/36/original/neftekhimik_2022__200x200.png",
+        "image": "",
         "division": "Дивизион Харламова",
         "division_key": "kharlamov",
         "conference": "Конференция «Восток»",
@@ -113,7 +113,7 @@
         "khl_id": 7,
         "name": "Спартак",
         "location": "Москва",
-        "image": "https://thumbs.webcaster.pro/rec-2-19.webcaster.pro/fc/sdc2/team_pics/18/original/spartak_2015__200x200.png",
+        "image": "",
         "division": "Дивизион Боброва",
         "division_key": "bobrov",
         "conference": "Конференция «Запад»",
@@ -165,7 +165,7 @@
         "khl_id": 38,
         "name": "Салават Юлаев",
         "location": "Уфа",
-        "image": "https://thumbs.webcaster.pro/rec-2-19.webcaster.pro/fc/sdc2/team_pics/32/original/salavat_yulaev_2020__200x200.png",
+        "image": "",
         "division": "Дивизион Чернышева",
         "division_key": "chernyshev",
         "conference": "Конференция «Восток»",

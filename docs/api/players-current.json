@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-23T06:26:01.446542+05:00",
+  "updated_at": "2026-12-23T15:08:09.373849+05:00",
   "source": "KHL Webcaster players_v2_light.json",
-  "record_count": 827,
+  "record_count": 829,
   "data": [
     {
       "id": 50788,
@@ -446,6 +446,19 @@
       "image": "https://www.khl.ru/img/teamplayers_db/15558/41293.jpg",
       "name": "Баранов Никита Д.",
       "team": null
+    },
+    {
+      "id": 35569,
+      "shirt_number": 44,
+      "khl_id": 41184,
+      "image": "https://www.khl.ru/img/teamplayers_db/14821/41184.jpg",
+      "name": "Барберио Марк",
+      "team": {
+        "id": 42,
+        "khl_id": 56,
+        "name": "Северсталь",
+        "location": "Череповец"
+      }
     },
     {
       "id": 30509,
@@ -1101,7 +1114,12 @@
       "khl_id": 16423,
       "image": "https://www.khl.ru/img/teamplayers_db/15546/16423.jpg",
       "name": "Василевский Алексей А.",
-      "team": null
+      "team": {
+        "id": 12,
+        "khl_id": 54,
+        "name": "Амур",
+        "location": "Хабаровск"
+      }
     },
     {
       "id": 3957,
@@ -2118,12 +2136,7 @@
       "khl_id": 43694,
       "image": "https://www.khl.ru/img/teamplayers_db/15556/43694.jpg",
       "name": "Деллерт Алексей",
-      "team": {
-        "id": 24,
-        "khl_id": 29,
-        "name": "Сибирь",
-        "location": "Новосибирск"
-      }
+      "team": null
     },
     {
       "id": 33785,
@@ -3234,7 +3247,12 @@
       "khl_id": 43034,
       "image": "https://www.khl.ru/img/teamplayers_db/15555/43034.jpg",
       "name": "Калдис Иоаннис",
-      "team": null
+      "team": {
+        "id": 42,
+        "khl_id": 56,
+        "name": "Северсталь",
+        "location": "Череповец"
+      }
     },
     {
       "id": 48555,
@@ -4338,6 +4356,19 @@
       "image": "https://www.khl.ru/img/teamplayers_db/15546/43988.jpg",
       "name": "Кулюшин Сергей",
       "team": null
+    },
+    {
+      "id": 48595,
+      "shirt_number": 86,
+      "khl_id": 42454,
+      "image": "https://www.khl.ru/img/teamplayers_db/15463/42454.jpg",
+      "name": "Куричев Никита",
+      "team": {
+        "id": 30,
+        "khl_id": 37,
+        "name": "Металлург Мг",
+        "location": "Магнитогорск"
+      }
     },
     {
       "id": 46563,
@@ -6669,7 +6700,12 @@
       "khl_id": 27840,
       "image": "https://www.khl.ru/img/teamplayers_db/15542/27840.jpg",
       "name": "Рашевский Дмитрий",
-      "team": null
+      "team": {
+        "id": 10,
+        "khl_id": 34,
+        "name": "Авангард",
+        "location": "Омск"
+      }
     },
     {
       "id": 40379,
@@ -7857,7 +7893,12 @@
       "khl_id": 43681,
       "image": "https://www.khl.ru/img/teamplayers_db/15552/43681.jpg",
       "name": "Сысоев Данил",
-      "team": null
+      "team": {
+        "id": 30,
+        "khl_id": 37,
+        "name": "Металлург Мг",
+        "location": "Магнитогорск"
+      }
     },
     {
       "id": 49644,
@@ -8374,12 +8415,7 @@
       "khl_id": 40197,
       "image": "https://www.khl.ru/img/teamplayers_db/15546/40197.jpg",
       "name": "Филатьев Александр",
-      "team": {
-        "id": 12,
-        "khl_id": 54,
-        "name": "Амур",
-        "location": "Хабаровск"
-      }
+      "team": null
     },
     {
       "id": 48455,
@@ -9203,7 +9239,12 @@
       "khl_id": 43933,
       "image": "https://www.khl.ru/img/teamplayers_db/15546/43933.jpg",
       "name": "Шерстнёв Иван",
-      "team": null
+      "team": {
+        "id": 12,
+        "khl_id": 54,
+        "name": "Амур",
+        "location": "Хабаровск"
+      }
     },
     {
       "id": 27321,
