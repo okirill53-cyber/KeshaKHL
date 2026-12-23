@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T15:08:09.373849+05:00",
+  "updated_at": "2026-12-24T00:01:38.608484+05:00",
   "source": "KHL Webcaster events_v2",
   "season": 2027,
   "count": 748,
@@ -3258,7 +3258,7 @@
       "home": "Сибирь",
       "away": "Адмирал",
       "name": "Сибирь — Адмирал",
-      "status": "not_yet_started"
+      "status": "finished"
     },
     {
       "id": "3001707",
@@ -3266,7 +3266,7 @@
       "home": "Барыс",
       "away": "Ак Барс",
       "name": "Барыс — Ак Барс",
-      "status": "not_yet_started"
+      "status": "finished"
     },
     {
       "id": "3001699",
@@ -3274,7 +3274,7 @@
       "home": "Металлург Мг",
       "away": "Трактор",
       "name": "Металлург Мг — Трактор",
-      "status": "not_yet_started"
+      "status": "finished"
     },
     {
       "id": "3001711",
@@ -3282,7 +3282,7 @@
       "home": "Северсталь",
       "away": "Авангард",
       "name": "Северсталь — Авангард",
-      "status": "not_yet_started"
+      "status": "finished"
     },
     {
       "id": "3001703",
@@ -3290,7 +3290,7 @@
       "home": "Динамо Мн",
       "away": "ХК Сочи",
       "name": "Динамо Мн — ХК Сочи",
-      "status": "not_yet_started"
+      "status": "finished"
     },
     {
       "id": "3001695",
@@ -3298,7 +3298,7 @@
       "home": "Нефтехимик",
       "away": "Салават Юлаев",
       "name": "Нефтехимик — Салават Юлаев",
-      "status": "not_yet_started"
+      "status": "finished"
     },
     {
       "id": "3001715",

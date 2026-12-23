@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T15:08:09.373849+05:00",
+  "updated_at": "2026-12-24T00:01:38.608484+05:00",
   "source": "KHL Webcaster players_v2_light.json",
   "record_count": 829,
   "data": [
@@ -197,7 +197,12 @@
       "khl_id": 42907,
       "image": "https://www.khl.ru/img/teamplayers_db/15547/42907.jpg",
       "name": "Алибек Абзал",
-      "team": null
+      "team": {
+        "id": 46,
+        "khl_id": 198,
+        "name": "Барыс",
+        "location": "Астана"
+      }
     },
     {
       "id": 5491,
@@ -451,7 +456,7 @@
       "id": 35569,
       "shirt_number": 44,
       "khl_id": 41184,
-      "image": "https://www.khl.ru/img/teamplayers_db/14821/41184.jpg",
+      "image": "https://www.khl.ru/img/teamplayers_db/15555/41184.jpg",
       "name": "Барберио Марк",
       "team": {
         "id": 42,
@@ -1765,12 +1770,7 @@
       "khl_id": 44956,
       "image": "https://www.khl.ru/img/teamplayers_db/15555/44956.jpg",
       "name": "Грегуар Томас",
-      "team": {
-        "id": 42,
-        "khl_id": 56,
-        "name": "Северсталь",
-        "location": "Череповец"
-      }
+      "team": null
     },
     {
       "id": 19033,
@@ -2065,12 +2065,7 @@
       "khl_id": 34373,
       "image": "https://www.khl.ru/img/teamplayers_db/15555/34373.jpg",
       "name": "Давыдов Тимофей",
-      "team": {
-        "id": 42,
-        "khl_id": 56,
-        "name": "Северсталь",
-        "location": "Череповец"
-      }
+      "team": null
     },
     {
       "id": 38211,
@@ -3221,12 +3216,7 @@
       "khl_id": 45157,
       "image": "https://www.khl.ru/img/teamplayers_db/15558/45157.jpg",
       "name": "Кайрис Антон",
-      "team": {
-        "id": 18,
-        "khl_id": 7,
-        "name": "Спартак",
-        "location": "Москва"
-      }
+      "team": null
     },
     {
       "id": 34997,
@@ -3610,12 +3600,7 @@
       "khl_id": 24381,
       "image": "https://www.khl.ru/img/teamplayers_db/15562/24381.jpg",
       "name": "Коваленко Николай",
-      "team": {
-        "id": 16,
-        "khl_id": 2,
-        "name": "ЦСКА",
-        "location": "Москва"
-      }
+      "team": null
     },
     {
       "id": 38687,
@@ -4361,7 +4346,7 @@
       "id": 48595,
       "shirt_number": 86,
       "khl_id": 42454,
-      "image": "https://www.khl.ru/img/teamplayers_db/15463/42454.jpg",
+      "image": "https://www.khl.ru/img/teamplayers_db/15552/42454.jpg",
       "name": "Куричев Никита",
       "team": {
         "id": 30,

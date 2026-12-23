@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T15:08:09.373849+05:00",
+  "updated_at": "2026-12-24T00:01:38.608484+05:00",
   "source": "KHL Webcaster teams_v2.json",
   "record_count": 22,
   "data": [
@@ -57,11 +57,11 @@
     },
     {
       "team": {
-        "id": 8,
-        "khl_id": 719,
-        "name": "Динамо М",
-        "location": "Москва",
-        "image": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdi/team_pics/8/original/dynamo_msk_2019__200x200.png",
+        "id": 42,
+        "khl_id": 56,
+        "name": "Северсталь",
+        "location": "Череповец",
+        "image": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdc/team_pics/42/original/severstal_2021__200x200.png",
         "division": "Дивизион Тарасова",
         "division_key": "tarasov",
         "conference": "Конференция «Запад»",
@@ -83,11 +83,11 @@
     },
     {
       "team": {
-        "id": 42,
-        "khl_id": 56,
-        "name": "Северсталь",
-        "location": "Череповец",
-        "image": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdc/team_pics/42/original/severstal_2021__200x200.png",
+        "id": 8,
+        "khl_id": 719,
+        "name": "Динамо М",
+        "location": "Москва",
+        "image": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdi/team_pics/8/original/dynamo_msk_2019__200x200.png",
         "division": "Дивизион Тарасова",
         "division_key": "tarasov",
         "conference": "Конференция «Запад»",
@@ -105,19 +105,6 @@
         "division_key": "kharlamov",
         "conference": "Конференция «Восток»",
         "conference_key": "east"
-      }
-    },
-    {
-      "team": {
-        "id": 18,
-        "khl_id": 7,
-        "name": "Спартак",
-        "location": "Москва",
-        "image": "",
-        "division": "Дивизион Боброва",
-        "division_key": "bobrov",
-        "conference": "Конференция «Запад»",
-        "conference_key": "west"
       }
     },
     {
@@ -142,6 +129,19 @@
         "image": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdc/team_pics/38/original/dinamo_mn_2019_alternative__200x200.png",
         "division": "Дивизион Тарасова",
         "division_key": "tarasov",
+        "conference": "Конференция «Запад»",
+        "conference_key": "west"
+      }
+    },
+    {
+      "team": {
+        "id": 18,
+        "khl_id": 7,
+        "name": "Спартак",
+        "location": "Москва",
+        "image": "",
+        "division": "Дивизион Боброва",
+        "division_key": "bobrov",
         "conference": "Конференция «Запад»",
         "conference_key": "west"
       }
