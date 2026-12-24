@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated_at": "2026-12-24T15:27:05.399052+05:00",
+  "updated_at": "2026-12-24T23:46:41.265038+05:00",
   "matches": [
     {
       "id": "3001715",
@@ -8,7 +8,7 @@
       "home": "Лада",
       "away": "Автомобилист",
       "name": "Лада — Автомобилист",
-      "status": "not_yet_started"
+      "status": "finished"
     },
     {
       "id": "3001723",
@@ -16,7 +16,7 @@
       "home": "Драконы",
       "away": "Динамо М",
       "name": "Драконы — Динамо М",
-      "status": "not_yet_started"
+      "status": "in_progress"
     },
     {
       "id": "3001719",
@@ -24,7 +24,7 @@
       "home": "Локомотив",
       "away": "ЦСКА",
       "name": "Локомотив — ЦСКА",
-      "status": "not_yet_started"
+      "status": "in_progress"
     }
   ]
 }

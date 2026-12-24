@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-24T15:27:05.399052+05:00",
+  "updated_at": "2026-12-24T23:46:41.265038+05:00",
   "source": "KHL Webcaster players_v2_light.json",
-  "record_count": 829,
+  "record_count": 830,
   "data": [
     {
       "id": 50788,
@@ -3179,7 +3179,12 @@
       "khl_id": 45202,
       "image": "https://www.khl.ru/img/teamplayers_db/15551/45202.jpg",
       "name": "Казанцев Яков",
-      "team": null
+      "team": {
+        "id": 26,
+        "khl_id": 1,
+        "name": "Локомотив",
+        "location": "Ярославль"
+      }
     },
     {
       "id": 40871,
@@ -3632,12 +3637,7 @@
       "khl_id": 42364,
       "image": "https://www.khl.ru/img/teamplayers_db/15558/42364.jpg",
       "name": "Кожушко Силантий",
-      "team": {
-        "id": 18,
-        "khl_id": 7,
-        "name": "Спартак",
-        "location": "Москва"
-      }
+      "team": null
     },
     {
       "id": 42139,
@@ -5696,6 +5696,19 @@
       }
     },
     {
+      "id": 9031,
+      "shirt_number": 91,
+      "khl_id": 25429,
+      "image": "https://www.khl.ru/img/teamplayers_db/14806/25429.jpg",
+      "name": "О'Делл Эрик",
+      "team": {
+        "id": 315,
+        "khl_id": 568,
+        "name": "Драконы",
+        "location": "Шанхай"
+      }
+    },
+    {
       "id": 49964,
       "shirt_number": 96,
       "khl_id": 46627,
@@ -6955,12 +6968,7 @@
       "khl_id": 45080,
       "image": "https://www.khl.ru/img/teamplayers_db/15556/45080.jpg",
       "name": "Рябов Иван Мак.",
-      "team": {
-        "id": 24,
-        "khl_id": 29,
-        "name": "Сибирь",
-        "location": "Новосибирск"
-      }
+      "team": null
     },
     {
       "id": 44567,
@@ -6981,7 +6989,12 @@
       "khl_id": 44257,
       "image": "https://www.khl.ru/img/teamplayers_db/15549/44257.jpg",
       "name": "Рябыкин Елисей",
-      "team": null
+      "team": {
+        "id": 8,
+        "khl_id": 719,
+        "name": "Динамо М",
+        "location": "Москва"
+      }
     },
     {
       "id": 50448,
@@ -7081,7 +7094,12 @@
       "khl_id": 42471,
       "image": "https://www.khl.ru/img/teamplayers_db/15548/42471.jpg",
       "name": "Салыго Николай",
-      "team": null
+      "team": {
+        "id": 38,
+        "khl_id": 207,
+        "name": "Динамо Мн",
+        "location": "Минск"
+      }
     },
     {
       "id": 4953,
@@ -7207,7 +7225,12 @@
       "khl_id": 42787,
       "image": "https://www.khl.ru/img/teamplayers_db/15551/42787.jpg",
       "name": "Сафонов Степан",
-      "team": null
+      "team": {
+        "id": 26,
+        "khl_id": 1,
+        "name": "Локомотив",
+        "location": "Ярославль"
+      }
     },
     {
       "id": 5139,
@@ -8757,15 +8780,15 @@
     },
     {
       "id": 5723,
-      "shirt_number": 32,
+      "shirt_number": 31,
       "khl_id": 19035,
       "image": "https://www.khl.ru/img/teamplayers_db/15563/19035.jpg",
       "name": "Хрипунов Степан",
       "team": {
-        "id": 315,
-        "khl_id": 568,
-        "name": "Драконы",
-        "location": "Шанхай"
+        "id": 105,
+        "khl_id": 66,
+        "name": "Лада",
+        "location": "Тольятти"
       }
     },
     {
@@ -8927,15 +8950,15 @@
     },
     {
       "id": 44379,
-      "shirt_number": 12,
+      "shirt_number": 92,
       "khl_id": 21259,
       "image": "https://www.khl.ru/img/teamplayers_db/15563/21259.jpg",
       "name": "Чернов Артём А.",
       "team": {
-        "id": 315,
-        "khl_id": 568,
-        "name": "Драконы",
-        "location": "Шанхай"
+        "id": 105,
+        "khl_id": 66,
+        "name": "Лада",
+        "location": "Тольятти"
       }
     },
     {
@@ -9041,7 +9064,12 @@
       "khl_id": 43488,
       "image": "https://www.khl.ru/img/teamplayers_db/15548/43488.jpg",
       "name": "Чухраев Арсений",
-      "team": null
+      "team": {
+        "id": 38,
+        "khl_id": 207,
+        "name": "Динамо Мн",
+        "location": "Минск"
+      }
     },
     {
       "id": 50692,

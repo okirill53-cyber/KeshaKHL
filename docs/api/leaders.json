@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T15:27:05.399052+05:00",
+  "updated_at": "2026-12-24T23:46:41.265038+05:00",
   "source": "KHL Webcaster leaders_v2.json",
   "record_count": 14,
   "data": [
@@ -1237,6 +1237,51 @@
           ]
         },
         {
+          "id": 25433,
+          "khl_id": 27076,
+          "name": "Галкин Владимир",
+          "image": "https://www.khl.ru/img/teamplayers_db/15543/27076.jpg",
+          "shirt_number": 1,
+          "role_key": "goaltender",
+          "team": {
+            "id": 56,
+            "khl_id": 190,
+            "name": "Автомобилист",
+            "location": "Екатеринбург"
+          },
+          "pos": "5",
+          "stats": [
+            {
+              "id": "sv_pct",
+              "title": "Процент отраженных бросков",
+              "val": 93.4,
+              "max": 94.5,
+              "leading": true
+            },
+            {
+              "id": "gp",
+              "title": "Игры",
+              "val": 15.0,
+              "max": 33.0,
+              "leading": false
+            },
+            {
+              "id": "sv",
+              "title": "Отражено бросков",
+              "val": 384.0,
+              "max": 841.0,
+              "leading": false
+            },
+            {
+              "id": "w",
+              "title": "Выигрыши",
+              "val": 7.0,
+              "max": 19.0,
+              "leading": false
+            }
+          ]
+        },
+        {
           "id": 49380,
           "khl_id": 24761,
           "name": "Хёукеланд Хенрик",
@@ -1249,7 +1294,7 @@
             "name": "Трактор",
             "location": "Челябинск"
           },
-          "pos": "5",
+          "pos": "6",
           "stats": [
             {
               "id": "sv_pct",
@@ -1294,7 +1339,7 @@
             "name": "Нефтехимик",
             "location": "Нижнекамск"
           },
-          "pos": "6",
+          "pos": "7",
           "stats": [
             {
               "id": "sv_pct",
@@ -1321,51 +1366,6 @@
               "id": "w",
               "title": "Выигрыши",
               "val": 11.0,
-              "max": 19.0,
-              "leading": false
-            }
-          ]
-        },
-        {
-          "id": 25433,
-          "khl_id": 27076,
-          "name": "Галкин Владимир",
-          "image": "https://www.khl.ru/img/teamplayers_db/15543/27076.jpg",
-          "shirt_number": 1,
-          "role_key": "goaltender",
-          "team": {
-            "id": 56,
-            "khl_id": 190,
-            "name": "Автомобилист",
-            "location": "Екатеринбург"
-          },
-          "pos": "7",
-          "stats": [
-            {
-              "id": "sv_pct",
-              "title": "Процент отраженных бросков",
-              "val": 93.2,
-              "max": 94.5,
-              "leading": true
-            },
-            {
-              "id": "gp",
-              "title": "Игры",
-              "val": 14.0,
-              "max": 33.0,
-              "leading": false
-            },
-            {
-              "id": "sv",
-              "title": "Отражено бросков",
-              "val": 355.0,
-              "max": 841.0,
-              "leading": false
-            },
-            {
-              "id": "w",
-              "title": "Выигрыши",
-              "val": 6.0,
               "max": 19.0,
               "leading": false
             }
@@ -1782,6 +1782,51 @@
           ]
         },
         {
+          "id": 46995,
+          "khl_id": 45421,
+          "name": "Спронг Даниэль",
+          "image": "https://www.khl.ru/img/teamplayers_db/15543/45421.jpg",
+          "shirt_number": 11,
+          "role_key": "forward",
+          "team": {
+            "id": 56,
+            "khl_id": 190,
+            "name": "Автомобилист",
+            "location": "Екатеринбург"
+          },
+          "pos": "7",
+          "stats": [
+            {
+              "id": "g",
+              "title": "Голы",
+              "val": 15.0,
+              "max": 22.0,
+              "leading": true
+            },
+            {
+              "id": "gp",
+              "title": "Игры",
+              "val": 32.0,
+              "max": 39.0,
+              "leading": false
+            },
+            {
+              "id": "pm",
+              "title": "+/-",
+              "val": 1.0,
+              "max": 24.0,
+              "leading": false
+            },
+            {
+              "id": "pim",
+              "title": "Время штрафа",
+              "val": 27.0,
+              "max": 63.0,
+              "leading": false
+            }
+          ]
+        },
+        {
           "id": 27301,
           "khl_id": 16657,
           "name": "Яшкин Дмитрий",
@@ -1794,7 +1839,7 @@
             "name": "Драконы",
             "location": "Шанхай"
           },
-          "pos": "7",
+          "pos": "8",
           "stats": [
             {
               "id": "g",
@@ -1821,51 +1866,6 @@
               "id": "pim",
               "title": "Время штрафа",
               "val": 22.0,
-              "max": 63.0,
-              "leading": false
-            }
-          ]
-        },
-        {
-          "id": 46995,
-          "khl_id": 45421,
-          "name": "Спронг Даниэль",
-          "image": "https://www.khl.ru/img/teamplayers_db/15543/45421.jpg",
-          "shirt_number": 11,
-          "role_key": "forward",
-          "team": {
-            "id": 56,
-            "khl_id": 190,
-            "name": "Автомобилист",
-            "location": "Екатеринбург"
-          },
-          "pos": "8",
-          "stats": [
-            {
-              "id": "g",
-              "title": "Голы",
-              "val": 14.0,
-              "max": 22.0,
-              "leading": true
-            },
-            {
-              "id": "gp",
-              "title": "Игры",
-              "val": 31.0,
-              "max": 39.0,
-              "leading": false
-            },
-            {
-              "id": "pm",
-              "title": "+/-",
-              "val": 1.0,
-              "max": 24.0,
-              "leading": false
-            },
-            {
-              "id": "pim",
-              "title": "Время штрафа",
-              "val": 27.0,
               "max": 63.0,
               "leading": false
             }
@@ -2741,6 +2741,53 @@
           ]
         },
         {
+          "id": 25433,
+          "khl_id": 27076,
+          "name": "Галкин Владимир",
+          "image": "https://www.khl.ru/img/teamplayers_db/15543/27076.jpg",
+          "shirt_number": 1,
+          "role_key": "goaltender",
+          "team": {
+            "id": 56,
+            "khl_id": 190,
+            "name": "Автомобилист",
+            "location": "Екатеринбург"
+          },
+          "pos": "8",
+          "stats": [
+            {
+              "id": "gaa",
+              "title": "Коэффициент надежности",
+              "val": 1.95,
+              "max": 3.37,
+              "leading": true,
+              "min": 1.5,
+              "show_label": true
+            },
+            {
+              "id": "gp",
+              "title": "Игры",
+              "val": 15.0,
+              "max": 33.0,
+              "leading": false
+            },
+            {
+              "id": "w",
+              "title": "Выигрыши",
+              "val": 7.0,
+              "max": 19.0,
+              "leading": false
+            },
+            {
+              "id": "sv",
+              "title": "Отражено бросков",
+              "val": 384.0,
+              "max": 841.0,
+              "leading": false
+            }
+          ]
+        },
+        {
           "id": 5695,
           "khl_id": 21516,
           "name": "Красоткин Антон",
@@ -2753,7 +2800,7 @@
             "name": "Сибирь",
             "location": "Новосибирск"
           },
-          "pos": "8",
+          "pos": "9",
           "stats": [
             {
               "id": "gaa",
@@ -2800,7 +2847,7 @@
             "name": "Ак Барс",
             "location": "Казань"
           },
-          "pos": "9",
+          "pos": "10",
           "stats": [
             {
               "id": "gaa",
@@ -2829,53 +2876,6 @@
               "id": "sv",
               "title": "Отражено бросков",
               "val": 609.0,
-              "max": 841.0,
-              "leading": false
-            }
-          ]
-        },
-        {
-          "id": 25433,
-          "khl_id": 27076,
-          "name": "Галкин Владимир",
-          "image": "https://www.khl.ru/img/teamplayers_db/15543/27076.jpg",
-          "shirt_number": 1,
-          "role_key": "goaltender",
-          "team": {
-            "id": 56,
-            "khl_id": 190,
-            "name": "Автомобилист",
-            "location": "Екатеринбург"
-          },
-          "pos": "10",
-          "stats": [
-            {
-              "id": "gaa",
-              "title": "Коэффициент надежности",
-              "val": 2.02,
-              "max": 3.37,
-              "leading": true,
-              "min": 1.5,
-              "show_label": true
-            },
-            {
-              "id": "gp",
-              "title": "Игры",
-              "val": 14.0,
-              "max": 33.0,
-              "leading": false
-            },
-            {
-              "id": "w",
-              "title": "Выигрыши",
-              "val": 6.0,
-              "max": 19.0,
-              "leading": false
-            },
-            {
-              "id": "sv",
-              "title": "Отражено бросков",
-              "val": 355.0,
               "max": 841.0,
               "leading": false
             }
@@ -4227,6 +4227,51 @@
           ]
         },
         {
+          "id": 38083,
+          "khl_id": 40130,
+          "name": "Каштанов Артём",
+          "image": "https://www.khl.ru/img/teamplayers_db/15543/40130.jpg",
+          "shirt_number": 76,
+          "role_key": "forward",
+          "team": {
+            "id": 56,
+            "khl_id": 190,
+            "name": "Автомобилист",
+            "location": "Екатеринбург"
+          },
+          "pos": "2",
+          "stats": [
+            {
+              "id": "pm",
+              "title": "+/-",
+              "val": 22.0,
+              "max": 24.0,
+              "leading": true
+            },
+            {
+              "id": "gp",
+              "title": "Игры",
+              "val": 37.0,
+              "max": 39.0,
+              "leading": false
+            },
+            {
+              "id": "pts",
+              "title": "Очки",
+              "val": 17.0,
+              "max": 36.0,
+              "leading": false
+            },
+            {
+              "id": "pim",
+              "title": "Время штрафа",
+              "val": 4.0,
+              "max": 63.0,
+              "leading": false
+            }
+          ]
+        },
+        {
           "id": 32297,
           "khl_id": 35061,
           "name": "Полтапов Прохор",
@@ -4239,7 +4284,7 @@
             "name": "ЦСКА",
             "location": "Москва"
           },
-          "pos": "2",
+          "pos": "3",
           "stats": [
             {
               "id": "pm",
@@ -4266,51 +4311,6 @@
               "id": "pim",
               "title": "Время штрафа",
               "val": 8.0,
-              "max": 63.0,
-              "leading": false
-            }
-          ]
-        },
-        {
-          "id": 38083,
-          "khl_id": 40130,
-          "name": "Каштанов Артём",
-          "image": "https://www.khl.ru/img/teamplayers_db/15543/40130.jpg",
-          "shirt_number": 76,
-          "role_key": "forward",
-          "team": {
-            "id": 56,
-            "khl_id": 190,
-            "name": "Автомобилист",
-            "location": "Екатеринбург"
-          },
-          "pos": "3",
-          "stats": [
-            {
-              "id": "pm",
-              "title": "+/-",
-              "val": 22.0,
-              "max": 24.0,
-              "leading": true
-            },
-            {
-              "id": "gp",
-              "title": "Игры",
-              "val": 36.0,
-              "max": 39.0,
-              "leading": false
-            },
-            {
-              "id": "pts",
-              "title": "Очки",
-              "val": 17.0,
-              "max": 36.0,
-              "leading": false
-            },
-            {
-              "id": "pim",
-              "title": "Время штрафа",
-              "val": 2.0,
               "max": 63.0,
               "leading": false
             }
@@ -4497,51 +4497,6 @@
           ]
         },
         {
-          "id": 25409,
-          "khl_id": 25396,
-          "name": "Денежкин Максим",
-          "image": "https://www.khl.ru/img/teamplayers_db/15543/25396.jpg",
-          "shirt_number": 24,
-          "role_key": "forward",
-          "team": {
-            "id": 56,
-            "khl_id": 190,
-            "name": "Автомобилист",
-            "location": "Екатеринбург"
-          },
-          "pos": "8",
-          "stats": [
-            {
-              "id": "pm",
-              "title": "+/-",
-              "val": 19.0,
-              "max": 24.0,
-              "leading": true
-            },
-            {
-              "id": "gp",
-              "title": "Игры",
-              "val": 34.0,
-              "max": 39.0,
-              "leading": false
-            },
-            {
-              "id": "pts",
-              "title": "Очки",
-              "val": 20.0,
-              "max": 36.0,
-              "leading": false
-            },
-            {
-              "id": "pim",
-              "title": "Время штрафа",
-              "val": 10.0,
-              "max": 63.0,
-              "leading": false
-            }
-          ]
-        },
-        {
           "id": 23001,
           "khl_id": 17991,
           "name": "Толчинский Сергей",
@@ -4554,7 +4509,7 @@
             "name": "Металлург Мг",
             "location": "Магнитогорск"
           },
-          "pos": "9",
+          "pos": "8",
           "stats": [
             {
               "id": "pm",
@@ -4581,6 +4536,51 @@
               "id": "pim",
               "title": "Время штрафа",
               "val": 16.0,
+              "max": 63.0,
+              "leading": false
+            }
+          ]
+        },
+        {
+          "id": 25409,
+          "khl_id": 25396,
+          "name": "Денежкин Максим",
+          "image": "https://www.khl.ru/img/teamplayers_db/15543/25396.jpg",
+          "shirt_number": 24,
+          "role_key": "forward",
+          "team": {
+            "id": 56,
+            "khl_id": 190,
+            "name": "Автомобилист",
+            "location": "Екатеринбург"
+          },
+          "pos": "9",
+          "stats": [
+            {
+              "id": "pm",
+              "title": "+/-",
+              "val": 18.0,
+              "max": 24.0,
+              "leading": true
+            },
+            {
+              "id": "gp",
+              "title": "Игры",
+              "val": 35.0,
+              "max": 39.0,
+              "leading": false
+            },
+            {
+              "id": "pts",
+              "title": "Очки",
+              "val": 20.0,
+              "max": 36.0,
+              "leading": false
+            },
+            {
+              "id": "pim",
+              "title": "Время штрафа",
+              "val": 10.0,
               "max": 63.0,
               "leading": false
             }
