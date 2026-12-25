@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T23:46:41.265038+05:00",
+  "updated_at": "2026-12-25T06:21:46.997465+05:00",
   "source": "KHL Webcaster events_v2",
   "season": 2027,
   "count": 748,
@@ -3314,7 +3314,7 @@
       "home": "Драконы",
       "away": "Динамо М",
       "name": "Драконы — Динамо М",
-      "status": "in_progress"
+      "status": "finished"
     },
     {
       "id": "3001719",
@@ -3322,7 +3322,7 @@
       "home": "Локомотив",
       "away": "ЦСКА",
       "name": "Локомотив — ЦСКА",
-      "status": "in_progress"
+      "status": "finished"
     },
     {
       "id": "3001727",

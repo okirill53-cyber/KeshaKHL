@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T23:46:41.265038+05:00",
+  "updated_at": "2026-12-25T06:21:46.997465+05:00",
   "source": "KHL Webcaster players_v2_light.json",
   "record_count": 830,
   "data": [
@@ -5699,7 +5699,7 @@
       "id": 9031,
       "shirt_number": 91,
       "khl_id": 25429,
-      "image": "https://www.khl.ru/img/teamplayers_db/14806/25429.jpg",
+      "image": "https://www.khl.ru/img/teamplayers_db/15563/25429.jpg",
       "name": "О'Делл Эрик",
       "team": {
         "id": 315,
@@ -6588,7 +6588,12 @@
       "khl_id": 44301,
       "image": "https://www.khl.ru/img/teamplayers_db/15559/44301.jpg",
       "name": "Пугачёв Глеб",
-      "team": null
+      "team": {
+        "id": 22,
+        "khl_id": 26,
+        "name": "Торпедо",
+        "location": "Нижний Новгород"
+      }
     },
     {
       "id": 50136,
@@ -6976,12 +6981,7 @@
       "khl_id": 40920,
       "image": "https://www.khl.ru/img/teamplayers_db/15558/40920.jpg",
       "name": "Рябов Иван Мих.",
-      "team": {
-        "id": 18,
-        "khl_id": 7,
-        "name": "Спартак",
-        "location": "Москва"
-      }
+      "team": null
     },
     {
       "id": 50568,
@@ -7010,7 +7010,12 @@
       "khl_id": 44302,
       "image": "https://www.khl.ru/img/teamplayers_db/15559/44302.jpg",
       "name": "Сабитов Марат Р.",
-      "team": null
+      "team": {
+        "id": 22,
+        "khl_id": 26,
+        "name": "Торпедо",
+        "location": "Нижний Новгород"
+      }
     },
     {
       "id": 50268,
@@ -7974,12 +7979,7 @@
       "khl_id": 34580,
       "image": "https://www.khl.ru/img/teamplayers_db/15545/34580.jpg",
       "name": "Терехов Семён",
-      "team": {
-        "id": 40,
-        "khl_id": 53,
-        "name": "Ак Барс",
-        "location": "Казань"
-      }
+      "team": null
     },
     {
       "id": 45131,
@@ -8782,7 +8782,7 @@
       "id": 5723,
       "shirt_number": 31,
       "khl_id": 19035,
-      "image": "https://www.khl.ru/img/teamplayers_db/15563/19035.jpg",
+      "image": "https://www.khl.ru/img/teamplayers_db/15550/19035.jpg",
       "name": "Хрипунов Степан",
       "team": {
         "id": 105,
@@ -8952,7 +8952,7 @@
       "id": 44379,
       "shirt_number": 92,
       "khl_id": 21259,
-      "image": "https://www.khl.ru/img/teamplayers_db/15563/21259.jpg",
+      "image": "https://www.khl.ru/img/teamplayers_db/15550/21259.jpg",
       "name": "Чернов Артём А.",
       "team": {
         "id": 105,

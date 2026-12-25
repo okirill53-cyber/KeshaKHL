@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T23:46:41.265038+05:00",
+  "updated_at": "2026-12-25T06:21:46.997465+05:00",
   "source": "KHL Webcaster teams_v2.json",
   "record_count": 22,
   "data": [
@@ -44,6 +44,19 @@
     },
     {
       "team": {
+        "id": 8,
+        "khl_id": 719,
+        "name": "Динамо М",
+        "location": "Москва",
+        "image": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdi/team_pics/8/original/dynamo_msk_2019__200x200.png",
+        "division": "Дивизион Тарасова",
+        "division_key": "tarasov",
+        "conference": "Конференция «Запад»",
+        "conference_key": "west"
+      }
+    },
+    {
+      "team": {
         "id": 22,
         "khl_id": 26,
         "name": "Торпедо",
@@ -79,19 +92,6 @@
         "division_key": "chernyshev",
         "conference": "Конференция «Восток»",
         "conference_key": "east"
-      }
-    },
-    {
-      "team": {
-        "id": 8,
-        "khl_id": 719,
-        "name": "Динамо М",
-        "location": "Москва",
-        "image": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdi/team_pics/8/original/dynamo_msk_2019__200x200.png",
-        "division": "Дивизион Тарасова",
-        "division_key": "tarasov",
-        "conference": "Конференция «Запад»",
-        "conference_key": "west"
       }
     },
     {
