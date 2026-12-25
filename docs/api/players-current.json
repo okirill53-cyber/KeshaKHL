@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T15:38:54.242244+05:00",
+  "updated_at": "2026-12-25T23:44:45.536632+05:00",
   "source": "KHL Webcaster players_v2_light.json",
   "record_count": 830,
   "data": [
@@ -90,12 +90,7 @@
       "khl_id": 35353,
       "image": "https://www.khl.ru/img/teamplayers_db/15557/35353.jpg",
       "name": "Аймурзин Данил",
-      "team": {
-        "id": 44,
-        "khl_id": 24,
-        "name": "СКА",
-        "location": "Санкт-Петербург"
-      }
+      "team": null
     },
     {
       "id": 38403,
@@ -941,7 +936,12 @@
       "khl_id": 30315,
       "image": "https://www.khl.ru/img/teamplayers_db/15555/30315.jpg",
       "name": "Буренов Николай",
-      "team": null
+      "team": {
+        "id": 42,
+        "khl_id": 56,
+        "name": "Северсталь",
+        "location": "Череповец"
+      }
     },
     {
       "id": 50220,
@@ -3082,12 +3082,7 @@
       "khl_id": 25400,
       "image": "https://www.khl.ru/img/teamplayers_db/15551/25400.jpg",
       "name": "Исаев Даниил А.",
-      "team": {
-        "id": 26,
-        "khl_id": 1,
-        "name": "Локомотив",
-        "location": "Ярославль"
-      }
+      "team": null
     },
     {
       "id": 44575,
@@ -3713,7 +3708,12 @@
       "khl_id": 31271,
       "image": "https://www.khl.ru/img/teamplayers_db/15545/31271.jpg",
       "name": "Комков Денис",
-      "team": null
+      "team": {
+        "id": 40,
+        "khl_id": 53,
+        "name": "Ак Барс",
+        "location": "Казань"
+      }
     },
     {
       "id": 42759,
@@ -4029,7 +4029,12 @@
       "khl_id": 41364,
       "image": "https://www.khl.ru/img/teamplayers_db/15552/41364.jpg",
       "name": "Крамзин Егор",
-      "team": null
+      "team": {
+        "id": 30,
+        "khl_id": 37,
+        "name": "Металлург Мг",
+        "location": "Магнитогорск"
+      }
     },
     {
       "id": 3789,
@@ -4348,12 +4353,7 @@
       "khl_id": 42454,
       "image": "https://www.khl.ru/img/teamplayers_db/15552/42454.jpg",
       "name": "Куричев Никита",
-      "team": {
-        "id": 30,
-        "khl_id": 37,
-        "name": "Металлург Мг",
-        "location": "Магнитогорск"
-      }
+      "team": null
     },
     {
       "id": 46563,
@@ -5249,7 +5249,12 @@
       "khl_id": 31778,
       "image": "https://www.khl.ru/img/teamplayers_db/15550/31778.jpg",
       "name": "Мишуров Андрей",
-      "team": null
+      "team": {
+        "id": 105,
+        "khl_id": 66,
+        "name": "Лада",
+        "location": "Тольятти"
+      }
     },
     {
       "id": 19169,
@@ -5727,12 +5732,7 @@
       "khl_id": 41166,
       "image": "https://www.khl.ru/img/teamplayers_db/15550/41166.jpg",
       "name": "Овчарик Данила",
-      "team": {
-        "id": 105,
-        "khl_id": 66,
-        "name": "Лада",
-        "location": "Тольятти"
-      }
+      "team": null
     },
     {
       "id": 29165,
@@ -5839,7 +5839,12 @@
       "khl_id": 42941,
       "image": "https://www.khl.ru/img/teamplayers_db/15547/42941.jpg",
       "name": "Оразов Бейбарыс",
-      "team": null
+      "team": {
+        "id": 46,
+        "khl_id": 198,
+        "name": "Барыс",
+        "location": "Астана"
+      }
     },
     {
       "id": 16431,
@@ -5941,12 +5946,7 @@
       "khl_id": 44950,
       "image": "https://www.khl.ru/img/teamplayers_db/15552/44950.jpg",
       "name": "Павлинский Василий",
-      "team": {
-        "id": 30,
-        "khl_id": 37,
-        "name": "Металлург Мг",
-        "location": "Магнитогорск"
-      }
+      "team": null
     },
     {
       "id": 35867,
@@ -6074,7 +6074,12 @@
       "khl_id": 32987,
       "image": "https://www.khl.ru/img/teamplayers_db/15558/32987.jpg",
       "name": "Пашин Александр",
-      "team": null
+      "team": {
+        "id": 18,
+        "khl_id": 7,
+        "name": "Спартак",
+        "location": "Москва"
+      }
     },
     {
       "id": 21937,
@@ -6910,7 +6915,12 @@
       "khl_id": 44951,
       "image": "https://www.khl.ru/img/teamplayers_db/15552/44951.jpg",
       "name": "Руцкий Максим",
-      "team": null
+      "team": {
+        "id": 30,
+        "khl_id": 37,
+        "name": "Металлург Мг",
+        "location": "Магнитогорск"
+      }
     },
     {
       "id": 28749,
@@ -9051,12 +9061,7 @@
       "khl_id": 19449,
       "image": "https://www.khl.ru/img/teamplayers_db/15555/19449.jpg",
       "name": "Чуркин Андрей",
-      "team": {
-        "id": 42,
-        "khl_id": 56,
-        "name": "Северсталь",
-        "location": "Череповец"
-      }
+      "team": null
     },
     {
       "id": 50284,

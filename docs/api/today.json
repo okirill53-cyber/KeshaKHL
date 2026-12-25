@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "updated_at": "2026-12-25T15:38:54.242244+05:00",
+  "updated_at": "2026-12-25T23:44:45.536632+05:00",
   "matches": [
     {
       "id": "3001727",
@@ -8,7 +8,7 @@
       "home": "Амур",
       "away": "Адмирал",
       "name": "Амур — Адмирал",
-      "status": "in_progress"
+      "status": "finished"
     },
     {
       "id": "3001735",
@@ -16,7 +16,7 @@
       "home": "Металлург Мг",
       "away": "Авангард",
       "name": "Металлург Мг — Авангард",
-      "status": "not_yet_started"
+      "status": "finished"
     },
     {
       "id": "3001739",
@@ -24,7 +24,7 @@
       "home": "Барыс",
       "away": "Трактор",
       "name": "Барыс — Трактор",
-      "status": "not_yet_started"
+      "status": "finished"
     },
     {
       "id": "3001731",
@@ -32,7 +32,7 @@
       "home": "Нефтехимик",
       "away": "Ак Барс",
       "name": "Нефтехимик — Ак Барс",
-      "status": "not_yet_started"
+      "status": "finished"
     }
   ]
 }
