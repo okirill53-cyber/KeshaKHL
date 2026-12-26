@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T15:05:06.362304+05:00",
+  "updated_at": "2026-12-26T22:41:31.686989+05:00",
   "source": "KHL Webcaster teams_v2.json",
   "record_count": 22,
   "data": [
@@ -44,6 +44,19 @@
     },
     {
       "team": {
+        "id": 42,
+        "khl_id": 56,
+        "name": "Северсталь",
+        "location": "Череповец",
+        "image": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdc/team_pics/42/original/severstal_2021__200x200.png",
+        "division": "Дивизион Тарасова",
+        "division_key": "tarasov",
+        "conference": "Конференция «Запад»",
+        "conference_key": "west"
+      }
+    },
+    {
+      "team": {
         "id": 10,
         "khl_id": 34,
         "name": "Авангард",
@@ -83,19 +96,6 @@
     },
     {
       "team": {
-        "id": 42,
-        "khl_id": 56,
-        "name": "Северсталь",
-        "location": "Череповец",
-        "image": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdc/team_pics/42/original/severstal_2021__200x200.png",
-        "division": "Дивизион Тарасова",
-        "division_key": "tarasov",
-        "conference": "Конференция «Запад»",
-        "conference_key": "west"
-      }
-    },
-    {
-      "team": {
         "id": 28,
         "khl_id": 25,
         "name": "Трактор",
@@ -118,19 +118,6 @@
         "division_key": "kharlamov",
         "conference": "Конференция «Восток»",
         "conference_key": "east"
-      }
-    },
-    {
-      "team": {
-        "id": 38,
-        "khl_id": 207,
-        "name": "Динамо Мн",
-        "location": "Минск",
-        "image": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdc/team_pics/38/original/dinamo_mn_2019_alternative__200x200.png",
-        "division": "Дивизион Тарасова",
-        "division_key": "tarasov",
-        "conference": "Конференция «Запад»",
-        "conference_key": "west"
       }
     },
     {
@@ -161,15 +148,15 @@
     },
     {
       "team": {
-        "id": 12,
-        "khl_id": 54,
-        "name": "Амур",
-        "location": "Хабаровск",
-        "image": "https://thumbs.webcaster.pro/rec-2-2.webcaster.pro/fc/sdc/team_pics/12/original/amur_2015__200x200.png",
-        "division": "Дивизион Чернышева",
-        "division_key": "chernyshev",
-        "conference": "Конференция «Восток»",
-        "conference_key": "east"
+        "id": 38,
+        "khl_id": 207,
+        "name": "Динамо Мн",
+        "location": "Минск",
+        "image": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdc/team_pics/38/original/dinamo_mn_2019_alternative__200x200.png",
+        "division": "Дивизион Тарасова",
+        "division_key": "tarasov",
+        "conference": "Конференция «Запад»",
+        "conference_key": "west"
       }
     },
     {
@@ -179,6 +166,19 @@
         "name": "Салават Юлаев",
         "location": "Уфа",
         "image": "https://thumbs.webcaster.pro/rec-2-19.webcaster.pro/fc/sdc2/team_pics/32/original/salavat_yulaev_2020__200x200.png",
+        "division": "Дивизион Чернышева",
+        "division_key": "chernyshev",
+        "conference": "Конференция «Восток»",
+        "conference_key": "east"
+      }
+    },
+    {
+      "team": {
+        "id": 12,
+        "khl_id": 54,
+        "name": "Амур",
+        "location": "Хабаровск",
+        "image": "https://thumbs.webcaster.pro/rec-2-2.webcaster.pro/fc/sdc/team_pics/12/original/amur_2015__200x200.png",
         "division": "Дивизион Чернышева",
         "division_key": "chernyshev",
         "conference": "Конференция «Восток»",

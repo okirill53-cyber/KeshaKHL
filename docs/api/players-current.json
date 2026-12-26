@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T15:05:06.362304+05:00",
+  "updated_at": "2026-12-26T22:41:31.686989+05:00",
   "source": "KHL Webcaster players_v2_light.json",
   "record_count": 830,
   "data": [
@@ -2555,12 +2555,7 @@
       "khl_id": 42781,
       "image": "https://www.khl.ru/img/teamplayers_db/15551/42781.jpg",
       "name": "Емельянов Кирилл Д.",
-      "team": {
-        "id": 26,
-        "khl_id": 1,
-        "name": "Локомотив",
-        "location": "Ярославль"
-      }
+      "team": null
     },
     {
       "id": 26725,
@@ -3174,12 +3169,7 @@
       "khl_id": 45202,
       "image": "https://www.khl.ru/img/teamplayers_db/15551/45202.jpg",
       "name": "Казанцев Яков",
-      "team": {
-        "id": 26,
-        "khl_id": 1,
-        "name": "Локомотив",
-        "location": "Ярославль"
-      }
+      "team": null
     },
     {
       "id": 40871,
@@ -3891,12 +3881,7 @@
       "khl_id": 31007,
       "image": "https://www.khl.ru/img/teamplayers_db/15546/31007.jpg",
       "name": "Костенко Дмитрий",
-      "team": {
-        "id": 12,
-        "khl_id": 54,
-        "name": "Амур",
-        "location": "Хабаровск"
-      }
+      "team": null
     },
     {
       "id": 3281,
@@ -4588,12 +4573,7 @@
       "khl_id": 39307,
       "image": "https://www.khl.ru/img/teamplayers_db/15550/39307.jpg",
       "name": "Лукин Александр Ан.",
-      "team": {
-        "id": 105,
-        "khl_id": 66,
-        "name": "Лада",
-        "location": "Тольятти"
-      }
+      "team": null
     },
     {
       "id": 29061,
@@ -5732,7 +5712,12 @@
       "khl_id": 41166,
       "image": "https://www.khl.ru/img/teamplayers_db/15550/41166.jpg",
       "name": "Овчарик Данила",
-      "team": null
+      "team": {
+        "id": 105,
+        "khl_id": 66,
+        "name": "Лада",
+        "location": "Тольятти"
+      }
     },
     {
       "id": 29165,
@@ -9296,7 +9281,12 @@
       "khl_id": 46223,
       "image": "https://www.khl.ru/img/teamplayers_db/15551/46223.jpg",
       "name": "Шувалов Даниил",
-      "team": null
+      "team": {
+        "id": 26,
+        "khl_id": 1,
+        "name": "Локомотив",
+        "location": "Ярославль"
+      }
     },
     {
       "id": 28785,
