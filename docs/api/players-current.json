@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T10:49:42.160346+05:00",
+  "updated_at": "2026-12-27T18:23:40.694226+05:00",
   "source": "KHL Webcaster players_v2_light.json",
   "record_count": 830,
   "data": [
@@ -1132,7 +1132,12 @@
       "khl_id": 14155,
       "image": "https://www.khl.ru/img/teamplayers_db/15544/14155.jpg",
       "name": "Ващенко Григорий",
-      "team": null
+      "team": {
+        "id": 61,
+        "khl_id": 418,
+        "name": "Адмирал",
+        "location": "Владивосток"
+      }
     },
     {
       "id": 47491,
@@ -1600,7 +1605,12 @@
       "khl_id": 45034,
       "image": "https://www.khl.ru/img/teamplayers_db/15545/45034.jpg",
       "name": "Гимадиев Артур",
-      "team": null
+      "team": {
+        "id": 40,
+        "khl_id": 53,
+        "name": "Ак Барс",
+        "location": "Казань"
+      }
     },
     {
       "id": 28985,
@@ -2996,12 +3006,7 @@
       "khl_id": 39444,
       "image": "https://www.khl.ru/img/teamplayers_db/15557/39444.jpg",
       "name": "Иванов Сергей Вл.",
-      "team": {
-        "id": 44,
-        "khl_id": 24,
-        "name": "СКА",
-        "location": "Санкт-Петербург"
-      }
+      "team": null
     },
     {
       "id": 31021,
@@ -3022,12 +3027,7 @@
       "khl_id": 45173,
       "image": "https://www.khl.ru/img/teamplayers_db/15549/45173.jpg",
       "name": "Иванцов Ярослав",
-      "team": {
-        "id": 8,
-        "khl_id": 719,
-        "name": "Динамо М",
-        "location": "Москва"
-      }
+      "team": null
     },
     {
       "id": 48627,
@@ -3745,12 +3745,7 @@
       "khl_id": 26336,
       "image": "https://www.khl.ru/img/teamplayers_db/15544/26336.jpg",
       "name": "Корбит Егор",
-      "team": {
-        "id": 61,
-        "khl_id": 418,
-        "name": "Адмирал",
-        "location": "Владивосток"
-      }
+      "team": null
     },
     {
       "id": 50572,
@@ -6059,12 +6054,7 @@
       "khl_id": 32987,
       "image": "https://www.khl.ru/img/teamplayers_db/15558/32987.jpg",
       "name": "Пашин Александр",
-      "team": {
-        "id": 18,
-        "khl_id": 7,
-        "name": "Спартак",
-        "location": "Москва"
-      }
+      "team": null
     },
     {
       "id": 21937,
@@ -6380,7 +6370,12 @@
       "khl_id": 26866,
       "image": "https://www.khl.ru/img/teamplayers_db/15561/26866.jpg",
       "name": "Поляков Николай П.",
-      "team": null
+      "team": {
+        "id": 113,
+        "khl_id": 451,
+        "name": "ХК Сочи",
+        "location": "Сочи"
+      }
     },
     {
       "id": 33465,
@@ -6706,7 +6701,12 @@
       "khl_id": 38376,
       "image": "https://www.khl.ru/img/teamplayers_db/15542/38376.jpg",
       "name": "Рейнгардт Илья",
-      "team": null
+      "team": {
+        "id": 10,
+        "khl_id": 34,
+        "name": "Авангард",
+        "location": "Омск"
+      }
     },
     {
       "id": 38295,
@@ -7154,7 +7154,12 @@
       "khl_id": 39875,
       "image": "https://www.khl.ru/img/teamplayers_db/15557/39875.jpg",
       "name": "Сапего Сергей",
-      "team": null
+      "team": {
+        "id": 44,
+        "khl_id": 24,
+        "name": "СКА",
+        "location": "Санкт-Петербург"
+      }
     },
     {
       "id": 35549,
@@ -9148,7 +9153,12 @@
       "khl_id": 39223,
       "image": "https://www.khl.ru/img/teamplayers_db/15549/39223.jpg",
       "name": "Шараканов Магомед",
-      "team": null
+      "team": {
+        "id": 8,
+        "khl_id": 719,
+        "name": "Динамо М",
+        "location": "Москва"
+      }
     },
     {
       "id": 18905,

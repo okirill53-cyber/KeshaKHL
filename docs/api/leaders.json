@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T10:49:42.160346+05:00",
+  "updated_at": "2026-12-27T18:23:40.694226+05:00",
   "source": "KHL Webcaster leaders_v2.json",
   "record_count": 14,
   "data": [
@@ -2328,7 +2328,12 @@
           "image": "https://www.khl.ru/img/teamplayers_db/15557/39875.jpg",
           "shirt_number": 9,
           "role_key": "defensemen",
-          "team": null,
+          "team": {
+            "id": 44,
+            "khl_id": 24,
+            "name": "СКА",
+            "location": "Санкт-Петербург"
+          },
           "pos": "9",
           "stats": [
             {
