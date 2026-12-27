@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T18:23:40.694226+05:00",
+  "updated_at": "2026-12-28T00:49:42.495691+05:00",
   "source": "KHL Webcaster events_v2",
   "season": 2027,
   "count": 748,
@@ -3394,7 +3394,7 @@
       "home": "Авангард",
       "away": "Динамо М",
       "name": "Авангард — Динамо М",
-      "status": "in_progress"
+      "status": "finished"
     },
     {
       "id": "3001759",
@@ -3402,7 +3402,7 @@
       "home": "Трактор",
       "away": "Нефтехимик",
       "name": "Трактор — Нефтехимик",
-      "status": "in_progress"
+      "status": "finished"
     },
     {
       "id": "3001763",
@@ -3410,7 +3410,7 @@
       "home": "СКА",
       "away": "Драконы",
       "name": "СКА — Драконы",
-      "status": "not_yet_started"
+      "status": "finished"
     },
     {
       "id": "3001787",

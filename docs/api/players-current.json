@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T18:23:40.694226+05:00",
+  "updated_at": "2026-12-28T00:49:42.495691+05:00",
   "source": "KHL Webcaster players_v2_light.json",
   "record_count": 830,
   "data": [
@@ -1874,12 +1874,7 @@
       "khl_id": 35064,
       "image": "https://www.khl.ru/img/teamplayers_db/15555/35064.jpg",
       "name": "Грудинин Владимир",
-      "team": {
-        "id": 42,
-        "khl_id": 56,
-        "name": "Северсталь",
-        "location": "Череповец"
-      }
+      "team": null
     },
     {
       "id": 50648,
@@ -2672,7 +2667,12 @@
       "khl_id": 39260,
       "image": "https://www.khl.ru/img/teamplayers_db/15555/39260.jpg",
       "name": "Жуков Артём В.",
-      "team": null
+      "team": {
+        "id": 42,
+        "khl_id": 56,
+        "name": "Северсталь",
+        "location": "Череповец"
+      }
     },
     {
       "id": 38603,
@@ -3698,12 +3698,7 @@
       "khl_id": 31271,
       "image": "https://www.khl.ru/img/teamplayers_db/15545/31271.jpg",
       "name": "Комков Денис",
-      "team": {
-        "id": 40,
-        "khl_id": 53,
-        "name": "Ак Барс",
-        "location": "Казань"
-      }
+      "team": null
     },
     {
       "id": 42759,
@@ -3829,7 +3824,12 @@
       "khl_id": 41566,
       "image": "https://www.khl.ru/img/teamplayers_db/15557/41566.jpg",
       "name": "Короткий Матвей",
-      "team": null
+      "team": {
+        "id": 44,
+        "khl_id": 24,
+        "name": "СКА",
+        "location": "Санкт-Петербург"
+      }
     },
     {
       "id": 27045,
@@ -5459,7 +5459,12 @@
       "khl_id": 40668,
       "image": "https://www.khl.ru/img/teamplayers_db/15557/40668.jpg",
       "name": "Недопёкин Никита",
-      "team": null
+      "team": {
+        "id": 44,
+        "khl_id": 24,
+        "name": "СКА",
+        "location": "Санкт-Петербург"
+      }
     },
     {
       "id": 5975,
@@ -5660,7 +5665,12 @@
       "khl_id": 41260,
       "image": "https://www.khl.ru/img/teamplayers_db/15557/41260.jpg",
       "name": "Нугманов Амир",
-      "team": null
+      "team": {
+        "id": 44,
+        "khl_id": 24,
+        "name": "СКА",
+        "location": "Санкт-Петербург"
+      }
     },
     {
       "id": 50256,
@@ -6701,12 +6711,7 @@
       "khl_id": 38376,
       "image": "https://www.khl.ru/img/teamplayers_db/15542/38376.jpg",
       "name": "Рейнгардт Илья",
-      "team": {
-        "id": 10,
-        "khl_id": 34,
-        "name": "Авангард",
-        "location": "Омск"
-      }
+      "team": null
     },
     {
       "id": 38295,
@@ -6816,7 +6821,12 @@
       "khl_id": 39113,
       "image": "https://www.khl.ru/img/teamplayers_db/15557/39113.jpg",
       "name": "Романов Владислав Ю.",
-      "team": null
+      "team": {
+        "id": 44,
+        "khl_id": 24,
+        "name": "СКА",
+        "location": "Санкт-Петербург"
+      }
     },
     {
       "id": 16811,
@@ -7167,7 +7177,12 @@
       "khl_id": 39449,
       "image": "https://www.khl.ru/img/teamplayers_db/15557/39449.jpg",
       "name": "Саранчук Глеб",
-      "team": null
+      "team": {
+        "id": 44,
+        "khl_id": 24,
+        "name": "СКА",
+        "location": "Санкт-Петербург"
+      }
     },
     {
       "id": 50272,
@@ -7979,7 +7994,12 @@
       "khl_id": 34580,
       "image": "https://www.khl.ru/img/teamplayers_db/15545/34580.jpg",
       "name": "Терехов Семён",
-      "team": null
+      "team": {
+        "id": 40,
+        "khl_id": 53,
+        "name": "Ак Барс",
+        "location": "Казань"
+      }
     },
     {
       "id": 45131,
@@ -8865,7 +8885,12 @@
       "khl_id": 40463,
       "image": "https://www.khl.ru/img/teamplayers_db/15555/40463.jpg",
       "name": "Чалый Геннадий",
-      "team": null
+      "team": {
+        "id": 42,
+        "khl_id": 56,
+        "name": "Северсталь",
+        "location": "Череповец"
+      }
     },
     {
       "id": 17791,
