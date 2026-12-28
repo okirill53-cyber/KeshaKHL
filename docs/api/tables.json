@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T00:49:42.495691+05:00",
+  "updated_at": "2026-12-28T06:09:42.786974+05:00",
   "source": "KHL Webcaster tables_v2.json",
   "record_count": 19,
   "data": [
@@ -31789,7 +31789,7 @@
             "pima": "626",
             "id": 50,
             "khl_id": 317,
-            "image": "https://thumbs.webcaster.pro/rec-3-20.webcaster.pro/fc/sdd/team_pics/50/original/Donbass.png",
+            "image": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdk/team_pics/50/original/Donbass.png",
             "tv_image": "/images/khl_tv/teams/50.png",
             "name": "Донбасс",
             "location": "Донецк",
