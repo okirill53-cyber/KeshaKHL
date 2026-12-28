@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T16:37:16.870201+05:00",
+  "updated_at": "2026-12-29T03:31:19.662448+05:00",
   "source": "KHL Webcaster events_v2",
   "season": 2027,
   "count": 748,
@@ -3426,7 +3426,7 @@
       "home": "Адмирал",
       "away": "ХК Сочи",
       "name": "Адмирал — ХК Сочи",
-      "status": "in_progress"
+      "status": "finished"
     },
     {
       "id": "3001783",
@@ -3434,7 +3434,7 @@
       "home": "Салават Юлаев",
       "away": "Металлург Мг",
       "name": "Салават Юлаев — Металлург Мг",
-      "status": "not_yet_started"
+      "status": "finished"
     },
     {
       "id": "3001775",
@@ -3442,7 +3442,7 @@
       "home": "Локомотив",
       "away": "Лада",
       "name": "Локомотив — Лада",
-      "status": "not_yet_started"
+      "status": "finished"
     },
     {
       "id": "3001791",
@@ -3450,7 +3450,7 @@
       "home": "Динамо Мн",
       "away": "Северсталь",
       "name": "Динамо Мн — Северсталь",
-      "status": "not_yet_started"
+      "status": "finished"
     },
     {
       "id": "3001771",
@@ -3458,7 +3458,7 @@
       "home": "Торпедо",
       "away": "Ак Барс",
       "name": "Торпедо — Ак Барс",
-      "status": "not_yet_started"
+      "status": "finished"
     },
     {
       "id": "3001795",
