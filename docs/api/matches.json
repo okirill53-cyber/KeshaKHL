@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T06:09:42.786974+05:00",
+  "updated_at": "2026-12-28T16:37:16.870201+05:00",
   "source": "KHL Webcaster events_v2",
   "season": 2027,
   "count": 748,
@@ -3418,7 +3418,7 @@
       "home": "Амур",
       "away": "Сибирь",
       "name": "Амур — Сибирь",
-      "status": "not_yet_started"
+      "status": "finished"
     },
     {
       "id": "3001779",
@@ -3426,7 +3426,7 @@
       "home": "Адмирал",
       "away": "ХК Сочи",
       "name": "Адмирал — ХК Сочи",
-      "status": "not_yet_started"
+      "status": "in_progress"
     },
     {
       "id": "3001783",
