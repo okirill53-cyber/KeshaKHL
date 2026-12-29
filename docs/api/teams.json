@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T22:18:00.856571+05:00",
+  "updated_at": "2026-12-30T04:41:23.808653+05:00",
   "source": "KHL Webcaster teams_v2.json",
   "record_count": 22,
   "data": [
@@ -96,6 +96,19 @@
     },
     {
       "team": {
+        "id": 18,
+        "khl_id": 7,
+        "name": "Спартак",
+        "location": "Москва",
+        "image": "https://thumbs.webcaster.pro/rec-2-19.webcaster.pro/fc/sdc2/team_pics/18/original/spartak_2015__200x200.png",
+        "division": "Дивизион Боброва",
+        "division_key": "bobrov",
+        "conference": "Конференция «Запад»",
+        "conference_key": "west"
+      }
+    },
+    {
+      "team": {
         "id": 22,
         "khl_id": 26,
         "name": "Торпедо",
@@ -131,19 +144,6 @@
         "division_key": "kharlamov",
         "conference": "Конференция «Восток»",
         "conference_key": "east"
-      }
-    },
-    {
-      "team": {
-        "id": 18,
-        "khl_id": 7,
-        "name": "Спартак",
-        "location": "Москва",
-        "image": "https://thumbs.webcaster.pro/rec-2-19.webcaster.pro/fc/sdc2/team_pics/18/original/spartak_2015__200x200.png",
-        "division": "Дивизион Боброва",
-        "division_key": "bobrov",
-        "conference": "Конференция «Запад»",
-        "conference_key": "west"
       }
     },
     {

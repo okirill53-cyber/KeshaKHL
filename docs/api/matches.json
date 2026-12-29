@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T22:18:00.856571+05:00",
+  "updated_at": "2026-12-30T04:41:23.808653+05:00",
   "source": "KHL Webcaster events_v2",
   "season": 2027,
   "count": 748,
@@ -3482,7 +3482,7 @@
       "home": "ЦСКА",
       "away": "Спартак",
       "name": "ЦСКА — Спартак",
-      "status": "in_progress"
+      "status": "finished"
     },
     {
       "id": "3001799",
@@ -3490,7 +3490,7 @@
       "home": "СКА",
       "away": "Драконы",
       "name": "СКА — Драконы",
-      "status": "in_progress"
+      "status": "finished"
     },
     {
       "id": "3001819",
