@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T03:31:19.662448+05:00",
+  "updated_at": "2026-12-29T22:18:00.856571+05:00",
   "source": "KHL Webcaster teams_v2.json",
   "record_count": 22,
   "data": [
@@ -31,19 +31,6 @@
     },
     {
       "team": {
-        "id": 30,
-        "khl_id": 37,
-        "name": "Металлург Мг",
-        "location": "Магнитогорск",
-        "image": "https://thumbs.webcaster.pro/rec-2-4.webcaster.pro/fc/sdc/team_pics/30/original/metallurg_mg_2020__200x200.png",
-        "division": "Дивизион Харламова",
-        "division_key": "kharlamov",
-        "conference": "Конференция «Восток»",
-        "conference_key": "east"
-      }
-    },
-    {
-      "team": {
         "id": 10,
         "khl_id": 34,
         "name": "Авангард",
@@ -51,6 +38,19 @@
         "image": "https://thumbs.webcaster.pro/rec-2-2.webcaster.pro/fc/sdh/team_pics/10/original/Avangard_2026_500x500_NEW.png",
         "division": "Дивизион Чернышева",
         "division_key": "chernyshev",
+        "conference": "Конференция «Восток»",
+        "conference_key": "east"
+      }
+    },
+    {
+      "team": {
+        "id": 30,
+        "khl_id": 37,
+        "name": "Металлург Мг",
+        "location": "Магнитогорск",
+        "image": "https://thumbs.webcaster.pro/rec-2-4.webcaster.pro/fc/sdc/team_pics/30/original/metallurg_mg_2020__200x200.png",
+        "division": "Дивизион Харламова",
+        "division_key": "kharlamov",
         "conference": "Конференция «Восток»",
         "conference_key": "east"
       }
@@ -200,19 +200,6 @@
     },
     {
       "team": {
-        "id": 44,
-        "khl_id": 24,
-        "name": "СКА",
-        "location": "Санкт-Петербург",
-        "image": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdd/team_pics/44/original/SKA_logo_2025_RU_200x200_NEW.png",
-        "division": "Дивизион Боброва",
-        "division_key": "bobrov",
-        "conference": "Конференция «Запад»",
-        "conference_key": "west"
-      }
-    },
-    {
-      "team": {
         "id": 46,
         "khl_id": 198,
         "name": "Барыс",
@@ -222,6 +209,19 @@
         "division_key": "chernyshev",
         "conference": "Конференция «Восток»",
         "conference_key": "east"
+      }
+    },
+    {
+      "team": {
+        "id": 44,
+        "khl_id": 24,
+        "name": "СКА",
+        "location": "Санкт-Петербург",
+        "image": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdd/team_pics/44/original/SKA_logo_2025_RU_200x200_NEW.png",
+        "division": "Дивизион Боброва",
+        "division_key": "bobrov",
+        "conference": "Конференция «Запад»",
+        "conference_key": "west"
       }
     },
     {

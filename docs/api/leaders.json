@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T03:31:19.662448+05:00",
+  "updated_at": "2026-12-29T22:18:00.856571+05:00",
   "source": "KHL Webcaster leaders_v2.json",
   "record_count": 14,
   "data": [
@@ -2435,7 +2435,7 @@
               "id": "gaa",
               "title": "Коэффициент надежности",
               "val": 1.5,
-              "max": 3.37,
+              "max": 3.25,
               "leading": true,
               "min": 1.5,
               "show_label": true
@@ -2482,7 +2482,7 @@
               "id": "gaa",
               "title": "Коэффициент надежности",
               "val": 1.64,
-              "max": 3.37,
+              "max": 3.25,
               "leading": true,
               "min": 1.5,
               "show_label": true
@@ -2524,7 +2524,7 @@
               "id": "gaa",
               "title": "Коэффициент надежности",
               "val": 1.65,
-              "max": 3.37,
+              "max": 3.25,
               "leading": true,
               "min": 1.5,
               "show_label": true
@@ -2571,7 +2571,7 @@
               "id": "gaa",
               "title": "Коэффициент надежности",
               "val": 1.76,
-              "max": 3.37,
+              "max": 3.25,
               "leading": true,
               "min": 1.5,
               "show_label": true
@@ -2618,7 +2618,7 @@
               "id": "gaa",
               "title": "Коэффициент надежности",
               "val": 1.81,
-              "max": 3.37,
+              "max": 3.25,
               "leading": true,
               "min": 1.5,
               "show_label": true
@@ -2665,7 +2665,7 @@
               "id": "gaa",
               "title": "Коэффициент надежности",
               "val": 1.84,
-              "max": 3.37,
+              "max": 3.25,
               "leading": true,
               "min": 1.5,
               "show_label": true
@@ -2712,7 +2712,7 @@
               "id": "gaa",
               "title": "Коэффициент надежности",
               "val": 1.87,
-              "max": 3.37,
+              "max": 3.25,
               "leading": true,
               "min": 1.5,
               "show_label": true
@@ -2759,7 +2759,7 @@
               "id": "gaa",
               "title": "Коэффициент надежности",
               "val": 1.88,
-              "max": 3.37,
+              "max": 3.25,
               "leading": true,
               "min": 1.5,
               "show_label": true
@@ -2806,7 +2806,7 @@
               "id": "gaa",
               "title": "Коэффициент надежности",
               "val": 1.94,
-              "max": 3.37,
+              "max": 3.25,
               "leading": true,
               "min": 1.5,
               "show_label": true
@@ -2853,7 +2853,7 @@
               "id": "gaa",
               "title": "Коэффициент надежности",
               "val": 1.97,
-              "max": 3.37,
+              "max": 3.25,
               "leading": true,
               "min": 1.5,
               "show_label": true

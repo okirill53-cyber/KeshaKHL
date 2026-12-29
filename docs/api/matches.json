@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T03:31:19.662448+05:00",
+  "updated_at": "2026-12-29T22:18:00.856571+05:00",
   "source": "KHL Webcaster events_v2",
   "season": 2027,
   "count": 748,
@@ -3466,7 +3466,7 @@
       "home": "Авангард",
       "away": "Нефтехимик",
       "name": "Авангард — Нефтехимик",
-      "status": "not_yet_started"
+      "status": "finished"
     },
     {
       "id": "3001803",
@@ -3474,7 +3474,7 @@
       "home": "Барыс",
       "away": "Динамо М",
       "name": "Барыс — Динамо М",
-      "status": "not_yet_started"
+      "status": "finished"
     },
     {
       "id": "3001807",
@@ -3482,7 +3482,7 @@
       "home": "ЦСКА",
       "away": "Спартак",
       "name": "ЦСКА — Спартак",
-      "status": "not_yet_started"
+      "status": "in_progress"
     },
     {
       "id": "3001799",
@@ -3490,7 +3490,7 @@
       "home": "СКА",
       "away": "Драконы",
       "name": "СКА — Драконы",
-      "status": "not_yet_started"
+      "status": "in_progress"
     },
     {
       "id": "3001819",
@@ -5013,6 +5013,14 @@
       "status": "not_yet_started"
     },
     {
+      "id": "3002575",
+      "date": "2027-02-20T16:50:00+05:00",
+      "home": "Барыс",
+      "away": "ХК Сочи",
+      "name": "Барыс — ХК Сочи",
+      "status": "not_yet_started"
+    },
+    {
       "id": "3002595",
       "date": "2027-02-20T18:20:00+05:00",
       "home": "Авангард",
@@ -5034,14 +5042,6 @@
       "home": "Металлург Мг",
       "away": "Сибирь",
       "name": "Металлург Мг — Сибирь",
-      "status": "not_yet_started"
-    },
-    {
-      "id": "3002575",
-      "date": "2027-02-20T19:20:00+05:00",
-      "home": "Барыс",
-      "away": "ХК Сочи",
-      "name": "Барыс — ХК Сочи",
       "status": "not_yet_started"
     },
     {
