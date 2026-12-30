@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T04:41:23.808653+05:00",
+  "updated_at": "2026-12-30T11:34:54.994161+05:00",
   "source": "KHL Webcaster tables_v2.json",
   "record_count": 19,
   "data": [
@@ -40283,7 +40283,7 @@
             "pima": "687",
             "id": 109,
             "khl_id": 450,
-            "image": "https://thumbs.webcaster.pro/rec-2-3.webcaster.pro/fc/sdk/team_pics/109/original/Jokerit_2019.png",
+            "image": "https://thumbs.webcaster.pro/rec-1-3.webcaster.pro/fc/sdc/team_pics/109/original/Jokerit_2019.png",
             "tv_image": "/images/khl_tv/teams/109.png",
             "name": "Йокерит",
             "location": "Хельсинки",

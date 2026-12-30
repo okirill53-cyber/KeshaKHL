@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T04:41:23.808653+05:00",
+  "updated_at": "2026-12-30T11:34:54.994161+05:00",
   "source": "KHL Webcaster players_v2_light.json",
   "record_count": 830,
   "data": [
@@ -4710,7 +4710,7 @@
       "id": 32293,
       "shirt_number": 99,
       "khl_id": 35060,
-      "image": "https://www.khl.ru/img/teamplayers_db/15550/35060.jpg",
+      "image": "https://www.khl.ru/img/teamplayers_db/15553/35060.jpg",
       "name": "Макаров Николай",
       "team": {
         "id": 105,
@@ -8398,7 +8398,7 @@
       "id": 31925,
       "shirt_number": 65,
       "khl_id": 35032,
-      "image": "https://www.khl.ru/img/teamplayers_db/15553/35032.jpg",
+      "image": "https://www.khl.ru/img/teamplayers_db/15563/35032.jpg",
       "name": "Федотов Максим С.",
       "team": {
         "id": 36,
