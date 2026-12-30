@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T11:34:54.994161+05:00",
+  "updated_at": "2026-12-31T01:30:11.924417+05:00",
   "source": "KHL Webcaster teams_v2.json",
   "record_count": 22,
   "data": [
@@ -57,6 +57,19 @@
     },
     {
       "team": {
+        "id": 22,
+        "khl_id": 26,
+        "name": "Торпедо",
+        "location": "Нижний Новгород",
+        "image": "https://thumbs.webcaster.pro/rec-2-10.webcaster.pro/fc/sdc/team_pics/22/original/Torpedo_2025_200x200_NEW.png",
+        "division": "Дивизион Боброва",
+        "division_key": "bobrov",
+        "conference": "Конференция «Запад»",
+        "conference_key": "west"
+      }
+    },
+    {
+      "team": {
         "id": 8,
         "khl_id": 719,
         "name": "Динамо М",
@@ -96,32 +109,6 @@
     },
     {
       "team": {
-        "id": 18,
-        "khl_id": 7,
-        "name": "Спартак",
-        "location": "Москва",
-        "image": "https://thumbs.webcaster.pro/rec-2-19.webcaster.pro/fc/sdc2/team_pics/18/original/spartak_2015__200x200.png",
-        "division": "Дивизион Боброва",
-        "division_key": "bobrov",
-        "conference": "Конференция «Запад»",
-        "conference_key": "west"
-      }
-    },
-    {
-      "team": {
-        "id": 22,
-        "khl_id": 26,
-        "name": "Торпедо",
-        "location": "Нижний Новгород",
-        "image": "https://thumbs.webcaster.pro/rec-2-10.webcaster.pro/fc/sdc/team_pics/22/original/Torpedo_2025_200x200_NEW.png",
-        "division": "Дивизион Боброва",
-        "division_key": "bobrov",
-        "conference": "Конференция «Запад»",
-        "conference_key": "west"
-      }
-    },
-    {
-      "team": {
         "id": 38,
         "khl_id": 207,
         "name": "Динамо Мн",
@@ -135,15 +122,15 @@
     },
     {
       "team": {
-        "id": 36,
-        "khl_id": 71,
-        "name": "Нефтехимик",
-        "location": "Нижнекамск",
-        "image": "https://thumbs.webcaster.pro/rec-2-19.webcaster.pro/fc/sdc2/team_pics/36/original/neftekhimik_2022__200x200.png",
-        "division": "Дивизион Харламова",
-        "division_key": "kharlamov",
-        "conference": "Конференция «Восток»",
-        "conference_key": "east"
+        "id": 18,
+        "khl_id": 7,
+        "name": "Спартак",
+        "location": "Москва",
+        "image": "https://thumbs.webcaster.pro/rec-2-19.webcaster.pro/fc/sdc2/team_pics/18/original/spartak_2015__200x200.png",
+        "division": "Дивизион Боброва",
+        "division_key": "bobrov",
+        "conference": "Конференция «Запад»",
+        "conference_key": "west"
       }
     },
     {
@@ -161,13 +148,13 @@
     },
     {
       "team": {
-        "id": 32,
-        "khl_id": 38,
-        "name": "Салават Юлаев",
-        "location": "Уфа",
-        "image": "https://thumbs.webcaster.pro/rec-2-19.webcaster.pro/fc/sdc2/team_pics/32/original/salavat_yulaev_2020__200x200.png",
-        "division": "Дивизион Чернышева",
-        "division_key": "chernyshev",
+        "id": 36,
+        "khl_id": 71,
+        "name": "Нефтехимик",
+        "location": "Нижнекамск",
+        "image": "https://thumbs.webcaster.pro/rec-2-19.webcaster.pro/fc/sdc2/team_pics/36/original/neftekhimik_2022__200x200.png",
+        "division": "Дивизион Харламова",
+        "division_key": "kharlamov",
         "conference": "Конференция «Восток»",
         "conference_key": "east"
       }
@@ -192,6 +179,19 @@
         "name": "Амур",
         "location": "Хабаровск",
         "image": "https://thumbs.webcaster.pro/rec-2-2.webcaster.pro/fc/sdc/team_pics/12/original/amur_2015__200x200.png",
+        "division": "Дивизион Чернышева",
+        "division_key": "chernyshev",
+        "conference": "Конференция «Восток»",
+        "conference_key": "east"
+      }
+    },
+    {
+      "team": {
+        "id": 32,
+        "khl_id": 38,
+        "name": "Салават Юлаев",
+        "location": "Уфа",
+        "image": "https://thumbs.webcaster.pro/rec-2-19.webcaster.pro/fc/sdc2/team_pics/32/original/salavat_yulaev_2020__200x200.png",
         "division": "Дивизион Чернышева",
         "division_key": "chernyshev",
         "conference": "Конференция «Восток»",
